@@ -33,12 +33,12 @@
 Está en 14 idiomas y puedes añadir el tuyo.
 
 <p align="center">
-  <img src="docs/img/turbo.png" width="410" alt="Turbo, con los pasos que más FPS dan ordenados de más a menos ganancia">
-  <img src="docs/img/medidor.png" width="410" alt="Medidor, con los FPS de un juego antes y después de un cambio">
+  <img src="docs/img/turbo.png" width="400" alt="Turbo, con los pasos que más FPS dan ordenados de más a menos ganancia">
+  <img src="docs/img/medidor.png" width="400" alt="Medidor, con los FPS de un juego antes y después de un cambio">
 </p>
 <p align="center">
-  <img src="docs/img/latencia.png" width="410" alt="Latencia, con los ajustes que hacen que el PC responda antes">
-  <img src="docs/img/limpieza.png" width="410" alt="Limpieza, con lo que ocupa un disco y lo que se puede borrar">
+  <img src="docs/img/latencia.png" width="400" alt="Latencia, con los ajustes que hacen que el PC responda antes">
+  <img src="docs/img/limpieza.png" width="400" alt="Limpieza, con lo que ocupa un disco y lo que se puede borrar">
 </p>
 <p align="center"><sub>Las imágenes usan datos de ejemplo. No son resultados medidos.</sub></p>
 

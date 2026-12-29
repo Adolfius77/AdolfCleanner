@@ -31,12 +31,12 @@
 It comes in 14 languages, and you can add your own.
 
 <p align="center">
-  <img src="docs/img/en/turbo.png" width="410" alt="Turbo page, with the steps that give the most FPS first">
-  <img src="docs/img/en/fps-meter.png" width="410" alt="FPS meter, with a game's FPS before and after a change">
+  <img src="docs/img/en/turbo.png" width="400" alt="Turbo page, with the steps that give the most FPS first">
+  <img src="docs/img/en/fps-meter.png" width="400" alt="FPS meter, with a game's FPS before and after a change">
 </p>
 <p align="center">
-  <img src="docs/img/en/input-lag.png" width="410" alt="Input lag page, with the settings that make the PC respond sooner">
-  <img src="docs/img/en/cleanup.png" width="410" alt="Cleanup page, with what takes up space on a drive and what can be deleted">
+  <img src="docs/img/en/input-lag.png" width="400" alt="Input lag page, with the settings that make the PC respond sooner">
+  <img src="docs/img/en/cleanup.png" width="400" alt="Cleanup page, with what takes up space on a drive and what can be deleted">
 </p>
 <p align="center"><sub>The images use sample data. They are not measured results.</sub></p>
 
