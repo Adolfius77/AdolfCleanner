@@ -593,6 +593,9 @@ impl Windows {
                 REG_DWORD,
                 Some(&u32::from(b).to_le_bytes()),
             ),
+            (_, Value::Number(n)) if key.optional() && key.accepts(value) => {
+                write_reg(key.path(), key, REG_DWORD, Some(&n.to_le_bytes()))
+            }
             (_, Value::Default) if key.optional() => write_reg(key.path(), key, REG_DWORD, None),
             _ => Err(Failure::Unavailable),
         }
@@ -610,6 +613,7 @@ impl System for Windows {
             _ => match read_reg(key.path(), key, RRF_RT_REG_DWORD)?.map(u32::from_le_bytes) {
                 None => Ok(Value::Default),
                 Some(b @ 0..=1) => Ok(Value::Flag(b == 1)),
+                Some(n) if key.accepts(Value::Number(n)) => Ok(Value::Number(n)),
                 _ => Err(Failure::Read),
             },
         }
@@ -771,6 +775,7 @@ mod tests {
             (Key::Game, Value::Default),
             (Key::Menu, Value::Flag(true)),
             (Key::Scheme, Value::Scheme(HIGH)),
+            (Key::Tailored, Value::Number(crate::optimize::UNDECIDED)),
         ] {
             let mut bytes = encode(key, v);
             assert_eq!(decode(key, bytes), Ok(v));

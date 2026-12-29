@@ -284,6 +284,9 @@ enum Value {
 /// Retraso máximo que Pulso acepta como original. Windows usa 400 ms.
 const MAX_DELAY: u32 = 10_000;
 const FASTEST_REPEAT: u32 = 31;
+/// En algunos equipos Windows guarda un 2 en las experiencias personalizadas: ni
+/// sí ni no. Se trata como sin decidir y al deshacer vuelve tal cual.
+const UNDECIDED: u32 = 2;
 impl Key {
     fn goal(self) -> Value {
         match self {
@@ -362,6 +365,7 @@ impl Key {
             }
             // En los modos de energía, el GUID nulo es «Equilibrado».
             Value::Scheme(id) => (self == Self::Scheme && id != 0) || self == Self::PowerMode,
+            Value::Number(n) if self == Self::Tailored => n == UNDECIDED,
             Value::Number(n) => self.limit().is_some_and(|max| n <= max),
         }
     }
@@ -627,10 +631,9 @@ impl OptionState {
 /// Estado legible de una opción a partir de sus valores.
 fn describe(setting: Setting, values: &[Value]) -> &'static str {
     let first = values[0];
-    // Varios valores: basta con que uno siga activo. Sin valor, Windows lo activa.
-    let any_on = values
-        .iter()
-        .any(|v| *v == Value::Flag(true) || *v == Value::Default);
+    // Varios valores: basta con que uno siga activo. Sin valor o sin decidir,
+    // Windows lo activa.
+    let any_on = values.iter().any(|v| *v != Value::Flag(false));
     let pick = |on: bool, yes: &'static str, no: &'static str| if on { yes } else { no };
     match setting {
         Setting::Gaming => match (first, values[1]) {

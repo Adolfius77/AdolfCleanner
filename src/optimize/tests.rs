@@ -291,6 +291,26 @@ fn inspect_only() {
 }
 
 #[test]
+fn an_undecided_privacy_value_is_turned_off_and_comes_back() {
+    let mut s = Simulated::default();
+    s.current.insert(Key::Tailored, Value::Number(UNDECIDED));
+    let before = s.current.clone();
+    let card = OptionState::inspect(&s, Setting::Privacy);
+    assert_eq!(
+        (card.status.as_str(), card.destination.as_str()),
+        ("Compartes datos", "Protegida")
+    );
+    let run = |s: &mut Simulated, undo| {
+        let plan = Optimizer::global_plan(s, &[Setting::Privacy], undo).unwrap();
+        assert!(plan.run(s).iter().all(|r| r.0));
+    };
+    run(&mut s, false);
+    assert_eq!(s.current[&Key::Tailored], Value::Flag(false));
+    run(&mut s, true);
+    assert_eq!(s.current, before);
+}
+
+#[test]
 fn desktop_and_controls_restore_exact_values() {
     let mut s = Simulated::default();
     s.current.insert(Key::MenuDelay, Value::Number(250));

@@ -153,6 +153,12 @@ pub(crate) fn known(id: &GUID) -> Option<PathBuf> {
         Some(p)
     }
 }
+/// La carpeta temporal con su nombre completo. Windows abrevia la variable TEMP
+/// («JUANPE~1») si el nombre de usuario es largo o lleva espacios, y las rutas
+/// abreviadas no pasan las comprobaciones de `fs_guard`.
+pub(crate) fn temp_dir() -> Option<PathBuf> {
+    known(&FOLDERID_LocalAppData).map(|local| local.join(Category::Temporary.subdir()))
+}
 fn scopes() -> Vec<Scope> {
     let (Some(base), Some(home)) = (known(&FOLDERID_LocalAppData), known(&FOLDERID_Profile)) else {
         return Vec::new();

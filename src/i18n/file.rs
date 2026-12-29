@@ -389,7 +389,9 @@ mod tests {
 
     #[test]
     fn the_translation_is_stored_and_the_template_never_overwrites() {
-        let dir = std::env::temp_dir().join(format!("pulso-idioma-{}", std::process::id()));
+        let dir = crate::cleanup::temp_dir()
+            .unwrap()
+            .join(format!("pulso-idioma-{}", std::process::id()));
         fs::create_dir(&dir).unwrap();
         let own = read("msgid \"Limpieza\"\nmsgstr \"Neteja\"\n").unwrap();
         store(&own, &dir).unwrap();

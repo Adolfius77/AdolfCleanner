@@ -14,7 +14,7 @@ struct Fixture(PathBuf);
 impl Fixture {
     fn new() -> Self {
         static SEQ: std::sync::atomic::AtomicUsize = std::sync::atomic::AtomicUsize::new(0);
-        let dir = std::env::temp_dir().join(format!(
+        let dir = crate::cleanup::temp_dir().unwrap().join(format!(
             "adolf-graphics-{}-{}",
             std::process::id(),
             SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed)

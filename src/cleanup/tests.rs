@@ -5,7 +5,7 @@ static NUMBER: AtomicUsize = AtomicUsize::new(0);
 struct Fixture(PathBuf, Scope);
 impl Fixture {
     fn new() -> Self {
-        let path = std::env::temp_dir().join(format!(
+        let path = temp_dir().unwrap().join(format!(
             "pulso-qa-{}-{}",
             std::process::id(),
             NUMBER.fetch_add(1, Ordering::Relaxed)

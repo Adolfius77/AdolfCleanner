@@ -2,7 +2,8 @@ use super::{advice::*, scan::*, *};
 use std::fs;
 
 fn temp_root(name: &str) -> PathBuf {
-    let dir = std::env::temp_dir().join(format!("pulso-disk-{name}-{}", std::process::id()));
+    let name = format!("pulso-disk-{name}-{}", std::process::id());
+    let dir = crate::cleanup::temp_dir().unwrap().join(name);
     let _ = fs::remove_dir_all(&dir);
     fs::create_dir_all(&dir).unwrap();
     dir
@@ -125,6 +126,14 @@ fn purge_deletes_cache_files_but_skips_protected_ones() {
     perms.set_readonly(false);
     fs::set_permissions(&locked, perms).unwrap();
     fs::remove_dir_all(&root).unwrap();
+}
+
+/// En los equipos de GitHub la variable TEMP llega abreviada, como en los PC con
+/// un nombre de usuario largo.
+#[test]
+fn temporary_files_are_always_offered() {
+    let temp = roots(Tip::Temp, &places().unwrap());
+    assert_eq!(temp, [crate::cleanup::temp_dir().unwrap()]);
 }
 
 #[test]

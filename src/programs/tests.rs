@@ -265,7 +265,9 @@ fn desktop_commands_are_not_a_shell() {
 }
 #[test]
 fn trace_preview_limits_types_and_rejects_changed_cache() {
-    let dir = std::env::temp_dir().join(format!("adolf-cache-{}", std::process::id()));
+    let dir = crate::cleanup::temp_dir()
+        .unwrap()
+        .join(format!("adolf-cache-{}", std::process::id()));
     std::fs::create_dir(&dir).unwrap();
     let temp = dir.join("preview.tmp");
     let doc = dir.join("keep.pdf");
@@ -291,7 +293,9 @@ fn export_only_includes_filtered_text_and_never_overwrites() {
             && !report.contains("Cobalto")
             && !report.contains("Uninstall")
     );
-    let dir = std::env::temp_dir().join(format!("adolf-report-{}", std::process::id()));
+    let dir = crate::cleanup::temp_dir()
+        .unwrap()
+        .join(format!("adolf-report-{}", std::process::id()));
     std::fs::create_dir(&dir).unwrap();
     let first = p.save_in(&dir).unwrap();
     let second = p.save_in(&dir).unwrap();

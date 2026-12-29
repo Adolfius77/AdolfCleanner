@@ -3,8 +3,10 @@
 ## 0.9.3
 
 - **Ajustes** muestra qué versión tienes, y **Buscar versión nueva** abre en tu navegador la última publicada. La app sigue sin conectarse por su cuenta.
+- **Limpieza → Discos** ofrece borrar los archivos temporales también cuando tu nombre de usuario de Windows es largo o lleva espacios. Antes no salían.
+- **Optimizar PC → Windows ligero** protege la privacidad también en los equipos donde esa opción decía «Windows no informó el valor actual».
 
-**In English:** **Settings** shows which version you have, and **Check for updates** opens the latest one in your browser. The app still does not connect on its own.
+**In English:** **Settings** shows which version you have, and **Check for updates** opens the latest one in your browser. The app still does not connect on its own. **Cleanup → Drives** now offers temporary files even when your Windows user name is long or has spaces. **Optimize PC → Lighter Windows** can now protect your privacy on PCs where that option said “Windows did not report the current value”.
 
 ## 0.9.2
 

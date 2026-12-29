@@ -2,7 +2,7 @@
 //! de cachés que las apps vuelven a crear solas. Pulso nunca propone borrar
 //! Windows, programas instalados, juegos ni datos de apps fuera de esa lista.
 use super::{BigFile, DAY_TICKS, Report, Zone, now};
-use crate::cleanup::{fs_guard, known};
+use crate::cleanup::{fs_guard, known, temp_dir};
 use std::{
     fs,
     os::windows::{ffi::OsStrExt, fs::MetadataExt},
@@ -121,24 +121,23 @@ pub struct Outcome {
     pub skipped: u64,
 }
 
-struct Places {
+pub(super) struct Places {
     local: PathBuf,
     roaming: Option<PathBuf>,
     low: Option<PathBuf>,
     temp: Option<PathBuf>,
 }
-fn places() -> Option<Places> {
+pub(super) fn places() -> Option<Places> {
     let local = known(&FOLDERID_LocalAppData)?;
     let home = known(&FOLDERID_Profile)?;
     if !local.starts_with(&home) {
         return None;
     }
-    let temp = Some(std::env::temp_dir()).filter(|t| t.starts_with(&local) && t != &local);
     Some(Places {
         local,
         roaming: known(&FOLDERID_RoamingAppData).filter(|p| p.starts_with(&home)),
         low: known(&FOLDERID_LocalAppDataLow).filter(|p| p.starts_with(&home)),
-        temp,
+        temp: temp_dir(),
     })
 }
 
@@ -158,7 +157,7 @@ fn profiles(data: &Path) -> Vec<PathBuf> {
         .collect()
 }
 
-fn roots(tip: Tip, p: &Places) -> Vec<PathBuf> {
+pub(super) fn roots(tip: Tip, p: &Places) -> Vec<PathBuf> {
     let l = &p.local;
     let mut out = vec![];
     match tip {

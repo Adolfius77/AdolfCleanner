@@ -184,7 +184,7 @@ mod tests {
 
     fn folder(name: &str) -> PathBuf {
         let name = format!("adolfcleanner-{name}-{}", std::process::id());
-        std::env::temp_dir().join(name)
+        crate::cleanup::temp_dir().unwrap().join(name)
     }
 
     #[test]
