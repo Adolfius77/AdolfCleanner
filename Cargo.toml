@@ -12,10 +12,10 @@ name = "adolfcleanner"
 path = "src/main.rs"
 
 [dependencies]
-windows-numerics = "0.3.1"
+windows-numerics = "0.101.0"
 
 [dependencies.windows]
-version = "0.62.2"
+version = "0.101.0"
 features = [
     "ApplicationModel", "Management_Deployment", "Foundation_Collections",
     "Win32_System_WinRT", "Win32_System_Time", "Win32_System_ApplicationInstallationAndServicing",
@@ -35,7 +35,7 @@ features = [
 
 # Solo para la prueba que presenta fotogramas conocidos al medidor.
 [dev-dependencies.windows]
-version = "0.62.2"
+version = "0.101.0"
 features = ["Win32_Graphics_Direct3D", "Win32_Graphics_Direct3D11"]
 
 [profile.release]
