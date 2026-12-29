@@ -6,7 +6,7 @@ El proyecto se llamó antes Pulso. El paquete, las claves del registro y las car
 
 ## Compilar y probar
 
-Usa Rust estable 1.88 o posterior para Windows x64. Las descargas se compilan con la versión GNU (`stable-x86_64-pc-windows-gnu`) y MinGW-w64, con `windres`, `gcc`, `as` y `dlltool` en el PATH. El proyecto también está preparado para MSVC, desde Developer PowerShell con las herramientas de C++ y el SDK de Windows (`rc.exe`), aunque esa compilación no se ha comprobado. Ejecuta estos comandos en la carpeta que contiene Cargo.toml.
+Usa Rust estable 1.88 o posterior para Windows x64. Las descargas se compilan con la versión GNU (`stable-x86_64-pc-windows-gnu`) y MinGW-w64, con `windres`, `gcc`, `as` y `dlltool` en el PATH. También compila con MSVC, desde Developer PowerShell con las herramientas de C++ y el SDK de Windows (`rc.exe`). Ejecuta estos comandos en la carpeta que contiene Cargo.toml.
 
 ```powershell
 cargo fmt --check
@@ -17,9 +17,52 @@ cargo build --release --locked
 
 El tema, la pausa al minimizar y el intervalo de lecturas se guardan en el perfil local del usuario, en `HKCU\Software\Pulso`. Las pruebas de tema cambian únicamente el estado en memoria.
 
-El binario se genera de forma predeterminada en `target\release\adolfcleanner.exe`. Las pruebas de escritura del optimizador usan un sistema simulado. La prueba de prioridad utiliza un proceso creado por la propia prueba. Las de Turbo trabajan en una clave privada de `HKCU\Software\Pulso` que se borra al terminar. La prueba de renderizado dibuja en memoria. Con `PULSO_TEST_FRAMES=<carpeta>` guarda las capturas; `PULSO_TEST_STAGES` y `PULSO_TEST_LOOK` eligen cuáles, en cualquier idioma y tema (por ejemplo, `Dark-En-1485`). Las imágenes de `docs/img` salen de ahí. Con `PULSO_CHECK_FIT=1` y `-- --nocapture`, además lista las traducciones que tuvieron que reducir la letra. La medición opcional del inventario real de archivos se omite por defecto.
+El binario se genera de forma predeterminada en `target\release\adolfcleanner.exe`. Las pruebas de escritura del optimizador usan un sistema simulado. La prueba de prioridad utiliza un proceso creado por la propia prueba. Las de Turbo trabajan en una clave privada de `HKCU\Software\Pulso` que se borra al terminar. La prueba de renderizado dibuja en memoria. Con `PULSO_TEST_FRAMES=<carpeta>` guarda las capturas; `PULSO_TEST_STAGES` y `PULSO_TEST_LOOK` eligen cuáles, en cualquier idioma y tema (por ejemplo, `Dark-En-1485`). Las imágenes de `docs/img` salen de ahí, convertidas a WebP. Con `PULSO_CHECK_FIT=1` y `-- --nocapture`, además lista las traducciones que tuvieron que reducir la letra. La medición opcional del inventario real de archivos se omite por defecto.
 
 La prueba de renderizado no lee tu equipo. Mientras corre, los discos, las apps abiertas, el inicio automático y los ajustes salen de `src/example.rs`, así que las pantallas son iguales en cualquier PC y no muestran nada tuyo.
+
+## Publicar una versión
+
+GitHub hace casi todo en sus propios equipos, con los flujos de `.github/workflows`:
+
+| Cuándo | Qué hace solo |
+| --- | --- |
+| Con cada cambio y cada propuesta | Revisa el formato, pasa clippy y las pruebas con GNU y con MSVC, y construye la página de descarga. |
+| Si llega a `main` un número de versión nuevo | Además fabrica el programa, lo abre en un Windows limpio, lo analiza con Microsoft Defender, lo publica y pone al día la página. Si un paso falla, no se publica nada. |
+| Con cada cambio en una rama `prueba/…` | Hace el mismo recorrido sin publicar. |
+| Cada lunes | Vuelve a analizar el archivo publicado con las definiciones del día y avisa por correo si algo lo marca. GitHub lo pausa tras 60 días sin cambios en el repositorio. |
+| Cada mes | Propone poner al día las bibliotecas. Nada cambia hasta que alguien acepta la propuesta. |
+
+Para publicar:
+
+1. Sube el número en `Cargo.toml`, `assets/pulso.rc` y `assets/pulso.manifest`. Al compilar se actualiza `Cargo.lock`.
+2. Cuenta las novedades en `CHANGELOG.md`, con un párrafo que empiece por `**In English:**`. De ahí salen las notas de la versión. Una prueba comprueba que todos los números coinciden.
+3. Si quieres verlo antes, súbelo a una rama `prueba/…`. El programa y una captura de la app abierta quedan entre los archivos de esa ejecución.
+4. Súbelo a `main`.
+
+Una versión publicada no se cambia: para corregir algo, publica otra con un número mayor.
+
+### Si el antivirus marca el archivo
+
+1. Comprueba que es un falso positivo y no un problema de verdad. No retoques el código a ciegas para esquivar el aviso.
+2. Baja el archivo de la ejecución (**Artifacts → entrega**) y envíalo a [Microsoft](https://www.microsoft.com/en-us/wdsi/filesubmission) como «Software developer», con una explicación de lo que hace la app.
+3. Cuando Microsoft lo corrija, abre la ejecución y pulsa **Re-run failed jobs**. Analiza el mismo archivo y, si sale limpio, sigue con la publicación. GitHub lo permite durante 30 días.
+
+El análisis usa las definiciones del día y consulta a la nube de Microsoft sin enviar el archivo. No incluye SmartScreen ni otros antivirus.
+
+### Comprobar de dónde sale un archivo
+
+Cada versión lleva una firma de GitHub que la une al código del que salió. Con [GitHub CLI](https://cli.github.com):
+
+```powershell
+gh attestation verify AdolfCleanner.exe --repo Adolfius77/AdolfCleanner
+```
+
+### La página de descarga
+
+`web/construir.ps1` la genera con PowerShell 7 y GitHub Pages la publica. En el repositorio, **Settings → Pages → Source** tiene que estar en **GitHub Actions**. Para verla antes de subirla, ejecuta el guion y abre `_web/index.html`.
+
+Los textos están en `web/textos`, uno por idioma y con las mismas claves. Para añadir un idioma, copia `en.json`, tradúcelo y ejecuta `web/tarjetas.ps1`, que dibuja la imagen que sale al compartir el enlace.
 
 ## Cómo está organizado
 
@@ -40,6 +83,7 @@ La prueba de renderizado no lee tu equipo. Mientras corre, los discos, las apps 
 - `src/journal.rs` guarda la actividad sin rutas.
 - `src/games` describe en `catalog.rs` qué valores de cada juego se pueden bajar. `format.rs` cambia solo esos valores y conserva el resto del archivo byte a byte.
 - `src/play` lee los juegos instalados de cada lanzador y los abre con él. `epic.rs` entiende los dos lanzadores de Epic Games.
+- `tools` contiene lo que usan los flujos de GitHub: `arranque.ps1` abre la app y le hace una foto, `antivirus.ps1` la analiza y `entrega.ps1` prepara los archivos de la versión y sus notas.
 - `src/state.rs` coordina las tareas en segundo plano y las confirmaciones. `src/ui` dibuja las vistas. `src/monitor.rs`, `src/process.rs` y `src/cleanup` separan el monitoreo, los ajustes temporales y las operaciones sobre archivos.
 
 ## Tiempo real y animaciones

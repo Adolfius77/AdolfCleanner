@@ -12,6 +12,8 @@
 <p align="center">
   <a href="../../releases/latest/download/AdolfCleanner.exe"><strong>Descargar para Windows</strong></a>
   ·
+  <a href="https://adolfius77.github.io/AdolfCleanner/">Página web</a>
+  ·
   <a href="docs/GUIA.md">Guía de uso</a>
   ·
   <a href="README.en.md">English</a>
@@ -54,7 +56,7 @@ Necesitas Windows 10 u 11 de 64 bits. Los ajustes de la gráfica son para NVIDIA
 > [!NOTE]
 > **¿Aparece «Windows protegió su PC»?** Windows avisa cuando una app es nueva y no está firmada, como esta. Comprueba que la has bajado de esta página y pulsa **Más información → Ejecutar de todas formas**.
 
-Cada versión publica su huella SHA-256. Para compararla con tu archivo, usa este comando en PowerShell:
+GitHub construye cada versión a partir de este código, el antivirus de Microsoft la analiza y se publica con su huella SHA-256. Para compararla con tu archivo, usa este comando en PowerShell:
 
 ```powershell
 Get-FileHash .\AdolfCleanner.exe
@@ -97,7 +99,9 @@ Con Rust 1.88 o posterior en su versión GNU y MinGW-w64 en el PATH:
 cargo build --release --locked
 ```
 
-En [Desarrollo](docs/DESARROLLO.md) están los requisitos, las pruebas y la organización del código.
+En [Desarrollo](docs/DESARROLLO.md) están los requisitos, las pruebas, la organización del código y cómo se publica una versión.
+
+[![Pruebas y publicación](https://github.com/Adolfius77/AdolfCleanner/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Adolfius77/AdolfCleanner/actions/workflows/ci.yml)
 
 ## Licencia
 

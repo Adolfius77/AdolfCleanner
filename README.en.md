@@ -12,6 +12,8 @@
 <p align="center">
   <a href="../../releases/latest/download/AdolfCleanner.exe"><strong>Download for Windows</strong></a>
   ·
+  <a href="https://adolfius77.github.io/AdolfCleanner/en/">Website</a>
+  ·
   <a href="README.md">Español</a>
 </p>
 
@@ -52,7 +54,7 @@ Already using it? Choose **Settings → Check for updates**, close the app and r
 > [!NOTE]
 > **Do you see "Windows protected your PC"?** Windows warns you when an app is new and unsigned, like this one. Check that you downloaded it from this page and choose **More info → Run anyway**.
 
-Every version publishes its SHA-256 hash. To compare it with your file, use this command in PowerShell:
+GitHub builds each version from this code, Microsoft's antivirus scans it and it is published with its SHA-256 hash. To compare it with your file, use this command in PowerShell:
 
 ```powershell
 Get-FileHash .\AdolfCleanner.exe
@@ -97,7 +99,9 @@ With the GNU toolchain of Rust 1.88 or later and MinGW-w64 in your PATH:
 cargo build --release --locked
 ```
 
-[Development](docs/DESARROLLO.md) (in Spanish) covers the requirements, the tests and how the code is organized.
+[Development](docs/DESARROLLO.md) (in Spanish) covers the requirements, the tests, how the code is organized and how a version is published.
+
+[![Tests and publishing](https://github.com/Adolfius77/AdolfCleanner/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Adolfius77/AdolfCleanner/actions/workflows/ci.yml)
 
 ## License
 
