@@ -1,5 +1,8 @@
-# Una vez al mes propone poner al día las bibliotecas y las piezas de los flujos.
-# Cada propuesta pasa las pruebas y no se aplica hasta que alguien la acepta.
+# Una vez al mes propone las mejoras compatibles de las bibliotecas y de las piezas
+# de los flujos. Cada propuesta pasa las pruebas y no se aplica hasta que alguien la
+# acepta. Los saltos de versión que obligan a cambiar código se hacen a mano. Las
+# correcciones de seguridad no dependen de este archivo: se activan en Settings →
+# Advanced Security.
 version: 2
 updates:
   - package-ecosystem: cargo
@@ -9,6 +12,10 @@ updates:
     groups:
       bibliotecas:
         patterns: ["*"]
+    ignore:
+      # En las versiones 0.x de Rust también rompe el segundo número.
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
   - package-ecosystem: github-actions
     directories: [/, /.github/actions/rust]
     schedule:
@@ -16,3 +23,6 @@ updates:
     groups:
       flujos:
         patterns: ["*"]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]

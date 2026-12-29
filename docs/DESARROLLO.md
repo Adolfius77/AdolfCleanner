@@ -31,7 +31,7 @@ GitHub hace casi todo en sus propios equipos, con los flujos de `.github/workflo
 | Si llega a `main` un número de versión nuevo | Además fabrica el programa, lo abre en un Windows limpio, lo analiza con Microsoft Defender, lo publica y pone al día la página. Si un paso falla, no se publica nada. |
 | Con cada cambio en una rama `prueba/…` | Hace el mismo recorrido sin publicar. |
 | Cada lunes | Vuelve a analizar el archivo publicado con las definiciones del día y avisa por correo si algo lo marca. GitHub lo pausa tras 60 días sin cambios en el repositorio. |
-| Cada mes | Propone poner al día las bibliotecas. Nada cambia hasta que alguien acepta la propuesta. |
+| Cada mes | Propone las mejoras compatibles de las bibliotecas. Nada cambia hasta que alguien acepta la propuesta. Los saltos de versión que obligan a cambiar código se hacen a mano. |
 
 Para publicar:
 
