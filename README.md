@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/img/resumen.png" width="830" alt="Pantalla Resumen, con la salud del PC, el botón Subir FPS y el uso del procesador, la memoria, la gráfica y el disco">
+  <img src="docs/img/resumen.webp" width="830" alt="Pantalla Resumen, con la salud del PC, el botón Subir FPS y el uso del procesador, la memoria, la gráfica y el disco">
 </p>
 
 ## Qué hace
@@ -33,12 +33,12 @@
 Está en 14 idiomas y puedes añadir el tuyo.
 
 <p align="center">
-  <img src="docs/img/turbo.png" width="400" alt="Turbo, con los pasos que más FPS dan ordenados de más a menos ganancia">
-  <img src="docs/img/medidor.png" width="400" alt="Medidor, con los FPS de un juego antes y después de un cambio">
+  <img src="docs/img/turbo.webp" width="400" alt="Turbo, con los pasos que más FPS dan ordenados de más a menos ganancia">
+  <img src="docs/img/medidor.webp" width="400" alt="Medidor, con los FPS de un juego antes y después de un cambio">
 </p>
 <p align="center">
-  <img src="docs/img/latencia.png" width="400" alt="Latencia, con los ajustes que hacen que el PC responda antes">
-  <img src="docs/img/limpieza.png" width="400" alt="Limpieza, con lo que ocupa un disco y lo que se puede borrar">
+  <img src="docs/img/latencia.webp" width="400" alt="Latencia, con los ajustes que hacen que el PC responda antes">
+  <img src="docs/img/limpieza.webp" width="400" alt="Limpieza, con lo que ocupa un disco y lo que se puede borrar">
 </p>
 <p align="center"><sub>Las imágenes usan datos de ejemplo. No son resultados medidos.</sub></p>
 
