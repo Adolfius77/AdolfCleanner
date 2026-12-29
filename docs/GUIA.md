@@ -239,6 +239,7 @@ AdolfCleanner no fuerza la eliminación de programas dañados ni borra claves de
 - **Iniciar con Windows** guarda en el inicio de sesión del usuario (`HKCU\...\Run`) la ruta de este ejecutable con `--tray`: se abre en la bandeja sin mostrar la ventana.
 - **Perfil FPS automático** vigila cada 3 segundos si se abre un juego. Le da prioridad y lo restaura al cerrarlo. Solo pone apps en segundo plano si tú las elegiste antes para ese mismo juego (ver *Perfiles por juego*); no toca otros ajustes. Si terminas el perfil a mano, no vuelve a activarse con ese mismo juego. Con esta opción, cerrar la ventana deja AdolfCleanner en la bandeja; **Salir** en el menú de la bandeja lo cierra.
 - **Restaurar todo** devuelve en un paso los ajustes de Windows, el inicio automático de apps, la GPU elegida por juego, las prioridades, el Perfil FPS, los ajustes de Turbo y los perfiles de juegos con respaldo válido. Se omiten los cambios posteriores. No recupera archivos eliminados ni programas desinstalados.
+- **Buscar versión nueva** abre en tu navegador la última versión publicada. En la misma fila ves la que tienes. Consulta [Actualizar](#actualizar).
 - Solo se abre una copia de la app: si ya está abierta (o en la bandeja), se muestra esa ventana.
 
 ## Colores de la interfaz
@@ -265,8 +266,9 @@ Adi es un robot limpiador original, dibujado con formas vectoriales. Aparece en 
 
 La app no busca versiones nuevas por su cuenta. Para actualizarla:
 
-1. Cierra la que tengas abierta. Si está en la bandeja de Windows, haz clic derecho sobre el icono y elige **Salir**.
-2. Baja la nueva desde la [página principal](../README.md#descargar) y sustituye el archivo anterior.
+1. En **Ajustes**, pulsa **Buscar versión nueva**. Si el número de la página es mayor que el tuyo, baja `AdolfCleanner.exe`. La 0.9.2 no tiene ese botón: baja la nueva desde la [página principal](../README.md#descargar).
+2. Cierra la app. Si está en la bandeja de Windows, haz clic derecho sobre el icono y elige **Salir**.
+3. Sustituye el archivo anterior por el nuevo.
 
 Tus ajustes y los valores guardados para deshacer se conservan.
 

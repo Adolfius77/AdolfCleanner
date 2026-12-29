@@ -946,6 +946,10 @@ fn every_screen(share: usize) -> Result<()> {
                         assert!(controls.iter().any(|t| t.1 == Command::Find));
                         assert!(controls.iter().any(|t| t.1 == Command::Refresh));
                     }
+                    if stage == 8 {
+                        let release = Command::Open(crate::optimize::Shortcut::Release);
+                        assert!(controls.iter().any(|t| t.1 == release));
+                    }
                     if stage == 0 {
                         let cached = c.brand.borrow();
                         let (px, Some(bitmap)) = cached.as_ref().unwrap() else {

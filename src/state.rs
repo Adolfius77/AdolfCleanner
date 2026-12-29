@@ -184,7 +184,8 @@ pub enum Command {
         undo: bool,
         only: Option<Setting>,
     },
-    OpenSettings(Shortcut),
+    /// Abre algo fuera de la app: Windows o el navegador.
+    Open(Shortcut),
     /// Acción de una recomendación de Tu equipo.
     Advise(Act),
     Scan(bool),
@@ -718,6 +719,17 @@ impl State {
     pub fn logged(&mut self, msg: String) {
         self.journal.add(&msg);
         self.notice = Some((msg, Instant::now()));
+    }
+    fn open(&mut self, shortcut: Shortcut) {
+        if shortcut.open() {
+            return;
+        }
+        let problem = "Windows no pudo abrir esta sección.".into();
+        if self.page == Page::Optimize {
+            self.optimizer.feedback = Some((false, problem));
+        } else {
+            self.logged(problem);
+        }
     }
     fn scan(&mut self, saved: bool, task: Option<(Action, Vec<Item>)>) {
         if self.busy() {
@@ -1395,10 +1407,9 @@ impl State {
                     self.dialog = Some(Dialog::Optimize(plan));
                 }
             }
-            Command::OpenSettings(shortcut) => {
-                if self.page == Page::Optimize && !self.tuning() && !shortcut.open() {
-                    self.optimizer.feedback =
-                        Some((false, "Windows no pudo abrir esta sección.".into()));
+            Command::Open(shortcut) => {
+                if self.page == Page::Settings || self.page == Page::Optimize && !self.tuning() {
+                    self.open(shortcut);
                 }
             }
             Command::Advise(act) => {
@@ -1406,16 +1417,7 @@ impl State {
                     return;
                 }
                 match act {
-                    Act::Open(shortcut) => {
-                        if !shortcut.open() {
-                            const PROBLEM: &str = "Windows no pudo abrir esta sección.";
-                            if self.page == Page::Optimize {
-                                self.optimizer.feedback = Some((false, PROBLEM.into()));
-                            } else {
-                                self.logged(PROBLEM.into());
-                            }
-                        }
-                    }
+                    Act::Open(shortcut) => self.open(shortcut),
                     Act::Fps => self.handle(Command::Go(Page::Fps)),
                     Act::DedicatedGpu(id) => {
                         if let Some(app) = self.apps.iter().find(|a| a.id == id) {

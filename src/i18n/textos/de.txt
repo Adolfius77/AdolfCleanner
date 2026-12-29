@@ -126,6 +126,9 @@ Automatisches FPS-Profil
 Priorisiert Spiele beim Start und setzt beim Beenden alles zurück.
 Maskottchen
 Adi begleitet dich in der Übersicht und meldet, wenn etwas wichtig ist.
+Version {}
+Vergleiche diese Nummer mit der auf der Download-Seite.
+Nach Updates suchen
 {n} s
 Aktiviert
 Deaktiviert
@@ -342,7 +345,7 @@ maus mouse tastatur animationen effekte
 rückgängig wiederherstellen zurück original
 hintergrund prozesse programme priorität schließen
 verlauf protokoll änderungen
-optionen konfiguration maskottchen adi sprache design dunkel hell language
+optionen konfiguration maskottchen adi sprache design dunkel hell language aktualisieren update version neue herunterladen
 start hauptseite
 
 # Optimizar todo

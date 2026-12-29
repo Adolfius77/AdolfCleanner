@@ -126,6 +126,9 @@ Profilo FPS automatico
 Dà priorità al gioco quando si apre e ripristina alla chiusura. Resta vicino all'orologio.
 Mascotte
 Adi ti accompagna in Riepilogo e avvisa se qualcosa richiede attenzione.
+Versione {}
+Confronta questo numero con quello della pagina di download.
+Cerca aggiornamenti
 {n} s
 Attivato
 Disattivato
@@ -342,7 +345,7 @@ mouse tastiera animazioni visivo
 annullare recuperare ripristinare tornare originale
 secondo piano processi programmi priorità chiudere
 cronologia registro modifiche
-preferenze configurazione mascotte adi lingua tema scuro chiaro language
+preferenze configurazione mascotte adi lingua tema scuro chiaro language aggiornare aggiornamento versione nuova scaricare
 inizio principale
 
 # Optimizar todo

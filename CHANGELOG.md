@@ -1,5 +1,9 @@
 # Novedades
 
+## 0.9.3
+
+- **Ajustes** muestra qué versión tienes, y **Buscar versión nueva** abre en tu navegador la última publicada. La app sigue sin conectarse por su cuenta.
+
 ## 0.9.2
 
 - Los miles y los porcentajes se escriben como en cada idioma: «512,334» y «+36%» en inglés, «512.334» y «+36 %» en alemán.

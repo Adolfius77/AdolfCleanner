@@ -126,6 +126,9 @@ Otomatik FPS Profili
 Oyun açılınca öncelik verir, kapanınca geri yükler. Saatin yanında kalır.
 Maskot
 Adi, Özet'te sana eşlik eder ve ilgi isteyen bir şey olursa uyarır.
+Sürüm {}
+Bu numarayı indirme sayfasındakiyle karşılaştır.
+Güncelleme ara
 {n} sn
 Açık
 Kapalı
@@ -342,7 +345,7 @@ fare mouse klavye animasyonlar görsel
 geri al kurtar eski haline dön asıl
 arka plan işlemler programlar öncelik kapat
 geçmiş kayıt değişiklikler
-tercihler yapılandırma maskot adi dil tema koyu açık language
+tercihler yapılandırma maskot adi dil tema koyu açık language güncelle güncelleme sürüm yeni indir
 başlangıç ana sayfa
 
 # Optimizar todo

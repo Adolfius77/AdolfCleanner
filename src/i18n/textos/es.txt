@@ -126,6 +126,9 @@ Perfil FPS automático
 Prioriza el juego al abrirlo y lo restaura al cerrarlo. Sigue en la bandeja.
 Mascota
 Adi te acompaña en Resumen y avisa si algo necesita atención.
+Versión {}
+Compara este número con el de la página de descarga.
+Buscar versión nueva
 {n} s
 Activado
 Desactivado
@@ -342,7 +345,7 @@ ratón mouse teclado animaciones visual
 deshacer recuperar revertir volver original
 segundo plano procesos programas prioridad cerrar
 historial registro cambios
-preferencias configuración mascota adi idioma tema oscuro claro language
+preferencias configuración mascota adi idioma tema oscuro claro language actualizar versión nueva descarga
 inicio principal
 
 # Optimizar todo

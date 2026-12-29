@@ -126,6 +126,9 @@ Profil FPS otomatis
 Mengutamakan game saat dibuka dan memulihkan saat ditutup. Tetap di dekat jam.
 Maskot
 Adi menemanimu di Ringkasan dan memberi tahu jika ada yang perlu diperhatikan.
+Versi {}
+Bandingkan nomor ini dengan yang ada di halaman unduhan.
+Periksa pembaruan
 {n} dtk
 Aktif
 Nonaktif
@@ -342,7 +345,7 @@ mouse keyboard animasi visual
 batalkan pulihkan kembali asli
 latar belakang proses program prioritas tutup
 riwayat catatan perubahan
-preferensi konfigurasi maskot adi bahasa tema gelap terang language
+preferensi konfigurasi maskot adi bahasa tema gelap terang language perbarui pembaruan versi baru unduh
 awal utama
 
 # Optimizar todo

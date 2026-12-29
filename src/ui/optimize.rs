@@ -113,28 +113,7 @@ impl View<'_> {
             );
             for (i, (title, link)) in links.into_iter().enumerate() {
                 let r = rect(X + 162. + i as f32 * (link_w + 10.), top, link_w, 40.);
-                let hot = !busy && self.target(r, Command::OpenSettings(link));
-                c.fill(
-                    r,
-                    10.,
-                    self.tone(r, 0, if hot { colors.dim } else { colors.card }),
-                );
-                c.stroke(r, 10., colors.line, 1.);
-                c.text(
-                    rect(r.x + 14., r.y, r.w - 42., r.h),
-                    title,
-                    14,
-                    self.tone(r, 1, if hot { colors.accent } else { colors.text }),
-                    Bold,
-                    Left,
-                );
-                c.icon(
-                    r.x + r.w - 20.,
-                    r.y + 21.,
-                    "\u{e8a7}",
-                    13,
-                    self.tone(r, 2, if hot { colors.accent } else { colors.muted }),
-                );
+                self.outside(r, title, (!busy).then_some(Command::Open(link)));
             }
         }
         let footer = (top + 72.).min(c.h - 71.);
@@ -221,7 +200,7 @@ impl View<'_> {
             rect(end - 208., 190., 187., 36.),
             "Ver todas en Windows",
             Secondary,
-            Command::OpenSettings(Shortcut::Startup),
+            Command::Open(Shortcut::Startup),
         );
         if list.is_empty() {
             c.icon(X + w / 2., 321., PC, 28, colors.accent);

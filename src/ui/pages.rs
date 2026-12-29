@@ -526,7 +526,6 @@ impl View<'_> {
         let s = self.state;
         let w = self.w;
         let end = X + w;
-        const ROW: f32 = 61.;
         let rows = [
             (
                 "Lecturas en tiempo real",
@@ -549,28 +548,39 @@ impl View<'_> {
                 "Mascota",
                 "Adi te acompaña en Resumen y avisa si algo necesita atención.",
             ),
+            (
+                concat!("Versión ", env!("CARGO_PKG_VERSION")),
+                "Compara este número con el de la página de descarga.",
+            ),
         ];
-        c.panel(rect(X, TOP, w, ROW * rows.len() as f32));
+        let promises = [
+            "Los análisis son locales. AdolfCleanner no envía tus archivos ni tus métricas a internet.",
+            "La prioridad de las aplicaciones se restaura al cerrar AdolfCleanner normalmente.",
+            "El resguardo mueve archivos dentro del mismo disco. Solo el borrado libera espacio.",
+        ];
+        let privacy = 64. + promises.len() as f32 * 32.;
+        // En una ventana baja las filas se juntan un poco para que quepa todo.
+        let row = ((c.h - TOP - privacy - 40.) / rows.len() as f32).min(61.);
+        let middle = |i: usize| TOP + (i as f32 + 0.5) * row;
+        c.panel(rect(X, TOP, w, row * rows.len() as f32));
         for (i, (title, desc)) in rows.iter().enumerate() {
-            let y = TOP + i as f32 * ROW;
+            let y = middle(i);
             if i > 0 {
-                c.line(X + 24., y, end - 24., y, colors.line, 1.);
+                let edge = y - row / 2.;
+                c.line(X + 24., edge, end - 24., edge, colors.line, 1.);
             }
             c.text(
-                rect(X + 24., y + 6., w - 283., 28.),
+                rect(X + 24., y - 24.5, w - 283., 28.),
                 title,
                 16,
                 colors.text,
                 Bold,
                 Left,
             );
+            // Los botones ocupan más que los interruptores.
+            let taken = if matches!(i, 0 | 2 | 6) { 283. } else { 198. };
             c.text(
-                rect(
-                    X + 24.,
-                    y + 31.,
-                    w - if i == 0 || i == 2 { 283. } else { 198. },
-                    24.,
-                ),
+                rect(X + 24., y + 0.5, w - taken, 24.),
                 desc,
                 13,
                 colors.sub,
@@ -578,10 +588,9 @@ impl View<'_> {
                 Left,
             );
         }
-        let at = |i: f32| TOP + i * ROW + 10.5;
         for (i, t) in crate::preferences::INTERVALS.into_iter().enumerate() {
             self.button(
-                rect(end - 234. + i as f32 * 73., at(0.), 64., 40.),
+                rect(end - 234. + i as f32 * 73., middle(0) - 20., 64., 40.),
                 &format!("{} s", t as f32 / 1000.),
                 if s.prefs.interval == t {
                     Primary
@@ -591,33 +600,34 @@ impl View<'_> {
                 Command::Interval(t),
             );
         }
-        for (row, on, cmd) in [
-            (1., s.prefs.pause, Command::Pause),
-            (3., s.autostart, Command::ToggleAutostart),
-            (4., s.auto_fps, Command::ToggleAutoFps),
-            (5., s.prefs.mascot, Command::ToggleMascot),
+        for (i, on, cmd) in [
+            (1, s.prefs.pause, Command::Pause),
+            (3, s.autostart, Command::ToggleAutostart),
+            (4, s.auto_fps, Command::ToggleAutoFps),
+            (5, s.prefs.mascot, Command::ToggleMascot),
         ] {
-            let hit = rect(X + 7., at(row) - 7., w - 14., 54.);
+            let y = middle(i);
+            let hit = rect(X + 7., y - row / 2. + 3.5, w - 14., row - 7.);
             let hot = self.target(hit, cmd);
             c.tint(hit, 10., colors.text, 0.035 * self.glow(hit, hot));
             c.text(
-                rect(end - 172., at(row), 94., 40.),
+                rect(end - 172., y - 20., 94., 40.),
                 if on { "Activado" } else { "Desactivado" },
                 13,
                 if on { colors.accent } else { colors.muted },
                 Bold,
                 Right,
             );
-            self.switch(end - 24., at(row) + 20., on, hot);
+            self.switch(end - 24., y, on, hot);
         }
-        self.language_button(rect(end - 234., at(2.), 210., 40.));
-        let y = TOP + ROW * rows.len() as f32 + 16.;
-        let lines = [
-            "Los análisis son locales. AdolfCleanner no envía tus archivos ni tus métricas a internet.",
-            "La prioridad de las aplicaciones se restaura al cerrar AdolfCleanner normalmente.",
-            "El resguardo mueve archivos dentro del mismo disco. Solo el borrado libera espacio.",
-        ];
-        c.panel(rect(X, y, w, 64. + lines.len() as f32 * 32.));
+        self.language_button(rect(end - 234., middle(2) - 20., 210., 40.));
+        self.outside(
+            rect(end - 234., middle(6) - 20., 210., 40.),
+            "Buscar versión nueva",
+            Some(Command::Open(crate::optimize::Shortcut::Release)),
+        );
+        let y = TOP + row * rows.len() as f32 + 16.;
+        c.panel(rect(X, y, w, privacy));
         c.icon(X + 34., y + 32., SHIELD, 20, colors.accent);
         c.text(
             rect(X + 56., y + 10., w - 260., 42.),
@@ -634,7 +644,7 @@ impl View<'_> {
             Secondary,
             Command::RestoreAll,
         );
-        for (i, line) in lines.iter().enumerate() {
+        for (i, line) in promises.iter().enumerate() {
             let ly = y + 58. + i as f32 * 32.;
             c.dot(X + 32., ly + 15., 2.6, colors.accent);
             c.text(

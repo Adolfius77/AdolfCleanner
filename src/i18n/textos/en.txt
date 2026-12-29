@@ -126,6 +126,9 @@ Automatic FPS profile
 Prioritizes a game when it opens and restores when it closes. Stays in the tray.
 Mascot
 Adi keeps you company in Overview and tells you if something needs attention.
+Version {}
+Compare this number with the one on the download page.
+Check for updates
 {n} s
 On
 Off
@@ -342,7 +345,7 @@ mouse keyboard animations visual effects
 undo recover revert back original
 background processes programs priority close
 history log changes
-preferences configuration mascot adi language theme dark light
+preferences configuration mascot adi language theme dark light update version new download
 home main start
 
 # Optimizar todo

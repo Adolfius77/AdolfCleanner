@@ -49,6 +49,8 @@ Está en 14 idiomas y puedes añadir el tuyo.
 
 Necesitas Windows 10 u 11 de 64 bits. Los ajustes de la gráfica son para NVIDIA; lo demás funciona en cualquier equipo.
 
+¿Ya la usas? Pulsa **Ajustes → Buscar versión nueva**, cierra la app y sustituye el archivo anterior. Tus ajustes se conservan.
+
 > [!NOTE]
 > **¿Aparece «Windows protegió su PC»?** Windows avisa cuando una app es nueva y no está firmada, como esta. Comprueba que la has bajado de esta página y pulsa **Más información → Ejecutar de todas formas**.
 

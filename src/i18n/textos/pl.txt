@@ -126,6 +126,9 @@ Automatyczny Profil FPS
 Daje grze pierwszeństwo po otwarciu i przywraca po zamknięciu. Działa w zasobniku.
 Maskotka
 Adi towarzyszy ci w Przeglądzie i ostrzega, gdy coś wymaga uwagi.
+Wersja {}
+Porównaj ten numer z numerem na stronie pobierania.
+Sprawdź aktualizacje
 {n} s
 Włączone
 Wyłączone
@@ -342,7 +345,7 @@ mysz mouse klawiatura animacje wizualne
 cofnij odzyskaj przywróć powrót oryginał
 tło procesy programy priorytet zamknij
 historia rejestr zmiany
-preferencje konfiguracja maskotka adi język motyw ciemny jasny language
+preferencje konfiguracja maskotka adi język motyw ciemny jasny language aktualizacja aktualizuj wersja nowa pobierz
 start główna
 
 # Optimizar todo

@@ -123,7 +123,7 @@ impl Destination {
             Self::Page(Page::Processes) => "segundo plano procesos programas prioridad cerrar",
             Self::Page(Page::History) => "historial registro cambios",
             Self::Page(Page::Settings) => {
-                "preferencias configuración mascota adi idioma tema oscuro claro language"
+                "preferencias configuración mascota adi idioma tema oscuro claro language actualizar versión nueva descarga"
             }
             _ => "inicio principal",
         }
@@ -262,6 +262,9 @@ mod tests {
         assert!(q.selected().is_none());
         q.type_char('\u{8}');
         assert_eq!(q.results.len(), 1);
+        let mut q = Finder::default();
+        "version nueva".chars().for_each(|c| q.type_char(c));
+        assert_eq!(q.selected(), Some(Destination::Page(Page::Settings)));
         assert_eq!(fold("RATÓN ÜBER"), "raton uber");
         assert_eq!(fold("İnput Gecikmesi Łącze"), "input gecikmesi lacze");
         assert_eq!(fold("Очистка"), "очистка");

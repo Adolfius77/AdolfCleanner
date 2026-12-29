@@ -47,6 +47,8 @@ It comes in 14 languages, and you can add your own.
 
 You need 64-bit Windows 10 or 11. The graphics card settings are for NVIDIA; everything else works on any PC.
 
+Already using it? Choose **Settings → Check for updates**, close the app and replace the old file. Your settings are kept.
+
 > [!NOTE]
 > **Do you see "Windows protected your PC"?** Windows warns you when an app is new and unsigned, like this one. Check that you downloaded it from this page and choose **More info → Run anyway**.
 

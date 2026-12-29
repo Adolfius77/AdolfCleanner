@@ -126,6 +126,9 @@ Profil FPS automatique
 Priorise le jeu à l'ouverture et restaure à la fermeture. Reste près de l'horloge.
 Mascotte
 Adi t'accompagne dans Résumé et te prévient si quelque chose demande ton attention.
+Version {}
+Compare ce numéro avec celui de la page de téléchargement.
+Voir les mises à jour
 {n} s
 Activé
 Désactivé
@@ -342,7 +345,7 @@ souris mouse clavier animations visuel
 défaire récupérer annuler revenir origine
 arrière-plan processus programmes priorité fermer
 historique journal changements
-préférences configuration mascotte adi langue thème sombre clair language
+préférences configuration mascotte adi langue thème sombre clair language mise à jour version nouvelle télécharger
 accueil principal
 
 # Optimizar todo

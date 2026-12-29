@@ -58,6 +58,7 @@ const WARNING: &str = "\u{e7ba}";
 const MOUSE: &str = "\u{e962}";
 const GLOBE: &str = "\u{e774}";
 const ROUTER: &str = "\u{e968}";
+const OUTSIDE: &str = "\u{e8a7}";
 
 #[derive(Clone, Copy, PartialEq, Eq)]
 enum Style {
@@ -256,6 +257,27 @@ impl View<'_> {
             }
         };
         self.c.text(r.label(), s, 14, ink, Bold, Center);
+    }
+    /// Botón que abre algo fuera de la app. Sin `cmd` se dibuja, pero no se pulsa.
+    fn outside(&mut self, r: Rect, text: &str, cmd: Option<Command>) {
+        let c = self.c;
+        let colors = c.colors;
+        let hot = cmd.is_some_and(|cmd| self.target(r, cmd));
+        let rest = mix(colors.card, colors.dim, 0.4);
+        let fill = self.tone(r, 0, if hot { colors.dim } else { rest });
+        let ink = self.tone(r, 1, if hot { colors.accent } else { colors.text });
+        let mark = self.tone(r, 2, if hot { colors.accent } else { colors.muted });
+        c.fill(r, 10., fill);
+        c.stroke(r, 10., colors.line, 1.);
+        c.text(
+            rect(r.x + 14., r.y, r.w - 42., r.h),
+            text,
+            14,
+            ink,
+            Bold,
+            Left,
+        );
+        c.icon(r.x + r.w - 20., r.y + r.h / 2. + 1., OUTSIDE, 13, mark);
     }
     fn action(&mut self, r: Rect, text: &str, icon: &str, cmd: Command) {
         let hot = self.target(r, cmd);

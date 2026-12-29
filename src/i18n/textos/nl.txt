@@ -126,6 +126,9 @@ Automatisch FPS-profiel
 Geeft de game voorrang bij het openen en herstelt bij het sluiten. Blijft bij de klok.
 Mascotte
 Adi houdt je gezelschap in Overzicht en waarschuwt als iets aandacht nodig heeft.
+Versie {}
+Vergelijk dit nummer met dat op de downloadpagina.
+Naar updates zoeken
 {n} s
 Aan
 Uit
@@ -342,7 +345,7 @@ muis mouse toetsenbord animaties visueel
 ongedaan maken terugzetten origineel herstellen
 achtergrond processen programma's prioriteit sluiten
 geschiedenis logboek wijzigingen
-voorkeuren configuratie mascotte adi taal thema donker licht language
+voorkeuren configuratie mascotte adi taal thema donker licht language bijwerken update versie nieuwe downloaden
 start hoofdpagina
 
 # Optimizar todo
