@@ -1,0 +1,21 @@
+# Novedades
+
+## 0.9.2
+
+- Los miles y los porcentajes se escriben como en cada idioma: «512,334» y «+36%» en inglés, «512.334» y «+36 %» en alemán.
+
+## 0.9.1
+
+- La página Input lag se llama ahora **Latencia**. Su nombre y el de **Turbo** salen en el idioma elegido, y el buscador la sigue encontrando si escribes «input lag».
+- Los tamaños, los Hz, los milisegundos y la velocidad de la red usan las unidades de cada idioma.
+
+## 0.9.0
+
+- **14 idiomas** y la opción de añadir cualquier otro con un archivo de traducción. Consulta [Idioma](docs/GUIA.md#idioma).
+- **Optimizar todo** reúne en una sola revisión Windows, la gráfica, la latencia, el Perfil FPS automático y los gráficos de tus juegos.
+- **Medidor** explica qué frena el juego, cuenta los tirones y dice qué ajustes cambiaron entre una medición y otra.
+- **Tu equipo** revisa el montaje: cable de la pantalla, conexión de la gráfica, RAM, memoria virtual y Resizable BAR.
+- **Latencia → Conexión** averigua si el lag en línea nace en tu casa o en tu proveedor.
+- **Fortnite, GTA V, GTA V Enhanced y FiveM** tienen perfil gráfico propio.
+- **Desinstalar → Quitar varias** quita de una vez las apps de Windows que no usas.
+- **Actividad** conserva lo que hizo la app otros días.

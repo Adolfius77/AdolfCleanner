@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128" width="512" height="512">
+  <title>AdolfCleanner</title>
+  <defs>
+    <linearGradient id="bg" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop stop-color="#248bff"/><stop offset=".5" stop-color="#0d56e5"/><stop offset="1" stop-color="#3021a8"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#ffffff" stop-opacity=".4"/><stop offset=".46" stop-color="#daecff" stop-opacity="0"/><stop offset="1" stop-color="#04063c" stop-opacity=".3"/>
+    </linearGradient>
+    <linearGradient id="cool" x1=".15" y1=".85" x2=".75" y2="0">
+      <stop stop-color="#6396ff"/><stop offset=".52" stop-color="#75d8ff"/><stop offset="1" stop-color="#a2f6ff"/>
+    </linearGradient>
+    <linearGradient id="white" x1=".2" y1=".4" x2="1" y2=".7">
+      <stop stop-color="#fff"/><stop offset=".56" stop-color="#f4faff"/><stop offset=".82" stop-color="#deeaff"/><stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="wing" x1=".03" y1=".84" x2="1" y2=".35">
+      <stop stop-color="#609aff"/><stop offset=".42" stop-color="#4ed3ff"/><stop offset="1" stop-color="#b1ffff"/>
+    </linearGradient>
+    <path id="tile" d="M64 2C88 2 100 2 109 8Q116 12 120 19C126 28 126 40 126 64S126 100 120 109Q116 116 109 120C100 126 88 126 64 126S28 126 19 120Q12 116 8 109C2 100 2 88 2 64S2 28 8 19Q12 12 19 8C28 2 40 2 64 2Z"/>
+  </defs>
+  <use xlink:href="#tile" fill="url(#bg)"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#rim)" stroke-width="1"/>
+  <path fill="url(#cool)" d="M102.5 38.04A47 47 0 1 0 28 95.21L41.4 83.96A29.5 29.5 0 1 1 88.17 48.08Z"/>
+  <path fill="#244bba" opacity=".33" d="M23.35 88.6 35.85 73.8Q37 78.8 41.4 83.96L28.5 95Q25.4 91.9 23.35 88.6Z"/>
+  <path fill="url(#white)" d="M21 100 56 49Q61 42 70 42H76L98 100H89Q78 100 74 90L65 65 48 91Q42 100 30 100Z"/>
+  <path fill="#0144b9" opacity=".31" d="M69.32 77 86.24 69 89.84 78.5Q81 83.7 73.1 87.5Z"/>
+  <path fill="url(#wing)" d="M114 47Q103 78 54 85L65.72 67Q88 67 114 47Z"/>
+</svg>

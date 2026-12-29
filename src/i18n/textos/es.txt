@@ -1,0 +1,1306 @@
+# Marco, menú y Ajustes
+Modo oscuro
+Juegos
+Este equipo
+Diagnóstico
+Nada se borra sin confirmar
+Actualizar
+En vivo
+{n} de {n}
+{n} – {n} de {n}
+Resumen
+Optimizar PC
+Turbo
+Latencia
+Biblioteca
+Perfil FPS
+Gráficos
+Medidor
+Aplicaciones
+Limpieza
+Desinstalar
+Actividad
+Ajustes
+Perfiles de juegos
+Ajustes de Windows · {n}
+Ajustes de Turbo · {n}
+Inicio automático · {n} apps
+GPU de juegos · {n}
+Prioridad de apps y Perfil FPS · {n}
+{} no llegó a abrirse. Pulsa Jugar de nuevo cuando quieras.
+Perfil FPS aplicado · {}
+Perfil FPS automático · {}
+Perfil FPS automático · {} · {n} apps como la última vez
+Partida
+Perfil FPS finalizado
+Ajustes restaurados
+Quedan ajustes por restaurar en Perfil FPS.
+{n} sin cambios
+Análisis completado
+Operación interrumpida. Revisa los valores de Windows.
+No se pudo completar la tarea. Repite el análisis.
+Finaliza el perfil FPS antes de abrir otro juego.
+Abriendo {} · El Perfil FPS se aplicará al empezar la partida
+No se pudo abrir {}. Ábrelo desde su lanzador.
+Historial borrado.
+No se pudo borrar el historial.
+Diagnóstico copiado. Pégalo donde pidas ayuda; no incluye tu nombre ni rutas.
+No se pudo copiar el diagnóstico. Inténtalo de nuevo.
+Finaliza el perfil FPS antes de guardar otros cambios en Windows.
+Windows no pudo abrir esta sección.
+Espera a que termine la búsqueda de juegos.
+No hay cambios de AdolfCleanner que restaurar.
+Finaliza el perfil FPS para ajustar otras aplicaciones.
+Prioridad restaurada
+Windows no permitió restaurar la prioridad.
+Windows no guardó el inicio automático.
+No se pudo guardar la preferencia.
+No se pudo abrir la carpeta.
+Windows no pudo abrir Configuración.
+Windows no pudo abrir esta ubicación.
+Windows no pudo abrir el Sensor de almacenamiento.
+Perfil FPS activado
+Gráficos restaurados.
+Perfil guardado. Abre el juego para probarlo.
+Prioridades y Perfil FPS restaurados
+Quedan prioridades por restaurar.
+Perfiles de juegos restaurados.
+Quedan perfiles de juegos por restaurar.
+GPU restaurada en {n} juegos
+GPU dedicada
+{} · {}
+Deja más recursos para lo que estás haciendo
+Prioriza un juego abierto o pon en segundo plano las apps que no estás usando.
+Tu juego tendrá preferencia hasta que desactives el modo o cierres AdolfCleanner.
+Desactivar
+APLICACIÓN
+CPU
+MEMORIA
+PRIORIDAD
+Abre una aplicación y actualiza la lista.
+Restaurar
+Sin ajustes
+Priorizar
+Segundo plano
+El consumo corresponde a la ventana principal de cada app.
+Volver a analizar
+Analizar ahora
+Aplicando tu selección…
+Te avisaremos cuando termine. Puedes seguir usando AdolfCleanner.
+Analizando archivos…
+Puedes cambiar de sección. El análisis solo lee información de los archivos.
+Encuentra espacio para tus juegos
+Busca archivos temporales e informes de error de más de una semana y descargas grandes que llevan un mes sin cambios.
+Nada se mueve ni se elimina sin que lo confirmes.
+Análisis parcial
+Algunos archivos se omitieron
+archivo
+archivos
+Desmarcar todo
+Seleccionar todo
+ARCHIVO
+TIPO
+ANTIGÜEDAD
+TAMAÑO
+No hay archivos en resguardo.
+No se encontraron archivos que cumplan los criterios.
+{n} días
+Seleccionar solo temporales
+Restaurar devuelve cada archivo a su ubicación original. No se sobrescriben archivos.
+Seleccionar todo incluye todas las páginas. Pulsa el icono de información para ver cada archivo.
+Incluye {n} de tu carpeta Descargas
+Eliminar todo
+Eliminar
+Lo que ha hecho la app, también otros días. Se guarda solo en tu PC.
+Copiar diagnóstico
+Aún no hay actividad.
+Lecturas en tiempo real
+Cada cuánto se leen la CPU, la memoria, la GPU y el disco.
+Pausar al minimizar
+Suspende las lecturas para reducir el consumo de AdolfCleanner.
+Idioma
+Elige un idioma o añade el tuyo.
+Iniciar con Windows
+Se abre en la bandeja al iniciar sesión, sin mostrar la ventana.
+Perfil FPS automático
+Prioriza el juego al abrirlo y lo restaura al cerrarlo. Sigue en la bandeja.
+Mascota
+Adi te acompaña en Resumen y avisa si algo necesita atención.
+{n} s
+Activado
+Desactivado
+Los análisis son locales. AdolfCleanner no envía tus archivos ni tus métricas a internet.
+La prioridad de las aplicaciones se restaura al cerrar AdolfCleanner normalmente.
+El resguardo mueve archivos dentro del mismo disco. Solo el borrado libera espacio.
+Privacidad y seguridad
+Restaurar todo
+Exportar lista
+Se guardará un archivo HTML en Descargas con los resultados de todas las páginas del filtro actual. Incluye nombre, editor, versión, disco, tamaño y fecha.
+Guardar HTML
+Optimizar los gráficos de tus juegos
+· {}
+Cierra los juegos antes de seguir. Se guarda la configuración de cada uno y podrás restaurarla desde Gráficos o desde Restaurar todo.
+Optimizar
+¿Se ve bien la pantalla?
+Se restaurará en {n} segundos.
+La pantalla vuelve ahora a la resolución de antes. Al pulsar Jugar pasará a 1080p y se restaurará al cerrar el juego.
+La resolución original volverá al terminar el perfil. Si prefieres conservar la nitidez de antes, pulsa Volver.
+Sí, activar
+Conservar
+¿Volver a abrirla al iniciar sesión?
+Se recuperará la configuración anterior de esta aplicación. El cambio se notará la próxima vez que inicies sesión.
+¿Evitar que se abra al iniciar sesión?
+La aplicación seguirá instalada y podrás abrirla cuando quieras. Si está abierta, seguirá funcionando. Puedes deshacer el cambio en Inicio automático.
+Cierra los juegos. Se restaurarán los ajustes con respaldo y se omitirán cambios posteriores. No recupera archivos borrados ni programas desinstalados.
+Restaurar ajustes
+AdolfCleanner recuperará los valores anteriores que guardó en este equipo. Se omitirán los ajustes que hayan cambiado desde que los revisaste.
+Confirmar cambios
+Los cambios se guardarán en Windows. Algunos se notan al volver a iniciar sesión o al abrir el juego de nuevo. Puedes deshacerlos en Optimizar PC.
+Aplicar cambios
+¿Usar la GPU dedicada en este juego?
+Windows lo abrirá con la GPU de alto rendimiento a partir de la próxima vez. Puedes restaurarlo en Optimizar PC > Tu equipo.
+Usar GPU dedicada
+¿Restaurar la GPU de tus juegos?
+Juegos con GPU elegida por AdolfCleanner
+Windows volverá a elegir la GPU por su cuenta en esos juegos. Si cambiaste alguno después, se respeta tu elección.
+El procesador dará preferencia a este juego mientras AdolfCleanner esté abierto. Puedes desactivarlo cuando quieras.
+Esta aplicación se quedará abierta con menos prioridad. Puede responder más lento mientras usas otras apps.
+Aplicar ajuste
+{n} días desde la última modificación.
+Puede contener datos de una sesión anterior. Cierra la app que lo generó antes de eliminarlo.
+Puede servir para diagnosticar errores. Consérvalo si estás investigando un problema.
+Es una descarga personal de gran tamaño. Comprueba que ya no la necesites.
+Detalles del archivo
+Desmarcar
+Seleccionar
+Mover al resguardo
+Se moverán a una carpeta local de resguardo. Podrás devolverlos a su origen desde Resguardo. Moverlos no libera espacio.
+Resguardar
+Restaurar archivos
+Los archivos volverán a sus carpetas originales. Si ya existe otro archivo con el mismo nombre, se omitirá.
+Eliminar definitivamente
+Se borrarán los archivos seleccionados sin pasar por la Papelera. Esta acción no se puede deshacer. Si tienes dudas, cancela y revisa la selección.
+Sí, eliminar
+y {n} más
+{n} de Descargas
+1 archivo
+{n} archivos
+de todas las páginas
+Vas a eliminar también {n} de tus descargas personales. Los archivos no pasarán por la Papelera. Esta acción es permanente.
+Volver
+Cancelar
+El cambio es inmediato.
+Listo
+¿No está el tuyo?
+Guarda la plantilla, tradúcela con un programa o un asistente y ábrela aquí. Lo que falte se verá en inglés.
+Guardar plantilla
+Abrir traducción
+Plantilla guardada en Descargas.
+No se pudo guardar la plantilla en Descargas.
+No se pudo guardar el idioma. Se usará solo en esta sesión.
+{} · {n} % traducido
+El archivo no tiene traducciones de AdolfCleanner.
+Mi idioma
+No se pudo leer el archivo.
+El archivo es demasiado grande.
+Guarda el archivo con la codificación UTF-8 y vuelve a abrirlo.
+No se pudo guardar la traducción.
+(ruta omitida)
+sí
+no
+GPU: {}
+Controlador de gráficos: {}
+Temperatura de la gráfica: {}
+Memoria RAM: {}
+Módulos de RAM: {n} · {n} de {n} MT/s
+Conexión de la gráfica: PCIe x{n} de x{n}
+Pantalla
+Pantalla: {}
+Portátil con batería: {}
+Idioma: {}
+Modo oscuro: {}
+Perfil FPS automático: {}
+Iniciar con Windows: {}
+Sigue en la bandeja para activar el Perfil FPS al abrir un juego.
+Abrir AdolfCleanner
+Salir
+Espera a que termine la operación en curso.
+Windows no pudo restaurar todos los ajustes. ¿Cerrar AdolfCleanner de todos modos?
+No se pudo iniciar AdolfCleanner.
+
+# Resumen
+Ver sesión
+Subir FPS
+Optimizar todo
+Los ajustes se restauran al finalizar.
+{n} FPS ahora
+Perfil FPS activo
+Dando prioridad a {}
+Modo juego activo
+Buscando mejoras para este equipo…
+Tu plan está completo. Mide tus FPS para comprobarlo.
+Tu plan tiene 1 mejora pendiente para este equipo.
+Tu plan tiene {n} mejoras pendientes para este equipo.
+Sube los FPS de tu PC
+Disco {}
+libres de {}
+Pico de {n} %
+Tomando muestras…
+Ver todas
+Sin aplicaciones compatibles abiertas.
+NOMBRE
+RAM
+Liberar espacio
+Puedes seguir usando AdolfCleanner mientras termina el análisis.
+{} para revisar
+Revisa los resultados y elige qué quieres conservar.
+Poco espacio en {}
+Busca temporales antiguos y descargas grandes antes de borrar.
+Limpieza manual
+Encuentra temporales y descargas grandes. Tú decides qué borrar.
+Ver resultados
+Ver análisis
+Analizar archivos
+Salud del PC
+Revisar
+La nota solo cuenta lo que AdolfCleanner puede mejorar sin permisos de administrador.
+Espacio en el disco del sistema
+Sin datos del disco
+{} libres · {}
+Ajustes recomendados
+Todos aplicados
+{n} sin aplicar
+Inicio automático
+Ninguna app se abre al iniciar sesión
+1 app se abre al iniciar sesión
+{n} apps se abren al iniciar sesión
+Consejos para tu equipo
+Sin consejos pendientes
+1 consejo por revisar
+{n} consejos por revisar
+Excelente
+Bien
+Mejorable
+Necesita atención
+¡Hola! Soy Adi y cuido de tu PC contigo.
+Con Ctrl + K encuentras cualquier cosa.
+Abre tus juegos desde Juegos y preparo el perfil.
+¿Cambiaste algo? Puedes deshacerlo en Ajustes.
+¡Tu PC está en muy buena forma!
+Todo en orden. ¿Echamos una partida?
+Estoy en ello. ¡Enseguida termino!
+¡A jugar! Yo vigilo los recursos.
+¡Uf! La gráfica está muy caliente.
+Queda poco espacio. ¿Miramos en Limpieza?
+Buscar…
+Ctrl K
+Buscar en AdolfCleanner
+Esc
+No hay resultados. Prueba con otra palabra.
+↑ ↓  Moverse     Enter  Abrir     Esc  Cerrar
+Monitor de rendimiento
+Ahora
+Promedio
+Pico
+Lecturas recientes · Más reciente a la derecha
+Procesador
+Memoria RAM
+Gráfica
+
+# Buscador
+Prueba tu conexión
+Quitar apps de Windows
+Discos
+Archivos temporales
+Rendimiento
+Tu equipo
+Windows ligero
+Apariencia
+Navegación
+Vista previa
+Monitor
+jugar biblioteca abrir iniciar steam epic riot ubisoft
+jugar gaming partida fps resolución pantalla prioridad
+quitar borrar eliminar programas aplicaciones desinstalador geek restos
+fps calidad detalle sombras texturas resolución unreal fortnite gta
+fps plan tweaks avanzado seguro inseguro riesgo nvidia vbs uac hags reparar
+input lag retraso latencia respuesta mouse ratón hercios hz sondeo reflex vsync teclado
+medir contador fotogramas benchmark comparar antes después prueba
+ping internet wifi red router cable lag online jitter perdidos
+bloatware debloat preinstaladas sobran varias programas
+rápido acelerar mejorar boost un clic
+unidad limpiar espacio carpetas grandes almacenamiento ssd
+limpiar basura eliminar caché espacio papelera temp
+uso rendimiento procesador cpu
+uso rendimiento memoria ram
+uso rendimiento gráfica gpu vídeo
+diagnóstico hardware ram xmp controlador batería consejos
+energía capturas grabación modo de juego plan
+arranque iniciar sesión abrir solo lento
+widgets tareas segundo plano privacidad publicidad anuncios
+ratón mouse teclado animaciones visual
+deshacer recuperar revertir volver original
+segundo plano procesos programas prioridad cerrar
+historial registro cambios
+preferencias configuración mascota adi idioma tema oscuro claro language
+inicio principal
+
+# Optimizar todo
+Elige qué cambiar. Se guarda cada valor anterior para deshacerlo.
+Si Windows pide permiso de administrador, acéptalo.
+Aplicando cambios…
+Lo demás quedó guardado. Puedes repetirlo cuando quieras.
+Terminado con avisos
+1 cambio
+1 cambio hecho. Mide un juego para comprobar lo que ganas.
+{n} cambios
+{n} cambios hechos. Mide un juego para comprobar lo que ganas.
+Tu PC está optimizado
+Windows pedirá permiso de administrador una sola vez.
+Cierra los juegos antes de seguir.
+Una parte se nota después de reiniciar el equipo.
+Reinicia el equipo para terminar.
+Puedes deshacerlo en Ajustes > Restaurar todo.
+1 juego
+{n} juegos
+1 ajuste
+{n} ajustes
+Elige algo
+Aplicar 1 cambio
+Aplicar {n} cambios
+Medir mis FPS
+Cerrar
+Windows para jugar
+Gráfica y procesador
+Menos latencia
+Gráficos de tus juegos
+Modo de juego, plan de energía, menús sin espera y sin anuncios.
+Sin bajones de velocidad ni fotogramas en cola. No quita protecciones.
+Mouse sin aceleración y ventanas sin animación. Se nota en el escritorio.
+Al abrir un juego le da prioridad. Lo deshace al cerrarlo.
+Más FPS con menos detalle. Cambia la imagen de los juegos.
+Cambios guardados
+Finaliza el perfil FPS antes de optimizar.
+Leyendo el equipo…
+Tu PC ya tiene todos los ajustes recomendados.
+Windows
+
+# Optimizar PC
+Guardando y verificando los cambios…
+Reduce las tareas en segundo plano y elige cómo usar los recursos de tu equipo.
+Desactiva el inicio de las apps que prefieres abrir solo cuando las necesites.
+Hacen que el escritorio, el teclado y el mouse respondan al instante. No cambian los FPS.
+Lo más útil de las guías y herramientas populares: solo ajustes de tu cuenta, seguros y reversibles.
+Revisa tu equipo y te dice qué cambiar para ganar FPS. Solo lee datos: tú decides cada paso.
+Modo de juego
+Gráficos por app
+Capturas
+Abrir en Windows
+Sin cambios seleccionados
+1 ajuste seleccionado
+{n} ajustes seleccionados
+Restaurar sección
+Revisar cambios
+Aplicando…
+Sin inicios automáticos detectados
+1 app con inicio automático
+{n} apps con inicio automático
+Ver todas en Windows
+No hay apps compatibles en esta lista. Puedes revisar las demás en Windows.
+Al iniciar Windows
+Desactivada por AdolfCleanner
+Inicio desactivado
+Solo apps compatibles de tu cuenta. No se cierran ni se desinstalan.
+Bloquear
+Solo temporales
+Proteger
+Activar
+Sin cambios
+Ya configurado
+No disponible
+Recomendado
+{n} comprobaciones sin nada que cambiar.
+Usar Máximo rendimiento
+Aplicado
+Ya está configurado
+No disponible en este equipo
+Detener grabación automática
+No reabrir mis apps
+Activar modo de juego
+Usar Alto rendimiento
+Quitar animaciones de ventanas
+Quitar animaciones de menús
+Abrir submenús al instante
+Desactivar aceleración y atajos
+Optimizar juegos en ventana
+Bloquear apps en segundo plano
+Quitar transparencia
+Quitar sugerencias
+Buscar solo en el equipo
+Mostrar Finalizar tarea
+Borrar temporales solo
+Repetir teclas antes
+Quitar fundidos
+Barra de tareas sin animación
+Proteger mis datos
+Modo de juego de Windows
+Grabación de juegos
+Reapertura automática
+Plan de energía
+Animaciones de ventanas
+Animaciones de menús
+Retraso de submenús
+Teclado y mouse para jugar
+Juegos en ventana optimizados
+Apps en segundo plano
+Efectos de transparencia
+Sugerencias y anuncios de Windows
+Búsqueda web en Inicio
+Finalizar tarea en la barra
+Sensor de almacenamiento
+Repetición del teclado
+Fundidos y listas
+Animaciones de la barra de tareas
+Privacidad de Windows
+Windows da preferencia a tus juegos cuando los reconoce.
+Alto rendimiento puede consumir más batería y generar más calor.
+Evita que Windows y Xbox Game Bar graben mientras juegas. No podrás guardar clips.
+Evita que Windows vuelva a abrir las apps compatibles de tu sesión anterior.
+Quita la transición al minimizar y restaurar ventanas del escritorio.
+Abre los menús clásicos sin esperar a que termine la animación.
+Abre los submenús al instante, sin la espera de casi medio segundo.
+Sin aceleración del mouse ni avisos de Teclas especiales al pulsar Shift.
+Menos retraso en juegos DirectX en ventana o sin bordes.
+Las apps de la Tienda cerradas dejan de ejecutarse y avisar.
+Barra de tareas y menús opacos. Menos trabajo para la GPU.
+Sin consejos, apps promocionadas ni instalaciones silenciosas.
+Busca solo en tu equipo, sin destacados ni resultados de Bing.
+Cierra un juego bloqueado con clic derecho en la barra de tareas.
+Borra temporales si falta espacio. Papelera y Descargas intactas.
+Al mantener una tecla, se repite antes y más rápido.
+Listas, selecciones y avisos aparecen sin animación.
+Sin identificador de publicidad, ofertas según tu uso ni encuestas.
+Los botones de la barra cambian sin transición. Se nota al volver a iniciar sesión.
+Windows no informó el valor actual
+El valor cambió. Vuelve a revisarlo
+No se pudo verificar el respaldo
+Windows rechazó el ajuste
+No se pudo verificar el cambio
+Plan no disponible
+Hay otra operación en curso
+Cambio parcial. Revisa el estado y usa Restaurar
+Requiere una versión más reciente de Windows 11
+Modo de energía
+Máximo rendimiento con el equipo enchufado. Consume más y genera más calor.
+La más rápida
+{n} ms
+Hz
+{n} Hz
+{n} Mbps
+{n} Gbps
+ms
+Al instante
+Predeterminado
+Según Windows
+Activada
+Desactivada
+Activados
+Desactivados
+Activadas
+Desactivadas
+Bloqueadas
+Permitidas
+Compartes datos
+Protegida
+Finaliza el perfil FPS antes de cambiar estas opciones.
+Valores restaurados
+{n} de {n} ajustes verificados
+Alto rendimiento
+Equilibrado
+Economizador
+Máximo rendimiento
+Mejor rendimiento
+Máxima eficiencia
+Plan personalizado
+Volverá a abrirse al iniciar sesión
+Se abrirá solo cuando lo elijas
+Otra ventana está aplicando cambios. Inténtalo otra vez.
+Ya hay un perfil FPS en ejecución en otra ventana.
+
+# Tu equipo
+tu GPU
+Portátil con batería
+Con batería Windows baja la potencia de la CPU y la GPU. Conecta el cargador para jugar.
+Portátil enchufado
+Con el cargador conectado tienes toda la potencia.
+Frecuencia de pantalla
+Tu pantalla admite {n} Hz y está a {n} Hz. Con más Hz el juego se ve más fluido.
+Abrir
+{n} Hz, el máximo de tu pantalla.
+Gráfica integrada
+{} comparte la memoria con el equipo. Usa calidad baja y FSR o XeSS en el juego.
+Ir a Perfil FPS
+Resolución y GPU
+{} con {n} × {n}. A 1080p o con FSR/NIS en el juego ganarás FPS.
+{} con {n} × {n}.
+{n} GB de RAM. Cierra el navegador antes de jugar o usa el Perfil FPS para frenar las apps.
+{n} GB de RAM, suficiente para jugar.
+Versión del {}.
+Controlador de gráficos
+Versión del {}. Tu Windows baja los FPS en algunos juegos y el controlador nuevo lo corrige.
+Versión del {}. Los controladores nuevos mejoran los juegos recientes.
+Descargar
+Programación de GPU acelerada
+Activada en Windows.
+Puede bajar la latencia o causar tirones según el juego. Pruébala.
+Asistente de concentración
+No molestar al jugar
+Windows puede silenciar las notificaciones mientras juegas.
+Dejó de recibir actualizaciones de seguridad en octubre de 2025. Windows 11 trae mejoras para juegos.
+Windows sin actualizar
+Última actualización: {}. Te faltan correcciones de seguridad y de rendimiento.
+Aceleración de Discord
+Usa tu GPU mientras juegas. Quítala en Discord: Ajustes > Avanzado.
+Desactivada: Discord deja la GPU para tus juegos.
+Todo correcto
+GPU para tus juegos
+Solo hay una GPU: {} se usa en todos los juegos.
+{} usará {} la próxima vez que lo abras.
+AdolfCleanner eligió la GPU dedicada en {n} juegos.
+Abre tu juego y vuelve aquí para que use {}.
+No se pudo guardar la GPU del juego
+Este juego ya tiene una GPU elegida en Windows
+El cable está en la placa base y no en la gráfica. Cámbialo de conector: ganarás muchos FPS.
+Cable de la pantalla
+Conexión de la gráfica
+Usa {n} de sus {n} líneas PCI Express. Ponla en la ranura más cercana al procesador.
+{n} líneas PCI Express.
+Velocidad de la RAM
+Admite {n} MT/s y va a {n}. Activa XMP o EXPO en la BIOS: suben sobre todo los FPS mínimos.
+{n} MT/s, la de tus módulos.
+Los módulos comparten un canal y rinden la mitad. Muévelos a las ranuras que indica el manual de la placa.
+Canales de la RAM
+Dos iguales trabajan a la vez. En las pruebas varios juegos ganan cerca de un 10 % de FPS.
+Un solo módulo de RAM
+Está desactivada: si un juego llena la RAM, se cierra sin avisar. Deja que Windows la administre.
+Memoria virtual
+Está apagado y las gráficas Intel Arc lo necesitan para rendir bien. Actívalo en la BIOS.
+Está apagado. Se activa en la BIOS: algunos juegos ganan hasta un 17 % y otros no cambian.
+Resizable BAR
+
+# Perfil FPS y Biblioteca
+Esperando a que empiece {}…
+El Perfil FPS se aplicará solo. Puedes minimizar AdolfCleanner mientras tanto.
+Dejar de esperar
+Juega con el perfil listo
+Jugar abre el juego con su lanzador y aplica el Perfil FPS al empezar la partida. Al cerrarlo verás el resumen.
+JUEGO
+TIENDA
+Buscando juegos…
+No encontramos juegos de Steam, Epic Games o Riot Games
+Instala un juego desde su lanzador y pulsa Actualizar. Los demás juegos siguen funcionando con Perfil FPS.
+Esperando…
+Jugar
+Perfil en uso
+Prepara tu partida
+Ajustes temporales de Windows
+Sin cambios de resolución
+Uso de CPU
+Memoria libre
+RAM recuperada
+Tiempo
+FPS ahora
+Volver a resolución original
+El perfil se restaurará cuando cierres el juego.
+El perfil se restaurará cuando cierres AdolfCleanner.
+Reintentar
+Finalizar y restaurar
+Sin juego elegido
+Abre tu juego y pulsa Automático, o elige las apps tú mismo.
+app
+apps
+Juego y aplicaciones
+Automático
+Elegir apps
+Da preferencia a los juegos reconocidos por Windows.
+Puede aumentar el consumo de energía y la temperatura.
+Pausar grabación y Game Bar
+Sin clips ni capturas de Xbox Game Bar durante la partida.
+Juegos en ventana
+DirectX 10 y 11. Actívalo antes de abrir el juego.
+Mouse preciso y sin avisos
+Sin aceleración del mouse ni ventanas de Teclas especiales.
+Probar 1080p a {n} Hz
+{n} % menos píxeles si el juego usa la resolución del escritorio.
+Resolución de pantalla
+Se conservará el modo actual de tu monitor.
+Espera a que termine el ajuste de Windows.
+AdolfCleanner restaurará los cambios al finalizar la sesión.
+Revisar perfil
+Incluido
+Omitido
+Elige un juego abierto y las apps que pueden ir más despacio.
+Elige un juego abierto
+Vuelve a pulsar una opción para quitarla. No se cerrará ninguna aplicación.
+Abre el juego y pulsa Actualizar.
+Juego
+Mi juego
+Reducida
+Ya tiene una prioridad propia
+Ya hay un juego priorizado en Modo juego.
+El perfil terminará cuando se cierre el juego elegido.
+Activar perfil FPS
+Toda la pantalla cambiará a 1080p. La imagen puede verse menos nítida. Tendrás 15 segundos para confirmar o se recuperará la resolución anterior.
+Pulsa Editar para elegir un juego o probar otra resolución compatible. Las opciones ya configuradas se conservan.
+El juego tendrá preferencia. Las apps en segundo plano liberarán RAM y pueden tardar un instante en responder cuando vuelvas a ellas. No se cerrará ninguna.
+El juego tendrá preferencia sobre otras aplicaciones. La mejora depende del equipo y del juego.
+Se restaurará al cerrar el juego o AdolfCleanner.
+Se restaurará al finalizar el perfil o cerrar AdolfCleanner.
+Editar
+Aplicar perfil
+Resumen de la partida
+Temperatura
+Máx. {}
+Promedio durante la partida
+Al empezar se liberaron {} de RAM.
+FPS de media
+1 % más lento
+Prioridad para {}
+{} más
+{} y {}
+Segundo plano y liberar RAM
+Carril para el juego
+Carril para el juego · {n} de {n} núcleos reservados
+Gráfica · El juego va antes que las apps en segundo plano
+Elige al menos un cambio para empezar.
+Prioridad preferente y alto rendimiento
+Prioridad preferente
+Segundo plano y ahorro de recursos
+{} de RAM liberada
+Memoria recuperada
+No se pudo cambiar la resolución. Se conservó la original.
+No se pudo aplicar el perfil. Actualiza las opciones y revísalas.
+El perfil ya está activo.
+Como la última vez, sin apps en segundo plano.
+Tus apps de la última vez · {n}
+No hay apps pesadas abiertas.
+1 app irá en segundo plano.
+{n} apps irán en segundo plano.
+Juego detectado: {}
+{} ya tiene prioridad propia en Windows y se respeta · {}
+No encontramos un juego abierto. Ábrelo y pulsa Automático. {}
+Una app cambió o se cerró. Revisa la selección de aplicaciones.
+Elige un juego, una app o un ajuste disponible.
+Windows no restauró todo. Vuelve a intentarlo.
+Comprueba la resolución en Windows y vuelve a restaurar.
+{} → {}
+{} h {n} min
+{n} min
+La gráfica se calentó mucho. Limpia el polvo y deja espacio para que respire.
+La gráfica fue el límite. En Gráficos puedes bajar la calidad para ganar FPS.
+El procesador fue el límite. Cierra apps en segundo plano antes de jugar.
+La memoria RAM fue justa. Cierra el navegador u otras apps pesadas antes de jugar.
+Tu equipo tuvo margen de sobra durante la partida.
+Jugado hoy
+Jugado ayer
+Jugado hace {n} días
+Jugado hace {n} meses
+Jugado hace {n} años
+Modo juego
+Preferente
+Normal
+Personalizada
+La aplicación cambió o Windows no permite el ajuste. Actualiza la lista.
+No se pudo comprobar el ahorro de energía. Se canceló el ajuste.
+
+# Turbo
+Cambios pequeños en Windows y en el controlador. No quitan ninguna protección y se deshacen con un clic.
+Ayudan en unos equipos y estorban en otros. Actívalos de uno en uno y compáralos con el Medidor.
+Quitan protecciones de Windows a cambio de FPS. Solo para un PC dedicado a jugar. Se pueden deshacer.
+Valores de Windows que otro programa cambió y que no ayudan a jugar. Se devuelven a los originales.
+Tu plan
+De más a menos ganancia
+{n} de {n} listos
+Leyendo la configuración…
+Lo que no encontrarás aquí
+Apagar Defender, Windows Update o el control de cuentas no da FPS que se puedan medir y deja el equipo expuesto.
+Compruébalo tú
+Mide un juego, activa un ajuste y vuelve a medir. Si no ganas, pulsa Deshacer.
+Abrir Medidor
+Aplicando cambios… Si Windows pide permiso, acéptalo.
+Reparar los {n}
+Activar los {n}
+Reinicia para terminar
+Pide reiniciar
+Deshacer
+Reparar
+Espera…
+No disponible aquí
+Correcto
+Ya está así
+Deshacer {n} ajustes
+Reparar {n} ajustes
+Activar {n} ajustes
+Quitar protección
+Entiendo qué protección pierdo y quiero continuar
+Qué se cambia
+Vuelve el valor que tenías antes de activarlo. Si lo cambiaste después por tu cuenta, se respeta.
+Qué hace
+Qué ganas
+Qué pierdes
+Se guarda el valor actual para poder deshacerlo.
+Se nota después de reiniciar el equipo.
+Windows pedirá permiso de administrador.
+Toda la potencia
+Muchos más FPS
+Más fluidez
+Juega a 1080p
+Tu pantalla usa {n} × {n}. Al pulsar Jugar pasa a 1080p y vuelve al cerrar el juego.
+Hasta +{n} % de FPS
+Corrige un fallo de Windows
+Según el juego
+Más FPS y menos tirones
+Mejores FPS mínimos
+Más FPS
+1 juego con perfil. Puedes restaurarlo cuando quieras.
+{n} juegos con perfil. Puedes restaurarlos cuando quieras.
+1 juego tiene margen. Antes de cambiarlo se guarda su configuración.
+{n} juegos tienen margen. Antes de cambiarlos se guarda su configuración.
+Más FPS con menos detalle
+Ver juegos
+Turbo seguro
+1 ajuste activo en Windows o en el controlador.
+{n} ajustes activos en Windows y en el controlador.
+1 ajuste listo. Se guarda el valor anterior para deshacerlo.
+{n} ajustes listos. Se guarda el valor anterior para deshacerlos.
+Menos tirones y retraso
+Ver ajustes
+Windows, la gráfica y el teclado ya responden lo antes posible.
+Con 1 ajuste más, todo el PC responde antes.
+Con {n} ajustes, todo el PC responde antes, no solo los juegos.
+Respuesta más rápida
+Al abrir un juego le da prioridad y le reserva núcleos. Lo deshace al cerrarlo.
+Estable con apps abiertas
+Sin cierres inesperados
+Seguridad y mejoras
+Repara lo que cambió un pack de FPS
+1 ajuste de Windows está desprotegido o no sirve.
+{n} ajustes de Windows están desprotegidos o no sirven.
+Seguridad
+Ver consejo
+Termina la partida antes de cambiar la resolución.
+Listo · Jugar pasará la pantalla a 1080p
+Windows no dio permiso de administrador. No se cambió nada.
+Cancelaste el permiso de administrador. No se cambió nada.
+No se pudo leer la configuración de Windows.
+Windows no permitió guardar el cambio.
+El cambio no quedó guardado. Puede bloquearlo una directiva.
+El controlador de NVIDIA no aceptó el cambio.
+Otra ventana está aplicando cambios. Espera un momento.
+Turbo deshecho
+Reparado
+Turbo activado
+Seguros
+Avanzados
+Inseguros
+Con mediciones
+Documentado
+Sin mediciones
+Gráfica a máximo rendimiento
++8 a 12 FPS si limita la CPU
+La tarjeta NVIDIA mantiene su velocidad alta en los juegos en lugar de bajarla para ahorrar.
+Gasta algo más de electricidad y calienta más con el juego abierto.
+Texturas en alto rendimiento
+Más FPS en gráficas modestas
+Usa el filtrado de texturas más rápido de NVIDIA y sus dos optimizaciones.
+Algunas texturas lejanas pueden verse un poco menos nítidas.
+Latencia mínima de NVIDIA
+Menos retraso al apuntar
+Pone la baja latencia en Ultra: cada fotograma se prepara justo cuando la gráfica lo va a dibujar, sin esperar en cola.
+Puede restar algún FPS si el procesador va al límite. En DirectX 12 y Vulkan decide el juego.
+Más procesador para el juego
+Menos tirones con la CPU llena
+Windows guarda un 20 % del procesador para otras tareas cuando un juego pide prioridad. Pasa al 10 %, el mínimo que admite.
+Las tareas en segundo plano pueden tardar un poco más mientras juegas.
+Más sitio para sombreadores
+Menos tirones si juegas a muchos juegos
+NVIDIA guarda los sombreadores ya preparados y al llenarse borra los más antiguos. Sube el límite a 100 GB para no repetir ese trabajo.
+La caché puede ocupar más disco. La limpieza de la app la vacía cuando quieras.
+Según el juego: de perder a ganar un poco
+La gráfica reparte su propio trabajo en lugar del procesador. Compáralo con el medidor antes de quedarte con él.
+Usa algo de memoria de vídeo. En algunos juegos causa tirones.
+Prioridad en juegos protegidos
+Menos tirones con apps abiertas
+Valorant, LoL, Fortnite, Apex o Siege no dejan que otra app les dé prioridad. Así Windows se la da al abrirlos.
+Las demás apps van detrás del juego siempre, no solo con el Perfil FPS.
+Sin sincronización vertical
+Quita el tope de FPS de la pantalla
+Desactiva la sincronización en todos los juegos desde el controlador de NVIDIA.
+La imagen puede verse cortada al girar la cámara.
+Temporizador global de Windows 11
+Quizá FPS más regulares en juegos antiguos
+Un programa que pida más precisión se la da a todos, como antes de 2020. En redes se recomienda mucho, pero nadie ha publicado mediciones.
+Gasta algo más de batería. Si el medidor no nota nada, deshazlo.
+Quitar la integridad de memoria
+Hasta +5 % de FPS y +15 % en los mínimos
+Windows deja de comprobar cada controlador en una zona aislada. Microsoft reconoce que esa comprobación puede bajar los FPS.
+Un programa malicioso con un controlador vulnerable podría tomar el control del equipo. Valorant y otros juegos pueden exigirla.
+Quitar el aislamiento por virtualización
+Hasta +5 % de FPS según el equipo
+Apaga la seguridad basada en virtualización, la capa que Windows usa para aislar contraseñas y controladores.
+Tus credenciales de Windows y el núcleo quedan sin esa protección. Valorant y otros juegos pueden exigirla.
+Control de cuentas desactivado
+Seguridad: no cambia los FPS
+Ahora cualquier programa que abras tiene permisos de administrador sin preguntarte. Se vuelve a activar.
+Windows volverá a pedir confirmación al instalar programas.
+Protección del procesador desactivada
+Seguridad: puede restar algún FPS
+Un programa quitó las protecciones contra Spectre y Meltdown. Una web maliciosa podría leer datos de otras apps. Se devuelven.
+En procesadores antiguos el rendimiento puede bajar un poco.
+Temporizadores del arranque cambiados
+Vuelve a la medición de tiempo de Windows
+Un pack de FPS cambió cómo cuenta el tiempo Windows. No hay mediciones que lo justifiquen y Microsoft lo reserva para depurar.
+Ninguno: es la configuración con la que viene Windows.
+Modo eficiencia bloqueado
+El Perfil FPS frena mejor las apps
+Un programa impidió que Windows ahorre CPU en segundo plano. El Perfil FPS usa esa función para dejar sitio al juego.
+
+# Medidor
+Mide tus FPS de verdad
+Abre el juego y pulsa Medir en la lista.
+Vuelve al juego y juega 30 segundos con normalidad.
+Cambia un ajuste y repítelo. Verás cuánto ganas con él.
+Cuenta los fotogramas desde Windows. No toca el juego.
+Preparando el medidor…
+Si Windows pide permiso, acéptalo: lo necesita para contar fotogramas.
+Vuelve al juego
+La medición empieza sola cuando el juego esté delante.
+Midiendo la partida
+El resumen aparecerá al terminar el Perfil FPS.
+Midiendo…
+Sigue jugando. Quedan {n} segundos.
+Detener
+Con el Perfil FPS
+Sin el Perfil FPS
+Media
+Tirones
+{} % frente a antes
+Repite la medición sin cambiar nada para afinar la media.
+Apps abiertas
+Abre un juego y aparecerá aquí.
+Medir
+Antes y ahora
+Mide un juego, cambia un ajuste y vuelve a medirlo. Aquí verás qué cambió y cuánto ganaste.
+Antes
+Cambia un ajuste y vuelve a medir
+Sin diferencia clara
+Controlador {}
+Windows actualizado
+{n} FPS de media
+Windows no dio permiso para medir.
+Cancelaste el permiso. Sin él Windows no deja contar fotogramas.
+Windows no pudo iniciar la medición. Inténtalo de nuevo.
+El juego se cerró antes de terminar la medición.
+No volviste al juego a tiempo. Pulsa Medir cuando quieras.
+Este juego no deja contar sus fotogramas.
+{} gasta el {n} % del procesador. Ciérralo antes de jugar.
+La gráfica va al máximo. Baja el detalle o la resolución.
+El procesador marca el ritmo. Cierra apps y baja sombras.
+La memoria de vídeo está llena. Baja las texturas.
+Va al tope de {n} FPS. Súbelo en el juego si quieres más.
+Perfil gráfico del juego
+
+# Gráficos por juego
+Calidad por juego
+Hasta 70 % de resolución interna y efectos al mínimo. La imagen puede perder nitidez.
+Hasta 85 % de resolución interna y efectos moderados. Se conservan los valores inferiores.
+Optimizar los {n} juegos
+Sin configuraciones compatibles
+Funciona con Fortnite, Minecraft, League of Legends, Counter-Strike 2, GTA V, FiveM, Roblox, Apex, Rocket League, Dota 2, Deadlock y juegos de Unreal.
+Revisa el respaldo del juego
+Solo lectura
+Hay cambios posteriores
+Perfil aplicado
+Disponible
+Configuración protegida
+Respaldo disponible
+Calidad igual o inferior
+1 cambio propuesto
+{n} cambios propuestos
+Cierra el juego antes de aplicar o restaurar.
+Hay cambios posteriores. Si confirmas, se sustituirán los valores de la lista por los del respaldo.
+Se restaurarán solo estos valores. El resto de tu configuración se conserva.
+Restaurar gráficos
+El archivo está protegido. Se desbloquea un momento, se cambian solo estos valores y se vuelve a proteger. Cierra el juego antes de continuar.
+Estos cambios reducen el detalle gráfico. Se guardará un respaldo para restaurarlos aquí o en Ajustes. Cierra el juego antes de continuar.
+Ajuste
+Actual
+Original
+Propuesto
+Cierra los juegos abiertos y vuelve a intentarlo.
+La configuración cambió. Vuelve a revisarla.
+No se pudo escribir en el archivo del juego. Su copia sigue guardada.
+Un juego cambió después. Revísalo en su página para restaurarlo.
+No se pudieron leer los perfiles. Pulsa Actualizar.
+{n} de {n} juegos con su perfil guardado
+{n} juegos con su perfil guardado
+No
+Sí
+Resolución interna
+Sombras
+Posprocesado
+Efectos
+Vegetación
+Iluminación global
+Reflejos
+Sombreado
+Modo de renderización
+Alto
+Máximo
+Versión de DirectX
+Geometría Nanite
+Desenfoque de movimiento
+Hierba
+Distancia de visión
+Sombras suaves
+Sombras de alta resolución
+Sombras largas
+Suavizado de reflejos
+Suavizado
+Oclusión ambiental
+Teselado
+Partículas
+Agua
+Distancia ampliada
+Gente y tráfico
+Sincronización vertical
+Mitad
+Entorno
+Personajes
+Ajuste automático
+Rápidas
+Detalladas
+Mínimas
+Menos
+Todas
+Personalizado
+Rápido
+Detallado
+Fabuloso
+Distancia de simulación
+Distancia de criaturas
+Nubes
+Sombras de criaturas
+Mezcla de biomas
+Radio de la lluvia
+Hojas transparentes
+Iluminación suave
+Transparencia mejorada
+Preajuste del juego
+Detalle del mundo
+Profundidad de campo
+Rayos de luz
+Destellos de lente
+Resplandor
+Sombreado de alta calidad
+Límite de FPS
+Calidad gráfica
+Luz volumétrica
+Cuerpos en el suelo
+Ajustes avanzados
+Oclusión a distancia
+Niebla
+Luces de área
+Resplandor de efectos
+Activado + Boost
+
+# Latencia
+Prueba tu mouse
+Muévelo en círculos rápidos y verás cuántas veces por segundo avisa.
+Mueve el mouse en círculos
+Rápido y sin parar, hasta que se llene la barra.
+No se movió lo suficiente
+Repite la prueba en círculos rápidos. Los paneles táctiles no cuentan.
+La prueba se detuvo
+La ventana dejó de estar delante. Repítela sin cambiar de ventana.
+No se pudo escuchar el mouse
+Reinicia AdolfCleanner y vuelve a probar.
+Tu mouse va lento
+Tarda hasta {} en avisar. Sube los Hz a 1000 en su programa.
+Tu mouse va bien
+Tarda hasta {} en avisar. Si su programa ofrece 1000 Hz, úsalos.
+Tu mouse responde rápido
+Tarda {} o menos en avisar. No necesitas subir más.
+Tu mouse es de los más rápidos
+Tarda {} en avisar. Si un juego da tirones, baja a 1000 Hz.
+Latencia al mínimo
+Menos latencia en todo el PC
+listos
+Los {n} ajustes de este equipo ya están listos. V-Sync nunca se activa.
+Elige en la lista qué quieres cambiar. V-Sync nunca se activa.
+1 ajuste hará que todo el PC responda antes. V-Sync nunca se activa.
+{n} ajustes harán que todo el PC responda antes. V-Sync nunca se activa.
+Bajar la latencia
+Deshacer todo
+Se activa a mano
+Empezar
+Repetir
+Cuánto tarda cada mouse en avisar
+Tu pantalla
+Una imagen nueva cada {}
+Modo Juego de la pantalla
+Quita filtros de imagen que añaden retraso. Se activa en el menú del monitor o de la tele.
+Mouse directo al PC
+Sin hub ni alargador. Si es inalámbrico, usa su receptor y no Bluetooth.
+FPS altos y estables
+Más FPS también es menos latencia. Empieza por Turbo y los gráficos de cada juego.
+No hay juegos compatibles en este PC.
+Tus juegos compatibles ya responden lo antes posible.
+1 juego puede responder antes. Antes de cambiarlo se guarda una copia.
+{n} juegos pueden responder antes. Antes de cambiarlos se guarda una copia.
+Reflex y V-Sync en tus juegos
+Reflex: el juego dibuja justo a tiempo
+V-Sync: hace esperar la imagen
+Funciona con Fortnite, Counter-Strike 2, Deadlock, Rainbow Six Siege, League of Legends, Minecraft, GTA V, FiveM, Rocket League y Apex Legends.
+¿Falta un juego?
+En sus opciones de vídeo, activa NVIDIA Reflex si aparece y desactiva la sincronización vertical.
+En sus opciones de vídeo, desactiva la sincronización vertical.
+Archivo protegido
+La barra de tareas cambia al volver a iniciar sesión.
+En Windows
+En la gráfica NVIDIA
+Qué notarás
+Deshacer 1 ajuste
+Solo se cambian estos valores y se guarda una copia para deshacerlo. Cierra el juego antes de continuar.
+Deshacer en este juego
+Menos latencia en este juego
+Cada fotograma se prepara justo a tiempo, sin esperar en cola.
+La imagen sale en cuanto está lista, sin esperar a la pantalla.
+La gráfica no baja su velocidad entre un fotograma y otro.
+Windows y gráfica
+Mouse y pantalla
+Conexión
+Actívalo en AMD Software, en los gráficos globales. Hace lo mismo con tu gráfica.
+Modo de baja latencia de Intel
+Actívalo en Intel Graphics Software, en Gráficos. Sirve en DirectX 9 y 11.
+Las ventanas y los menús cambian sin animación.
+El puntero va sin aceleración. Al principio puede sentirse distinto.
+El equipo gasta algo más de electricidad y calienta más.
+Sin V-Sync la imagen puede verse cortada al girar la cámara.
+Latencia reducida
+
+# Conexión
+¿El lag en línea nace en tu casa o en tu proveedor? Tarda 12 segundos.
+Midiendo tu conexión
+Deja el PC tranquilo hasta que se llene la barra.
+No se pudo medir la conexión
+Tu conexión responde bien
+Si aún notas lag, elige en el juego un servidor más cercano.
+El lag nace en tu Wi-Fi
+Usa un cable de red, acércate al router o cambia a la red de 5 GHz.
+El lag nace en tu casa
+Cambia el cable de red o usa otro puerto del router y repite la prueba.
+Otra app usa tu conexión
+Pausa descargas, copias en la nube y vídeos antes de jugar.
+El lag nace en tu proveedor
+En casa va bien. Repítela a otra hora y enseña estos datos a tu operador.
+Internet no contesta
+Revisa el cable o el Wi-Fi. Si usas una VPN, desconéctala.
+Cable
+Wi-Fi
+Otra red
+Tu router
+Internet
+Qué hace la prueba
+Pregunta 100 veces a tu router y a un servidor público. No envía ningún dato tuyo ni cambia nada.
+Tu router no contesta a la prueba
+Algunos no responden a estas preguntas y no es una avería. Guíate por el resultado de Internet.
+Cómo leerlo
+Si la variación es alta, los rivales dan saltos. Lo perdido son acciones tuyas que no llegan al servidor.
+Variación
+Perdidos
+
+# Limpieza
+Temporal
+Informe de error
+Descarga grande
+Resguardo
+
+# Discos
+Seguro
+Revisa
+No borrar
+Hoy
+Ayer
+Hace {n} días
+Hace {n} meses
+Hace {n} años
+Revisar archivos
+Analizar {}:
+Todos los discos
+Marca los archivos que ya no necesitas. Irán a la Papelera.
+analizado
+{} libres de {}
+tus discos
+el disco {}
+disco {}
+AdolfCleanner revisa todas las carpetas y te muestra cuánto ocupan tus juegos, videos, fotos, documentos y programas. Después te dice qué puedes borrar sin riesgo y qué conviene conservar.
+Solo se leen nombres y tamaños. Nada se borra sin tu confirmación.
+Deteniendo…
+{} revisados
+Puedes seguir usando AdolfCleanner mientras tanto.
+{} en uso
+incompleto
+Protegido por Windows
+Recomendaciones
+Carpetas
+Archivos grandes
+Revisar limpieza
+Mover {n} a la Papelera
+Liberando espacio…
+Permanente
+Vaciar
+Limpiar
+Abrir Windows
+Ver apps
+No encontramos nada que se pueda borrar en este disco.
+Abrir en el Explorador
+Sin acceso
+Windows no permite ver el contenido de esta carpeta.
+Esta carpeta no tiene subcarpetas.
+No hay archivos grandes que cumplan este filtro.
+Se vaciará la Papelera de este disco. Esta acción es permanente y Restaurar todo no recupera los archivos.
+También se vaciará la Papelera de este disco. Los archivos eliminados no se pueden recuperar con Restaurar todo. Se omiten los archivos en uso.
+Se eliminarán los archivos de las categorías indicadas. Se omiten los archivos en uso. Este borrado es permanente.
+Vaciar la Papelera
+Mover a la Papelera
+Podrás recuperarlos desde la Papelera. El espacio se libera al vaciarla. Si alguno no cabe en la Papelera, Windows te preguntará antes de borrarlo.
+Mover
+Programas
+Datos de apps
+Videos
+Imágenes
+Música
+Documentos
+Comprimidos
+Otros
+Sistema
+Papelera de reciclaje
+Caché de navegadores
+Caché de gráficos de juegos
+Informes de errores
+Caché de Discord, Steam y Spotify
+Descargas antiguas
+Archivos grandes sin usar
+Restos de actualizaciones de Windows
+Programas instalados
+Juegos instalados
+Memoria virtual e hibernación
+Archivos que ya borraste. Al vaciarla no se pueden recuperar.
+Restos que dejan los programas. Se omiten los que están en uso.
+Se vuelve a crear al navegar. Cierra el navegador para limpiar más. No borra contraseñas ni historial.
+NVIDIA, AMD e Intel la regeneran. El primer inicio de cada juego puede tardar un poco más.
+Volcados e informes de cierres inesperados de apps.
+Imágenes y datos temporales. No borra tus mensajes ni tu música.
+Archivos de Descargas sin cambios hace más de un mes. Revisa la lista antes de borrar.
+Archivos de 100 MB o más que no se modifican hace más de 6 meses. Revisa la lista.
+Windows.old y copias de actualizaciones. Usa el liberador de Windows para borrarlos.
+Necesario para que tu PC arranque y funcione. No lo borres.
+Desinstala desde Configuración las apps que ya no uses.
+Desinstala desde Steam, Epic u otra tienda los juegos que ya no juegas.
+Archivos que Windows gestiona solo. No los borres a mano.
+Todos
+Sin usar 6 meses
+Análisis de {}
+{} en {n} archivos
+{} en {n} archivo
+Análisis de {}: cancelado
+Espacio liberado
+{n} elementos
+Vacíala para liberar el espacio
+{n} archivos en la Papelera
+{n} en uso o cambiados se omitieron
+
+# Desinstalar
+Buscar por nombre o editor
+Carpetas para revisar
+Caché estimada
+Tamaño registrado
+Exportar
+Quitar varias
+DISCO
+CARPETA
+CACHÉ
+FECHA
+Esperando el resultado de Windows…
+Leyendo los programas instalados…
+Windows no devolvió la lista completa.
+Todas las entradas de esta vista tienen un disco conocido.
+No hay resultados en este disco. Prueba con Todos los discos.
+Aquí verás las carpetas que queden después de desinstalar.
+No hay programas en esta vista.
+Revisar caché
+Ver carpeta
+Puedes seguir usando la app.
+Revisa las carpetas antes de limpiar la caché.
+El guion indica un dato que Windows no proporciona.
+Continuar en Windows
+Este programa requiere su propio asistente. Busca el nombre en Aplicaciones instaladas y confirma allí. Después, pulsa Actualizar.
+¿Enviar caché a la Papelera?
+Solo se moverán archivos .tmp y .cache de la carpeta Cache. Conserva la carpeta y los demás archivos. Comprueba que no pertenezcan a otra aplicación.
+¿Desinstalar esta app?
+Windows quitará esta app de tu cuenta. Puedes perder sus datos locales. Guarda tu trabajo antes de continuar.
+¿Desinstalar este programa?
+Se abrirá el desinstalador. Guarda tu trabajo y revisa sus opciones. Al terminar buscaremos posibles restos sin borrarlos.
+Origen
+Carpeta
+Ruta de caché
+Editor
+Versión
+Método
+Marca las que no uses. Las que necesitan los juegos no salen aquí.
+Se borran con sus datos. Casi todas se pueden volver a instalar desde Microsoft Store.
+Quitar 1 app
+Quitar {n} apps
+Sin ubicación
+Escritorio
+Microsoft Store
+Restos
+Windows Installer
+Asistente del programa
+Configuración de Windows
+Carpeta encontrada
+Ya no figura en la lista. Revisa la pestaña Restos.
+Sigue en la lista. Cuando termine el asistente, pulsa Actualizar.
+La entrada cambió. Vuelve a revisarla.
+Termina en Windows y pulsa Actualizar para comprobar el resultado.
+No se pudo completar la operación. Revisa la aplicación en Windows.
+No se pudo verificar el resultado. Pulsa Actualizar.
+Se envió la caché seleccionada a la Papelera.
+Se quitaron las apps elegidas.
+Algunas apps siguen en la lista. Ciérralas y vuelve a intentarlo.
+El disco ya no está disponible. Se muestran todos los discos.
+1 app
+{n} apps
+Lista guardada en Descargas.
+No se pudo guardar la lista en Descargas.
+
+# Partes de mensajes
+1 archivo eliminado
+1 archivo resguardado
+1 archivo restaurado
+Descubre qué ocupa tus discos
+1 archivo de todas las páginas
+{}, {}
+{} de {n} app
+{} de {n} apps
+{n} app en segundo plano
+{n} apps en segundo plano
+{} y {n} más
+Disco local ({})
+Descubre qué ocupa el disco {}
+Analizando el disco {}…
+{} archivos eliminados
+{} archivos resguardados
+{} archivos restaurados
+{n} archivos de todas las páginas

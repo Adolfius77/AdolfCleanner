@@ -1,0 +1,4 @@
+# Los textos se guardan con fin de línea LF y cada equipo los recibe con el suyo.
+* text=auto
+*.ico binary
+*.png binary

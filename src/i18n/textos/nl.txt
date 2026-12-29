@@ -1,0 +1,1306 @@
+# Marco, menú y Ajustes
+Donkere modus
+Games
+Deze pc
+Diagnose
+Niets wordt verwijderd zonder bevestiging
+Vernieuwen
+Live
+{n} van {n}
+{n} – {n} van {n}
+Overzicht
+Pc optimaliseren
+Turbo
+Vertraging
+Bibliotheek
+FPS-profiel
+Graphics
+FPS-meter
+Apps
+Opschonen
+Verwijderen
+Activiteit
+Instellingen
+Gameprofielen
+Windows-instellingen · {n}
+Turbo-instellingen · {n}
+Automatisch starten · {n} apps
+GPU voor games · {n}
+App-prioriteit en FPS-profiel · {n}
+{} ging niet open. Klik weer op Spelen wanneer je wilt.
+FPS-profiel toegepast · {}
+Automatisch FPS-profiel · {}
+Automatisch FPS-profiel · {} · {n} apps zoals de vorige keer
+Sessie
+FPS-profiel beëindigd
+Instellingen hersteld
+Er zijn nog instellingen te herstellen in FPS-profiel.
+{n} ongewijzigd
+Analyse voltooid
+Bewerking onderbroken. Controleer de waarden in Windows.
+De taak kon niet worden voltooid. Herhaal de analyse.
+Beëindig het FPS-profiel voordat je een andere game opent.
+{} wordt geopend · Het FPS-profiel start zodra de sessie begint
+{} kon niet worden geopend. Open de game vanuit de launcher.
+Geschiedenis gewist.
+De geschiedenis kon niet worden gewist.
+Diagnose gekopieerd. Plak die waar je om hulp vraagt; je naam en paden staan er niet in.
+De diagnose kon niet worden gekopieerd. Probeer het opnieuw.
+Beëindig het FPS-profiel voordat je andere wijzigingen in Windows opslaat.
+Windows kon dit onderdeel niet openen.
+Wacht tot het zoeken naar games klaar is.
+Er zijn geen wijzigingen van AdolfCleanner om te herstellen.
+Beëindig het FPS-profiel om andere apps aan te passen.
+Prioriteit hersteld
+Windows liet het herstellen van de prioriteit niet toe.
+Windows heeft het automatisch starten niet opgeslagen.
+De voorkeur kon niet worden opgeslagen.
+De map kon niet worden geopend.
+Windows kon Instellingen niet openen.
+Windows kon deze locatie niet openen.
+Windows kon Opslaginzicht niet openen.
+FPS-profiel ingeschakeld
+Graphics hersteld.
+Profiel opgeslagen. Open de game om het te proberen.
+Prioriteiten en FPS-profiel hersteld
+Er zijn nog prioriteiten te herstellen.
+Gameprofielen hersteld.
+Er zijn nog gameprofielen te herstellen.
+GPU hersteld in {n} games
+Losse videokaart
+{} · {}
+Meer ruimte voor wat je nu doet
+Geef voorrang aan een open game of zet apps die je niet gebruikt op de achtergrond.
+Je game houdt voorrang tot je de modus uitzet of AdolfCleanner sluit.
+Uitschakelen
+APP
+CPU
+GEHEUGEN
+PRIORITEIT
+Open een app en vernieuw de lijst.
+Herstellen
+Niet aangepast
+Voorrang geven
+Achtergrond
+Het verbruik is van het hoofdvenster van elke app.
+Opnieuw analyseren
+Nu analyseren
+Je keuze wordt toegepast…
+We laten het weten als het klaar is. Je kunt AdolfCleanner blijven gebruiken.
+Bestanden analyseren…
+Je kunt naar een ander onderdeel gaan. De analyse leest alleen bestandsgegevens.
+Vind ruimte voor je games
+Zoekt tijdelijke bestanden en foutrapporten van meer dan een week oud en grote downloads die een maand niet zijn gewijzigd.
+Er wordt niets verplaatst of verwijderd zonder jouw bevestiging.
+Gedeeltelijke analyse
+Sommige bestanden zijn overgeslagen
+bestand
+bestanden
+Selectie opheffen
+Alles selecteren
+BESTAND
+TYPE
+LEEFTIJD
+GROOTTE
+Geen bestanden in de opslagmap.
+Er zijn geen bestanden die aan de criteria voldoen.
+{n} dagen
+Alleen tijdelijke selecteren
+Bij herstellen gaat elk bestand terug naar zijn oude plek. Er wordt geen bestand overschreven.
+Alles selecteren geldt voor alle pagina's. Klik op het infopictogram om elk bestand te bekijken.
+Bevat {n} uit je map Downloads
+Alles verwijderen
+Verwijderen
+Wat de app heeft gedaan, ook op andere dagen. Blijft alleen op je pc.
+Diagnose kopiëren
+Nog geen activiteit.
+Metingen in realtime
+Hoe vaak CPU, geheugen, GPU en schijf worden uitgelezen.
+Pauze bij minimaliseren
+Stopt de metingen zodat AdolfCleanner minder verbruikt.
+Taal
+Kies een taal of voeg je eigen taal toe.
+Met Windows starten
+Opent bij het aanmelden in het systeemvak, zonder venster.
+Automatisch FPS-profiel
+Geeft de game voorrang bij het openen en herstelt bij het sluiten. Blijft bij de klok.
+Mascotte
+Adi houdt je gezelschap in Overzicht en waarschuwt als iets aandacht nodig heeft.
+{n} s
+Aan
+Uit
+Analyses zijn lokaal. AdolfCleanner stuurt je bestanden en metingen niet naar internet.
+De prioriteit van apps wordt hersteld als AdolfCleanner normaal sluit.
+De opslagmap verplaatst bestanden binnen dezelfde schijf. Alleen verwijderen maakt ruimte vrij.
+Privacy en beveiliging
+Alles herstellen
+Lijst exporteren
+Er wordt een HTML-bestand met alle pagina's van het huidige filter in Downloads opgeslagen, met naam, uitgever, versie, schijf, grootte en datum.
+HTML opslaan
+Optimaliseer de graphics van je games
+· {}
+Sluit eerst de games. De configuratie van elke game wordt opgeslagen en je kunt die herstellen via Graphics of Alles herstellen.
+Optimaliseren
+Ziet het scherm er goed uit?
+Wordt over {n} seconden hersteld.
+Het scherm gaat nu terug naar de vorige resolutie. Bij Spelen schakelt het naar 1080p en na het sluiten van de game weer terug.
+De oorspronkelijke resolutie komt terug als het profiel eindigt. Wil je de scherpte van eerst, klik dan op Terug.
+Ja, inschakelen
+Behouden
+Weer openen bij het aanmelden?
+De vorige instelling van deze app wordt hersteld. Je merkt het bij de volgende aanmelding.
+Niet meer openen bij het aanmelden?
+De app blijft geïnstalleerd en je kunt hem altijd openen. Staat hij open, dan blijft hij werken. Je kunt dit terugdraaien in Automatisch starten.
+Sluit de games. Instellingen met een kopie worden hersteld en latere wijzigingen overgeslagen. Verwijderde bestanden en programma's komen niet terug.
+Instellingen herstellen
+AdolfCleanner zet de vorige waarden terug die op deze pc zijn bewaard. Instellingen die na je controle zijn gewijzigd, worden overgeslagen.
+Wijzigingen bevestigen
+De wijzigingen worden in Windows opgeslagen. Sommige merk je pas na opnieuw aanmelden of het heropenen van de game. Terugdraaien kan in Pc optimaliseren.
+Toepassen
+Losse videokaart gebruiken voor deze game?
+Windows opent de game de volgende keer met de krachtige GPU. Herstellen kan in Pc optimaliseren > Jouw pc.
+Losse videokaart gebruiken
+GPU van je games herstellen?
+Games waarvoor AdolfCleanner de GPU koos
+Windows kiest weer zelf de GPU voor deze games. Heb je er later zelf een gewijzigd, dan blijft jouw keuze staan.
+De processor geeft deze game voorrang zolang AdolfCleanner open is. Je kunt het altijd uitzetten.
+Deze app blijft open met minder prioriteit. Hij kan trager reageren terwijl je andere apps gebruikt.
+Toepassen
+{n} dagen sinds de laatste wijziging.
+Kan gegevens van een vorige sessie bevatten. Sluit de app die het heeft gemaakt voordat je het verwijdert.
+Kan helpen om fouten op te sporen. Bewaar het als je een probleem onderzoekt.
+Dit is een grote persoonlijke download. Controleer of je hem niet meer nodig hebt.
+Details van het bestand
+Deselecteren
+Selecteren
+Naar opslagmap verplaatsen
+Ze gaan naar een lokale opslagmap. Je kunt ze via Opslagmap terugzetten. Verplaatsen maakt geen ruimte vrij.
+Apart zetten
+Bestanden herstellen
+De bestanden gaan terug naar hun oorspronkelijke map. Bestaat er al een bestand met dezelfde naam, dan wordt het overgeslagen.
+Definitief verwijderen
+De gekozen bestanden worden verwijderd zonder Prullenbak. Dit kan niet ongedaan worden gemaakt. Twijfel je, annuleer dan en controleer je selectie.
+Ja, verwijderen
+en nog {n}
+{n} uit Downloads
+1 bestand
+{n} bestanden
+van alle pagina's
+Je verwijdert ook {n} van je persoonlijke downloads. De bestanden gaan niet naar de Prullenbak. Dit is definitief.
+Terug
+Annuleren
+De wijziging gaat meteen in.
+Klaar
+Staat jouw taal er niet bij?
+Sla de sjabloon op, vertaal die met een programma of assistent en open die hier. Wat ontbreekt, verschijnt in het Engels.
+Sjabloon opslaan
+Vertaling openen
+Sjabloon opgeslagen in Downloads.
+De sjabloon kon niet in Downloads worden opgeslagen.
+De taal kon niet worden opgeslagen. Die geldt alleen voor deze sessie.
+{} · {n}% vertaald
+Het bestand bevat geen vertalingen van AdolfCleanner.
+Mijn taal
+Het bestand kon niet worden gelezen.
+Het bestand is te groot.
+Sla het bestand op met UTF-8-codering en open het opnieuw.
+De vertaling kon niet worden opgeslagen.
+(pad weggelaten)
+ja
+nee
+GPU: {}
+Grafisch stuurprogramma: {}
+Temperatuur van de videokaart: {}
+RAM-geheugen: {}
+RAM-modules: {n} · {n} van {n} MT/s
+Aansluiting van de videokaart: PCIe x{n} van x{n}
+Scherm
+Scherm: {}
+Laptop op accu: {}
+Taal: {}
+Donkere modus: {}
+Automatisch FPS-profiel: {}
+Met Windows starten: {}
+Blijft bij de klok om het FPS-profiel in te schakelen als je een game opent.
+AdolfCleanner openen
+Afsluiten
+Wacht tot de lopende bewerking klaar is.
+Windows kon niet alle instellingen herstellen. AdolfCleanner toch sluiten?
+AdolfCleanner kon niet worden gestart.
+
+# Resumen
+Sessie bekijken
+Meer FPS
+Alles optimaliseren
+De instellingen worden na afloop hersteld.
+Nu {n} FPS
+FPS-profiel actief
+Voorrang voor {}
+Gamemodus actief
+Verbeteringen voor deze pc zoeken…
+Je plan is compleet. Meet je FPS om het te controleren.
+Je plan heeft nog 1 verbetering voor deze pc.
+Je plan heeft nog {n} verbeteringen voor deze pc.
+Meer FPS uit je pc
+Schijf {}
+vrij van {}
+Piek van {n}%
+Metingen verzamelen…
+Alles
+Geen geschikte apps open.
+NAAM
+RAM
+Ruimte vrijmaken
+Je kunt AdolfCleanner blijven gebruiken terwijl de analyse afrondt.
+{} te bekijken
+Bekijk de resultaten en kies wat je wilt houden.
+Weinig ruimte op {}
+Zoek oude tijdelijke bestanden en grote downloads voordat je iets verwijdert.
+Handmatig opschonen
+Vind tijdelijke bestanden en grote downloads. Jij bepaalt wat weg mag.
+Resultaten bekijken
+Analyse bekijken
+Bestanden analyseren
+Conditie van de pc
+Bekijken
+De score telt alleen wat AdolfCleanner zonder beheerdersrechten kan verbeteren.
+Ruimte op de systeemschijf
+Geen gegevens van de schijf
+{} vrij · {}
+Aanbevolen instellingen
+Allemaal toegepast
+{n} niet toegepast
+Automatisch starten
+Geen app opent bij het aanmelden
+1 app opent bij het aanmelden
+{n} apps openen bij het aanmelden
+Tips voor je pc
+Geen openstaande tips
+1 tip om te bekijken
+{n} tips om te bekijken
+Uitstekend
+Goed
+Kan beter
+Vraagt aandacht
+Hoi! Ik ben Adi en ik zorg samen met jou voor je pc.
+Met Ctrl + K vind je alles.
+Open je games via Games, dan zet ik het profiel klaar.
+Iets veranderd? Je kunt het terugdraaien in Instellingen.
+Je pc is in topvorm!
+Alles in orde. Potje spelen?
+Ik ben ermee bezig. Bijna klaar!
+Spelen maar! Ik let op de prestaties.
+Oef! De videokaart is erg heet.
+Er is weinig ruimte over. Kijken we bij Opschonen?
+Zoeken…
+Ctrl K
+Zoeken in AdolfCleanner
+Esc
+Geen resultaten. Probeer een ander woord.
+↑ ↓  Bewegen     Enter  Openen     Esc  Sluiten
+Prestatiemonitor
+Nu
+Gemiddeld
+Piek
+Recente metingen · Nieuwste rechts
+Processor
+RAM-geheugen
+Videokaart
+
+# Buscador
+Test je verbinding
+Windows-apps verwijderen
+Schijven
+Tijdelijke bestanden
+Prestaties
+Jouw pc
+Lichte Windows
+Uiterlijk
+Navigatie
+Voorbeeld
+Monitor
+spelen bibliotheek openen starten steam epic riot ubisoft
+spelen gaming potje fps resolutie scherm prioriteit
+verwijderen wissen programma's apps uninstaller geek restanten
+fps kwaliteit detail schaduwen textures resolutie unreal fortnite gta
+fps plan tweaks geavanceerd veilig riskant risico nvidia vbs uac hags repareren
+input lag vertraging latency reactie muis mouse hertz hz polling reflex vsync toetsenbord
+meten teller frames benchmark vergelijken voor na test
+ping internet wifi netwerk router kabel lag online jitter verloren
+bloatware debloat voorgeïnstalleerd overbodig meerdere programma's
+snel versnellen verbeteren boost één klik
+station opschonen ruimte mappen groot opslag ssd
+opschonen rommel verwijderen cache ruimte prullenbak temp
+gebruik prestaties processor cpu
+gebruik prestaties geheugen ram
+gebruik prestaties videokaart gpu video
+diagnose hardware ram xmp stuurprogramma driver accu tips
+energie opnames opnemen modus game plan
+opstarten aanmelden openen vanzelf traag
+widgets taken achtergrond privacy reclame advertenties
+muis mouse toetsenbord animaties visueel
+ongedaan maken terugzetten origineel herstellen
+achtergrond processen programma's prioriteit sluiten
+geschiedenis logboek wijzigingen
+voorkeuren configuratie mascotte adi taal thema donker licht language
+start hoofdpagina
+
+# Optimizar todo
+Kies wat je wilt wijzigen. Oude waarden worden bewaard.
+Als Windows om beheerdersrechten vraagt, ga dan akkoord.
+Wijzigingen doorvoeren…
+De rest is opgeslagen. Je kunt het altijd herhalen.
+Klaar met waarschuwingen
+1 wijziging
+1 wijziging gedaan. Meet een game om te zien wat je wint.
+{n} wijzigingen
+{n} wijzigingen gedaan. Meet een game om te zien wat je wint.
+Je pc is geoptimaliseerd
+Windows vraagt één keer om beheerdersrechten.
+Sluit de games voordat je doorgaat.
+Een deel merk je pas na het herstarten van de pc.
+Start de pc opnieuw op om af te ronden.
+Terugdraaien kan in Instellingen > Alles herstellen.
+1 game
+{n} games
+1 instelling
+{n} instellingen
+Kies iets
+1 wijziging toepassen
+{n} wijzigingen toepassen
+Mijn FPS meten
+Sluiten
+Windows om te gamen
+Videokaart en processor
+Minder vertraging
+Graphics van je games
+Gamemodus, energie, menu's zonder wachten en geen reclame.
+Geen snelheidsval en geen frames in de wachtrij. Haalt geen beveiliging weg.
+Muis zonder versnelling en vensters zonder animatie. Merkbaar op het bureaublad.
+Geeft een game voorrang bij het openen. Draait alles terug bij het sluiten.
+Meer FPS met minder details. Verandert het beeld van de games.
+Wijzigingen opgeslagen
+Beëindig het FPS-profiel voordat je optimaliseert.
+De pc wordt gelezen…
+Je pc heeft al alle aanbevolen instellingen.
+Windows
+
+# Optimizar PC
+Wijzigingen opslaan en controleren…
+Beperk achtergrondtaken en kies hoe je pc zijn kracht gebruikt.
+Zet het opstarten uit van apps die je liever alleen opent als je ze nodig hebt.
+Bureaublad, toetsenbord en muis reageren meteen. De FPS veranderen niet.
+Het beste uit populaire gidsen en tools: alleen veilige, omkeerbare instellingen van je account.
+Bekijkt je pc en zegt wat je kunt wijzigen voor meer FPS. Leest alleen: jij beslist over elke stap.
+Gamemodus
+Graphics per app
+Opnames
+Openen in Windows
+Geen wijzigingen geselecteerd
+1 instelling geselecteerd
+{n} instellingen geselecteerd
+Onderdeel herstellen
+Wijzigingen bekijken
+Toepassen…
+Niets gevonden dat automatisch start
+1 app start automatisch
+{n} apps starten automatisch
+Alles bekijken in Windows
+Geen geschikte apps in deze lijst. De andere kun je in Windows bekijken.
+Bij het starten van Windows
+Uitgezet door AdolfCleanner
+Opstarten uitgezet
+Alleen geschikte apps van je account. Ze worden niet gesloten of verwijderd.
+Blokkeren
+Alleen tijdelijke
+Beschermen
+Inschakelen
+Geen wijziging
+Al ingesteld
+Niet beschikbaar
+Aanbevolen
+{n} controles waar niets te wijzigen is.
+Beste prestaties gebruiken
+Toegepast
+Is al ingesteld
+Niet beschikbaar op deze pc
+Automatisch opnemen stoppen
+Mijn apps niet opnieuw openen
+Gamemodus inschakelen
+Hoge prestaties gebruiken
+Vensteranimaties weghalen
+Menuanimaties weghalen
+Submenu's meteen openen
+Versnelling en sneltoetsen uitzetten
+Games in venster optimaliseren
+Achtergrondapps blokkeren
+Transparantie weghalen
+Suggesties weghalen
+Alleen op de pc zoeken
+Taak beëindigen tonen
+Tijdelijke vanzelf verwijderen
+Toetsen eerder herhalen
+Vervagen weghalen
+Taakbalk zonder animatie
+Mijn gegevens beschermen
+Gamemodus van Windows
+Opnemen van games
+Automatisch heropenen
+Energieplan
+Vensteranimaties
+Menuanimaties
+Vertraging van submenu's
+Toetsenbord en muis om te gamen
+Geoptimaliseerde games in venster
+Apps op de achtergrond
+Transparantie-effecten
+Suggesties en reclame van Windows
+Zoeken op internet in Start
+Taak beëindigen op de balk
+Opslaginzicht
+Toetsherhaling
+Vervagen en lijsten
+Animaties van de taakbalk
+Privacy van Windows
+Windows geeft je games voorrang als het ze herkent.
+Hoge prestaties kan meer accu verbruiken en meer warmte geven.
+Voorkomt dat Windows en Xbox Game Bar opnemen terwijl je speelt. Clips opslaan kan dan niet.
+Voorkomt dat Windows geschikte apps van je vorige sessie heropent.
+Haalt de overgang weg bij het minimaliseren en herstellen van vensters.
+Opent klassieke menu's zonder te wachten op het einde van de animatie.
+Opent submenu's meteen, zonder bijna een halve seconde te wachten.
+Zonder muisversnelling en zonder meldingen van Plaktoetsen als je Shift indrukt.
+Minder vertraging in DirectX-games in een venster of zonder rand.
+Gesloten Store-apps werken niet door en geven geen meldingen meer.
+Dekkende taakbalk en menu's. Minder werk voor de GPU.
+Zonder tips, gepromote apps en stille installaties.
+Zoekt alleen op je pc, zonder uitgelicht nieuws of resultaten van Bing.
+Sluit een vastgelopen game met de rechtermuisknop op de taakbalk.
+Verwijdert tijdelijke bestanden als de ruimte opraakt, nooit die van jou.
+Als je een toets ingedrukt houdt, herhaalt die eerder en sneller.
+Lijsten, selecties en meldingen verschijnen zonder animatie.
+Zonder reclame-id, aanbiedingen op basis van je gebruik of enquêtes.
+De knoppen op de balk wisselen zonder overgang. Merkbaar na opnieuw aanmelden.
+Windows gaf de huidige waarde niet door
+De waarde is veranderd. Controleer die opnieuw
+De kopie kon niet worden gecontroleerd
+Windows weigerde de instelling
+De wijziging kon niet worden gecontroleerd
+Plan niet beschikbaar
+Er loopt al een andere bewerking
+Gedeeltelijke wijziging. Controleer de status en gebruik Herstellen
+Vereist een nieuwere versie van Windows 11
+Energiemodus
+Maximale prestaties als de pc op netstroom werkt. Meer verbruik en meer warmte.
+De snelste
+{n} ms
+Hz
+{n} Hz
+{n} Mbps
+{n} Gbps
+ms
+Meteen
+Standaard
+Volgens Windows
+Aan
+Uit
+Aan
+Uit
+Aan
+Uit
+Geblokkeerd
+Toegestaan
+Je deelt gegevens
+Beschermd
+Beëindig het FPS-profiel voordat je deze opties wijzigt.
+Waarden hersteld
+{n} van {n} instellingen gecontroleerd
+Hoge prestaties
+Gebalanceerd
+Energiebesparing
+Beste prestaties
+Betere prestaties
+Beste energie-efficiëntie
+Eigen plan
+Opent weer bij het aanmelden
+Opent alleen wanneer jij dat wilt
+Een ander venster voert wijzigingen door. Probeer het opnieuw.
+In een ander venster loopt al een FPS-profiel.
+
+# Tu equipo
+je GPU
+Laptop op accu
+Op de accu verlaagt Windows het vermogen van CPU en GPU. Sluit de oplader aan om te gamen.
+Laptop aangesloten
+Met de oplader aangesloten heb je alle kracht.
+Verversing van het scherm
+Je scherm kan {n} Hz aan en staat op {n} Hz. Met meer Hz oogt de game vloeiender.
+Openen
+{n} Hz, het maximum van je scherm.
+Geïntegreerde videokaart
+{} deelt het geheugen met de pc. Gebruik lage kwaliteit en FSR of XeSS in de game.
+Naar FPS-profiel
+Resolutie en GPU
+{} op {n} × {n}. Met 1080p of FSR/NIS in de game win je FPS.
+{} op {n} × {n}.
+{n} GB RAM. Sluit de browser voordat je speelt of rem apps af met het FPS-profiel.
+{n} GB RAM, genoeg om te gamen.
+Versie van {}.
+Grafisch stuurprogramma
+Versie van {}. Jouw Windows verlaagt de FPS in sommige games en het nieuwe stuurprogramma lost dat op.
+Versie van {}. Nieuwe stuurprogramma's verbeteren recente games.
+Downloaden
+GPU-planning met hardwareversnelling
+Ingeschakeld in Windows.
+Kan de vertraging verminderen of haperingen geven, afhankelijk van de game. Probeer het.
+Concentratiehulp
+Niet storen tijdens het spelen
+Windows kan meldingen dempen terwijl je speelt.
+Krijgt sinds oktober 2025 geen beveiligingsupdates meer. Windows 11 heeft verbeteringen voor games.
+Windows niet bijgewerkt
+Laatste update: {}. Je mist verbeteringen voor beveiliging en prestaties.
+Versnelling in Discord
+Gebruikt je GPU terwijl je speelt. Zet het uit in Discord: Instellingen > Geavanceerd.
+Uit: Discord laat de GPU over aan je games.
+Alles in orde
+GPU voor je games
+Er is maar één GPU: {} wordt in alle games gebruikt.
+{} gebruikt {} zodra je de game weer opent.
+AdolfCleanner koos de losse videokaart voor {n} games.
+Open je game en kom hier terug om {} te gebruiken.
+De GPU van de game kon niet worden opgeslagen
+Voor deze game is in Windows al een GPU gekozen
+De kabel zit in het moederbord en niet in de videokaart. Steek hem over: je wint veel FPS.
+Schermkabel
+Aansluiting van de videokaart
+Gebruikt {n} van de {n} PCI Express-banen. Zet de kaart in het slot dat het dichtst bij de processor zit.
+{n} PCI Express-banen.
+Snelheid van het RAM
+Kan {n} MT/s aan en draait op {n}. Zet XMP of EXPO aan in het BIOS: vooral de laagste FPS stijgen.
+{n} MT/s, de snelheid van je modules.
+De modules delen één kanaal en halen de helft. Zet ze in de slots die de handleiding van het moederbord aangeeft.
+RAM-kanalen
+Twee gelijke modules werken samen. In tests winnen veel games ongeveer 10% FPS.
+Maar één RAM-module
+Het staat uit: als een game het RAM vult, sluit die zonder waarschuwing. Laat Windows het beheren.
+Virtueel geheugen
+Staat uit en Intel Arc-kaarten hebben het nodig om goed te presteren. Zet het aan in het BIOS.
+Staat uit. Je zet het aan in het BIOS: sommige games winnen tot 17%, andere niets.
+Resizable BAR
+
+# Perfil FPS y Biblioteca
+Wachten tot {} start…
+Het FPS-profiel start vanzelf. Je kunt AdolfCleanner intussen minimaliseren.
+Stop wachten
+Speel met het profiel klaar
+Spelen opent de game via de launcher en start het FPS-profiel zodra de sessie begint. Na het sluiten zie je het overzicht.
+GAME
+WINKEL
+Games zoeken…
+Geen games van Steam, Epic Games of Riot Games gevonden
+Installeer een game via de launcher en klik op Vernieuwen. Andere games werken ook met het FPS-profiel.
+Wachten…
+Spelen
+Profiel in gebruik
+Bereid je sessie voor
+Tijdelijke Windows-instellingen
+Resolutie blijft gelijk
+CPU-gebruik
+Vrij geheugen
+Teruggewonnen RAM
+Tijd
+FPS nu
+Terug naar de oorspronkelijke resolutie
+Het profiel wordt teruggedraaid als je de game sluit.
+Het profiel wordt teruggedraaid als je AdolfCleanner sluit.
+Opnieuw proberen
+Beëindigen en herstellen
+Geen game gekozen
+Open je game en klik op Automatisch, of kies zelf de apps.
+app
+apps
+Game en apps
+Automatisch
+Apps kiezen
+Geeft voorrang aan games die Windows herkent.
+Kan het energieverbruik en de temperatuur verhogen.
+Opnemen en Game Bar pauzeren
+Geen clips of opnames van Xbox Game Bar tijdens de sessie.
+Games in venster
+DirectX 10 en 11. Zet het aan voordat je de game opent.
+Precieze muis zonder meldingen
+Zonder muisversnelling en vensters van Plaktoetsen.
+1080p op {n} Hz proberen
+{n}% minder pixels als de game de bureaubladresolutie gebruikt.
+Schermresolutie
+De huidige modus van je monitor blijft staan.
+Wacht tot de Windows-instelling klaar is.
+AdolfCleanner draait de wijzigingen terug als de sessie eindigt.
+Profiel bekijken
+Inbegrepen
+Overgeslagen
+Kies een open game en de apps die trager mogen werken.
+Kies een open game
+Klik nog eens op een optie om die weg te halen. Er wordt geen app gesloten.
+Open de game en klik op Vernieuwen.
+Game
+Mijn game
+Verlaagd
+Heeft al een eigen prioriteit
+Er heeft al een game voorrang in Gamemodus.
+Het profiel eindigt als de gekozen game sluit.
+FPS-profiel inschakelen
+Het hele scherm gaat naar 1080p. Het beeld kan minder scherp zijn. Je hebt 15 seconden om te bevestigen, anders komt de vorige resolutie terug.
+Klik op Bewerken om een game te kiezen of een andere geschikte resolutie te proberen. Wat al is ingesteld, blijft staan.
+De game krijgt voorrang. Achtergrondapps geven RAM vrij en kunnen even nodig hebben als je erheen teruggaat. Er wordt geen app gesloten.
+De game gaat voor op andere apps. De winst hangt af van de pc en de game.
+Wordt teruggedraaid als je de game of AdolfCleanner sluit.
+Wordt teruggedraaid als het profiel eindigt of AdolfCleanner sluit.
+Bewerken
+Profiel toepassen
+Overzicht van de sessie
+Temperatuur
+Max. {}
+Gemiddelde tijdens de sessie
+Bij de start is {} RAM vrijgemaakt.
+Gemiddelde FPS
+Traagste 1%
+Voorrang voor {}
+nog {}
+{} en {}
+Achtergrond en RAM vrijmaken
+Eigen baan voor de game
+Eigen baan voor de game · {n} van {n} kernen gereserveerd
+Videokaart · De game gaat voor op achtergrondapps
+Kies minstens één wijziging om te beginnen.
+Hoge prioriteit en hoge prestaties
+Hoge prioriteit
+Achtergrond en besparing
+{} RAM vrijgemaakt
+Geheugen teruggewonnen
+De resolutie kon niet worden gewijzigd. De oorspronkelijke blijft staan.
+Het profiel kon niet worden toegepast. Vernieuw de opties en bekijk ze.
+Het profiel is al actief.
+Zoals de vorige keer, zonder achtergrondapps.
+Je apps van de vorige keer · {n}
+Er staan geen zware apps open.
+1 app gaat naar de achtergrond.
+{n} apps gaan naar de achtergrond.
+Game gevonden: {}
+{} heeft in Windows al een eigen prioriteit en die blijft staan · {}
+Geen open game gevonden. Open de game en klik op Automatisch. {}
+Er is een app gewijzigd of gesloten. Controleer de gekozen apps.
+Kies een game, app of beschikbare instelling.
+Windows heeft niet alles hersteld. Probeer het opnieuw.
+Controleer de resolutie in Windows en herstel opnieuw.
+{} → {}
+{} u {n} min
+{n} min
+De videokaart werd erg heet. Haal het stof weg en geef hem ruimte om te ademen.
+De videokaart was de grens. In Graphics kun je de kwaliteit verlagen voor meer FPS.
+De processor was de grens. Sluit achtergrondapps voordat je speelt.
+Het RAM was krap. Sluit de browser of andere zware apps voordat je speelt.
+Je pc had tijdens de sessie ruim genoeg over.
+Vandaag gespeeld
+Gisteren gespeeld
+{n} dagen geleden gespeeld
+{n} maanden geleden gespeeld
+{n} jaar geleden gespeeld
+Gamemodus
+Hoog
+Normaal
+Aangepast
+De app is gewijzigd of Windows staat de aanpassing niet toe. Vernieuw de lijst.
+De energiebesparing kon niet worden gecontroleerd. De aanpassing is teruggedraaid.
+
+# Turbo
+Kleine wijzigingen in Windows en het stuurprogramma. Ze halen geen beveiliging weg en zijn met één klik terug te draaien.
+Ze helpen sommige pc's en hinderen andere. Zet ze één voor één aan en vergelijk met de FPS-meter.
+Ze halen beveiliging van Windows weg in ruil voor FPS. Alleen voor een pc die puur om te gamen is. Omkeerbaar.
+Windows-waarden die een ander programma heeft gewijzigd en die niet helpen bij games. Ze worden weer origineel.
+Jouw plan
+Van de grootste winst naar de kleinste
+{n} van {n} klaar
+Configuratie lezen…
+Wat je hier niet vindt
+Defender, Windows Update of gebruikersaccountbeheer uitzetten geeft geen meetbare FPS en laat de pc onbeschermd.
+Controleer het zelf
+Meet een game, zet een instelling aan en meet opnieuw. Win je niets, klik dan op Terugdraaien.
+FPS-meter openen
+Wijzigingen doorvoeren… Als Windows om toestemming vraagt, ga dan akkoord.
+Alle {n} repareren
+Alle {n} inschakelen
+Herstart om af te ronden
+Herstart nodig
+Terugdraaien
+Repareren
+Even wachten…
+Hier niet beschikbaar
+In orde
+Is al zo
+{n} instellingen terugdraaien
+{n} instellingen repareren
+{n} instellingen inschakelen
+Beveiliging weghalen
+Ik begrijp welke beveiliging ik verlies en wil doorgaan
+Wat er verandert
+De waarde van vóór het inschakelen komt terug. Heb je die later zelf gewijzigd, dan blijft die staan.
+Wat het doet
+Wat je wint
+Wat je verliest
+De huidige waarde wordt bewaard, zodat je terug kunt.
+Merkbaar na het herstarten van de pc.
+Windows vraagt om beheerdersrechten.
+Alle kracht
+Veel meer FPS
+Vloeiender
+Speel in 1080p
+Je scherm gebruikt {n} × {n}. Bij Spelen gaat het naar 1080p en na het sluiten van de game weer terug.
+Tot +{n}% FPS
+Herstelt een fout van Windows
+Verschilt per game
+Meer FPS en minder haperingen
+Betere laagste FPS
+Meer FPS
+1 game met profiel. Je kunt het altijd herstellen.
+{n} games met profiel. Je kunt ze altijd herstellen.
+1 game kan beter. Voor de wijziging wordt de configuratie bewaard.
+{n} games kunnen beter. Voor de wijziging wordt hun configuratie bewaard.
+Meer FPS met minder details
+Games bekijken
+Veilige Turbo
+1 actieve instelling in Windows of het stuurprogramma.
+{n} actieve instellingen in Windows en het stuurprogramma.
+1 instelling klaar. De oude waarde wordt bewaard, zodat je terug kunt.
+{n} instellingen klaar. De oude waarden worden bewaard, zodat je terug kunt.
+Minder haperingen en vertraging
+Instellingen
+Windows, de videokaart en het toetsenbord reageren al zo snel mogelijk.
+Met nog 1 instelling reageert de hele pc sneller.
+Met {n} instellingen reageert de hele pc sneller, niet alleen games.
+Snellere reactie
+Geeft een game voorrang bij het openen en reserveert kernen. Draait alles terug bij het sluiten.
+Stabiel met open apps
+Geen onverwacht afsluiten
+Beveiliging en verbeteringen
+Herstel wat een FPS-pakket heeft veranderd
+1 Windows-instelling is onbeschermd of nutteloos.
+{n} Windows-instellingen zijn onbeschermd of nutteloos.
+Beveiliging
+Tip bekijken
+Rond de sessie af voordat je de resolutie wijzigt.
+Klaar · Spelen zet het scherm op 1080p
+Windows gaf geen beheerdersrechten. Er is niets gewijzigd.
+Je hebt de beheerdersrechten geannuleerd. Er is niets gewijzigd.
+De configuratie van Windows kon niet worden gelezen.
+Windows liet het opslaan van de wijziging niet toe.
+De wijziging is niet bewaard. Een beleid kan die blokkeren.
+Het NVIDIA-stuurprogramma accepteerde de wijziging niet.
+Een ander venster voert wijzigingen door. Wacht even.
+Turbo teruggedraaid
+Gerepareerd
+Turbo ingeschakeld
+Veilig
+Geavanceerd
+Riskant
+Gemeten
+Beschreven
+Niet gemeten
+Videokaart op volle kracht
++8 tot 12 FPS als de CPU de grens is
+De NVIDIA-kaart houdt in games een hoge snelheid aan in plaats van te vertragen om te besparen.
+Verbruikt iets meer stroom en wordt warmer zolang de game open is.
+Textures met hoge prestaties
+Meer FPS op eenvoudige kaarten
+Gebruikt het snelste texturefilter van NVIDIA en de twee optimalisaties ervan.
+Sommige verre textures kunnen iets minder scherp zijn.
+Laagste vertraging van NVIDIA
+Minder vertraging bij het richten
+Zet lage vertraging op Ultra: elk frame wordt klaargemaakt vlak voordat de kaart het tekent, zonder wachtrij.
+Kan wat FPS kosten als de processor aan zijn grens zit. In DirectX 12 en Vulkan beslist de game.
+Meer processor voor de game
+Minder haperingen bij een volle CPU
+Windows houdt 20% van de processor vrij voor andere taken als een game voorrang vraagt. Dat wordt 10%, het minimum dat het toelaat.
+Achtergrondtaken kunnen iets langer duren terwijl je speelt.
+Meer ruimte voor shaders
+Minder haperingen als je veel games speelt
+NVIDIA bewaart klare shaders en wist de oudste als het vol is. Verhoogt de limiet naar 100 GB om dat werk niet te herhalen.
+De cache kan meer schijfruimte innemen. Opschonen in de app leegt die wanneer je wilt.
+Verschilt per game: van verlies tot een kleine winst
+De videokaart regelt haar eigen werk in plaats van de processor. Vergelijk met de FPS-meter voordat je dit zo laat.
+Gebruikt wat videogeheugen. In sommige games geeft het haperingen.
+Voorrang in beveiligde games
+Minder haperingen met open apps
+Valorant, LoL, Fortnite, Apex en Siege laten geen andere app voorrang geven. Zo geeft Windows die bij het openen.
+Andere apps komen altijd na de game, niet alleen met het FPS-profiel.
+Geen verticale synchronisatie
+Haalt de FPS-limiet van het scherm weg
+Zet de synchronisatie in alle games uit via het NVIDIA-stuurprogramma.
+Het beeld kan scheuren als je de camera draait.
+Globale timer van Windows 11
+Misschien gelijkmatigere FPS in oude games
+Vraagt een programma om meer precisie, dan krijgen alle programma's die, zoals vóór 2020. Veel aangeraden op sociale media, maar niemand publiceerde metingen.
+Verbruikt iets meer accu. Ziet de FPS-meter geen verschil, draai het dan terug.
+Geheugenintegriteit uitzetten
+Tot +5% FPS en +15% op de laagste
+Windows controleert niet langer elk stuurprogramma in een afgezonderd gebied. Microsoft erkent dat die controle FPS kan kosten.
+Een kwaadaardig programma met een kwetsbaar stuurprogramma zou de pc kunnen overnemen. Valorant en andere games kunnen dit vereisen.
+Isolatie met virtualisatie uitzetten
+Tot +5% FPS, afhankelijk van de pc
+Zet beveiliging op basis van virtualisatie uit, de laag waarmee Windows wachtwoorden en stuurprogramma's afschermt.
+Je Windows-aanmeldgegevens en de kernel verliezen die bescherming. Valorant en andere games kunnen dit vereisen.
+Gebruikersaccountbeheer uitgezet
+Beveiliging: verandert de FPS niet
+Nu krijgt elk programma dat je opent beheerdersrechten zonder het te vragen. Het wordt weer aangezet.
+Windows vraagt weer om bevestiging bij het installeren van programma's.
+Processorbeveiliging uitgezet
+Beveiliging: kan wat FPS kosten
+Een programma heeft de bescherming tegen Spectre en Meltdown weggehaald. Een kwaadaardige site zou gegevens van andere apps kunnen lezen. Die komt terug.
+Op oude processors kunnen de prestaties iets dalen.
+Gewijzigde opstarttimers
+Terug naar de tijdmeting van Windows
+Een FPS-pakket veranderde hoe Windows de tijd telt. Geen enkele meting rechtvaardigt dat en Microsoft bewaart het voor foutopsporing.
+Niets: het is de fabrieksinstelling van Windows.
+Efficiëntiemodus geblokkeerd
+Het FPS-profiel remt apps beter af
+Een programma verbood Windows om op de achtergrond CPU te besparen. Het FPS-profiel gebruikt die functie om ruimte te maken voor de game.
+
+# Medidor
+Meet je echte FPS
+Open de game en klik in de lijst op Meten.
+Ga terug naar de game en speel 30 seconden gewoon.
+Verander een instelling en herhaal. Je ziet wat het oplevert.
+Telt de frames vanuit Windows. Raakt de game niet aan.
+Meter voorbereiden…
+Als Windows om toestemming vraagt, ga dan akkoord: dat is nodig om frames te tellen.
+Ga terug naar de game
+De meting begint vanzelf als de game op de voorgrond staat.
+Sessie meten
+Het overzicht verschijnt als het FPS-profiel eindigt.
+Meten…
+Speel door. Nog {n} seconden.
+Stoppen
+Met het FPS-profiel
+Zonder het FPS-profiel
+Gemiddelde
+Haperingen
+{}% vergeleken met eerst
+Herhaal de meting zonder wijzigingen om het gemiddelde te verfijnen.
+Open apps
+Open een game en die verschijnt hier.
+Meten
+Eerst en nu
+Meet een game, wijzig een instelling en meet opnieuw. Hier zie je wat er veranderde en wat je wint.
+Eerst
+Wijzig een instelling en meet opnieuw
+Geen duidelijk verschil
+Stuurprogramma {}
+Windows bijgewerkt
+gemiddeld {n} FPS
+Windows gaf geen toestemming om te meten.
+Je hebt de toestemming geannuleerd. Zonder die laat Windows geen frames tellen.
+Windows kon de meting niet starten. Probeer het opnieuw.
+De game sloot voordat de meting klaar was.
+Je was niet op tijd terug in de game. Klik op Meten wanneer je wilt.
+Deze game laat zijn frames niet tellen.
+{} gebruikt {n}% van de processor. Sluit het voordat je speelt.
+De videokaart zit aan haar maximum. Verlaag de details of de resolutie.
+De processor bepaalt het tempo. Sluit apps en verlaag de schaduwen.
+Het videogeheugen is vol. Verlaag de textures.
+Zit aan de limiet van {n} FPS. Verhoog die in de game als je meer wilt.
+Grafisch profiel van de game
+
+# Gráficos por juego
+Kwaliteit per game
+Tot 70% interne resolutie en minimale effecten. Het beeld kan scherpte verliezen.
+Tot 85% interne resolutie en gematigde effecten. Lagere waarden blijven staan.
+De {n} games optimaliseren
+Geen geschikte configuraties
+Werkt met Fortnite, Minecraft, League of Legends, Counter-Strike 2, GTA V, FiveM, Roblox, Apex, Rocket League, Dota 2, Deadlock en Unreal-games.
+Controleer de kopie van de game
+Alleen-lezen
+Er zijn latere wijzigingen
+Profiel toegepast
+Beschikbaar
+Beveiligde configuratie
+Kopie beschikbaar
+Gelijke of lagere kwaliteit
+1 voorgestelde wijziging
+{n} voorgestelde wijzigingen
+Sluit de game voordat je toepast of herstelt.
+Er zijn latere wijzigingen. Als je bevestigt, worden de waarden in de lijst vervangen door die van de kopie.
+Alleen deze waarden worden hersteld. De rest van je configuratie blijft staan.
+Graphics herstellen
+Het bestand is beveiligd. Het wordt even ontgrendeld, alleen deze waarden veranderen en daarna is het weer beveiligd. Sluit eerst de game.
+Deze wijzigingen verlagen de details. Er wordt een kopie bewaard om ze hier of in Instellingen te herstellen. Sluit eerst de game.
+Instelling
+Huidig
+Origineel
+Voorgesteld
+Sluit open games en probeer het opnieuw.
+De configuratie is veranderd. Controleer die opnieuw.
+Het bestand van de game kon niet worden geschreven. De kopie is er nog.
+Eén game is later veranderd. Bekijk die op zijn eigen pagina om te herstellen.
+De profielen konden niet worden gelezen. Klik op Vernieuwen.
+{n} van {n} games met een opgeslagen profiel
+{n} games met een opgeslagen profiel
+Nee
+Ja
+Interne resolutie
+Schaduwen
+Nabewerking
+Effecten
+Begroeiing
+Globale verlichting
+Reflecties
+Shading
+Weergavemodus
+Hoog
+Maximum
+DirectX-versie
+Nanite-geometrie
+Bewegingsonscherpte
+Gras
+Kijkafstand
+Zachte schaduwen
+Schaduwen met hoge resolutie
+Lange schaduwen
+Gladde reflecties
+Anti-aliasing
+Omgevingsocclusie
+Tesselatie
+Deeltjes
+Water
+Grotere afstand
+Mensen en verkeer
+Verticale synchronisatie
+Half
+Omgeving
+Personages
+Automatische aanpassing
+Snel
+Gedetailleerd
+Minimaal
+Verminderd
+Alle
+Aangepast
+Snel
+Gedetailleerd
+Fantastisch
+Simulatieafstand
+Afstand van entiteiten
+Wolken
+Schaduwen van entiteiten
+Overgang van biomen
+Straal van de regen
+Doorzichtige bladeren
+Zachte verlichting
+Betere transparantie
+Voorinstelling van de game
+Detail van de wereld
+Scherptediepte
+Lichtstralen
+Lensschittering
+Lichtgloed
+Shading van hoge kwaliteit
+FPS-limiet
+Grafische kwaliteit
+Volumetrisch licht
+Lichamen op de grond
+Geavanceerde instellingen
+Occlusie op afstand
+Mist
+Gebiedslichten
+Gloed van effecten
+Aan + Boost
+
+# Latencia
+Test je muis
+Maak snelle cirkels en zie hoe vaak per seconde hij reageert.
+Maak cirkels met de muis
+Snel en zonder stoppen, tot de balk vol is.
+Te weinig beweging
+Herhaal de test met snelle cirkels. Touchpads tellen niet.
+De test is gestopt
+Het venster stond niet meer op de voorgrond. Herhaal zonder van venster te wisselen.
+De muis kon niet worden gelezen
+Herstart AdolfCleanner en probeer het opnieuw.
+Je muis is traag
+Hij doet er tot {} over. Zet hem op 1000 Hz in zijn programma.
+Je muis is prima
+Hij doet er tot {} over. Biedt zijn programma 1000 Hz, gebruik die dan.
+Je muis reageert snel
+Hij doet er {} of minder over. Meer is niet nodig.
+Je muis hoort bij de snelste
+Hij doet er {} over. Hapert een game, ga dan naar 1000 Hz.
+Vertraging op het minimum
+Minder vertraging op de hele pc
+klaar
+De {n} instellingen van deze pc zijn al klaar. V-Sync wordt nooit ingeschakeld.
+Kies in de lijst wat je wilt wijzigen. V-Sync wordt nooit ingeschakeld.
+1 instelling laat de hele pc sneller reageren. V-Sync wordt nooit ingeschakeld.
+{n} instellingen laten de hele pc sneller reageren. V-Sync wordt nooit ingeschakeld.
+Vertraging verlagen
+Alles terugdraaien
+Zelf inschakelen
+Starten
+Herhalen
+Reactietijd van elke muis
+Je scherm
+Elke {} een nieuw beeld
+Gamemodus van het scherm
+Haalt beeldfilters weg die vertraging geven. Je zet hem aan in het menu van de monitor of tv.
+Muis direct op de pc
+Zonder hub of verlengkabel. Is hij draadloos, gebruik dan zijn ontvanger en niet Bluetooth.
+Hoge en stabiele FPS
+Meer FPS betekent ook minder vertraging. Begin met Turbo en de graphics van elke game.
+Geen geschikte games op deze pc.
+Je geschikte games reageren al zo snel mogelijk.
+1 game kan sneller reageren. Voor de wijziging wordt een kopie bewaard.
+{n} games kunnen sneller reageren. Voor de wijziging wordt een kopie bewaard.
+Reflex en V-Sync in je games
+Reflex: de game tekent precies op tijd
+V-Sync: laat het beeld wachten
+Werkt met Fortnite, Counter-Strike 2, Deadlock, Rainbow Six Siege, League of Legends, Minecraft, GTA V, FiveM, Rocket League en Apex Legends.
+Ontbreekt er een game?
+Zet in de video-opties NVIDIA Reflex aan als het er staat en zet verticale synchronisatie uit.
+Zet in de video-opties verticale synchronisatie uit.
+Beveiligd bestand
+De taakbalk verandert na opnieuw aanmelden.
+In Windows
+Op de NVIDIA-kaart
+Wat je merkt
+1 instelling terugdraaien
+Alleen deze waarden veranderen en er wordt een kopie bewaard om terug te kunnen. Sluit de game voordat je doorgaat.
+Terugdraaien in deze game
+Minder vertraging in deze game
+Elk frame wordt precies op tijd gemaakt, zonder wachtrij.
+Het beeld komt zodra het klaar is, zonder op het scherm te wachten.
+De videokaart vertraagt niet tussen frames.
+Windows en videokaart
+Muis en scherm
+Verbinding
+Zet het aan in AMD Software, bij de algemene graphics. Doet hetzelfde met jouw kaart.
+Modus met lage vertraging van Intel
+Zet hem aan in Intel Graphics Software, bij Graphics. Werkt in DirectX 9 en 11.
+Vensters en menu's wisselen zonder animatie.
+De aanwijzer heeft geen versnelling. In het begin kan dat anders aanvoelen.
+De pc verbruikt iets meer stroom en wordt warmer.
+Zonder V-Sync kan het beeld scheuren als je de camera draait.
+Vertraging verlaagd
+
+# Conexión
+Ontstaat de online lag bij jou thuis of bij je provider? 12 seconden is genoeg.
+Je verbinding wordt gemeten
+Laat de pc met rust tot de balk vol is.
+De verbinding kon niet worden gemeten
+Je verbinding reageert goed
+Merk je toch nog lag, kies dan in de game een server dichterbij.
+De lag ontstaat in je wifi
+Gebruik een netwerkkabel, ga dichter bij de router zitten of kies het 5GHz-netwerk.
+De lag ontstaat bij jou thuis
+Vervang de netwerkkabel of gebruik een andere poort van de router en herhaal de test.
+Een andere app gebruikt je verbinding
+Pauzeer downloads, cloudback-ups en video's voordat je speelt.
+De lag ontstaat bij je provider
+Thuis is alles goed. Herhaal op een ander tijdstip en laat deze gegevens aan je provider zien.
+Internet reageert niet
+Controleer de kabel of wifi. Gebruik je een VPN, verbreek die dan.
+Kabel
+Wifi
+Ander netwerk
+Je router
+Internet
+Wat de test doet
+Vraagt 100 keer iets aan je router en een openbare server. Stuurt geen gegevens van jou en verandert niets.
+Je router reageert niet op de test
+Sommige reageren niet op zulke verzoeken en dat is geen storing. Let op het resultaat van internet.
+Hoe je het leest
+Is de variatie hoog, dan springen tegenstanders. Verloren zijn acties van jou die de server niet bereiken.
+Variatie
+Verloren
+
+# Limpieza
+Tijdelijk
+Foutrapport
+Grote download
+Opslagmap
+
+# Discos
+Veilig
+Bekijken
+Niet verwijderen
+Vandaag
+Gisteren
+{n} dagen geleden
+{n} maanden geleden
+{n} jaar geleden
+Bestanden bekijken
+{} analyseren:
+Alle schijven
+Markeer bestanden die je niet meer nodig hebt. Ze gaan naar de Prullenbak.
+geanalyseerd
+{} vrij van {}
+je schijven
+schijf {}
+schijf {}
+AdolfCleanner bekijkt alle mappen en toont hoeveel ruimte je games, video's, foto's, documenten en programma's innemen. Daarna zegt het wat je veilig kunt verwijderen en wat je beter bewaart.
+Alleen namen en groottes worden gelezen. Er wordt niets verwijderd zonder jouw bevestiging.
+Stoppen…
+{} bekeken
+Je kunt AdolfCleanner intussen blijven gebruiken.
+{} in gebruik
+onvolledig
+Beveiligd door Windows
+Aanbevelingen
+Mappen
+Grote bestanden
+Opschonen bekijken
+{n} naar de Prullenbak
+Ruimte vrijmaken…
+Definitief
+Legen
+Opschonen
+Openen
+Apps bekijken
+We vonden niets om te verwijderen op deze schijf.
+Openen in Verkenner
+Toegang geweigerd
+Windows laat de inhoud van deze map niet zien.
+Deze map heeft geen submappen.
+Er zijn geen grote bestanden die bij dit filter passen.
+De Prullenbak van deze schijf wordt geleegd. Dat is definitief en Alles herstellen haalt de bestanden niet terug.
+Ook de Prullenbak van deze schijf wordt geleegd. Alles herstellen haalt verwijderde bestanden niet terug. Bestanden in gebruik worden overgeslagen.
+Bestanden uit de aangegeven categorieën worden verwijderd. Bestanden in gebruik worden overgeslagen. Dit is definitief.
+Prullenbak legen
+Naar de Prullenbak
+Je kunt ze terughalen uit de Prullenbak. De ruimte komt vrij als je die leegt. Past er iets niet in, dan vraagt Windows het voordat het wordt verwijderd.
+Verplaatsen
+Programma's
+App-gegevens
+Video's
+Afbeeldingen
+Muziek
+Documenten
+Archieven
+Overig
+Systeem
+Prullenbak
+Cache van browsers
+Grafische cache van games
+Foutrapporten
+Cache van Discord, Steam en Spotify
+Oude downloads
+Grote bestanden zonder gebruik
+Restanten van Windows-updates
+Geïnstalleerde programma's
+Geïnstalleerde games
+Virtueel geheugen en sluimerstand
+Bestanden die je al hebt verwijderd. Na het legen zijn ze niet terug te halen.
+Restanten van programma's. Wat in gebruik is, wordt overgeslagen.
+Ontstaat opnieuw bij het surfen. Sluit de browser om meer op te schonen. Verwijdert geen wachtwoorden of geschiedenis.
+NVIDIA, AMD en Intel maken die opnieuw. De eerste start van elke game kan iets langer duren.
+Dumps en rapporten van vastgelopen apps.
+Tijdelijke afbeeldingen en gegevens. Verwijdert je berichten en muziek niet.
+Bestanden in Downloads die meer dan een maand niet zijn gewijzigd. Bekijk de lijst voordat je verwijdert.
+Bestanden van 100 MB of meer die meer dan 6 maanden niet zijn gewijzigd. Bekijk de lijst.
+Windows.old en kopieën van updates. Verwijder ze met de opschoning van Windows.
+Nodig om de pc te laten opstarten en werken. Niet verwijderen.
+Verwijder in Instellingen de apps die je niet meer gebruikt.
+Verwijder in Steam, Epic of een andere winkel de games die je niet meer speelt.
+Bestanden die Windows zelf beheert. Verwijder ze niet met de hand.
+Alle
+6 maanden niet gebruikt
+Analyse van {}
+{} in {n} bestanden
+{} in {n} bestand
+Analyse van {}: geannuleerd
+Ruimte vrijgemaakt
+{n} items
+Leeg die om ruimte vrij te maken
+{n} bestanden in de Prullenbak
+{n} in gebruik of gewijzigd zijn overgeslagen
+
+# Desinstalar
+Zoeken op naam of uitgever
+Mappen om te bekijken
+Geschatte cache
+Opgegeven grootte
+Exporteren
+Meerdere verwijderen
+SCHIJF
+MAP
+CACHE
+DATUM
+Wachten op het resultaat van Windows…
+Geïnstalleerde programma's lezen…
+Windows gaf geen volledige lijst.
+Van alle items in deze weergave is de schijf bekend.
+Geen resultaten op deze schijf. Probeer Alle schijven.
+Hier zie je mappen die na het verwijderen overblijven.
+Geen programma's in deze weergave.
+Cache bekijken
+Map bekijken
+Je kunt de app blijven gebruiken.
+Bekijk de mappen voordat je de cache opschoont.
+Het streepje staat voor gegevens die Windows niet geeft.
+Doorgaan in Windows
+Dit programma heeft zijn eigen wizard nodig. Zoek de naam in Geïnstalleerde apps en bevestig daar. Klik daarna op Vernieuwen.
+Cache naar de Prullenbak verplaatsen?
+Alleen .tmp- en .cache-bestanden uit de map Cache worden verplaatst. De map en andere bestanden blijven. Controleer of ze niet bij een andere app horen.
+Deze app verwijderen?
+Windows verwijdert deze app van je account. Je kunt de lokale gegevens kwijtraken. Sla je werk op voordat je doorgaat.
+Dit programma verwijderen?
+Het verwijderprogramma wordt geopend. Sla je werk op en bekijk de opties. Aan het eind zoeken we mogelijke restanten zonder ze te verwijderen.
+Herkomst
+Map
+Pad van de cache
+Uitgever
+Versie
+Methode
+Markeer wat je niet gebruikt. Apps die games nodig hebben, staan er niet bij.
+Ze verdwijnen met hun gegevens. Bijna alles kun je opnieuw installeren via de Microsoft Store.
+1 app verwijderen
+{n} apps verwijderen
+Geen locatie
+Bureaublad
+Microsoft Store
+Restanten
+Windows Installer
+Wizard van het programma
+Windows-instellingen
+Map gevonden
+Staat niet meer in de lijst. Kijk op het tabblad Restanten.
+Staat nog in de lijst. Klik op Vernieuwen als de wizard klaar is.
+Het item is veranderd. Bekijk het opnieuw.
+Rond af in Windows en klik op Vernieuwen om het resultaat te controleren.
+De bewerking kon niet worden voltooid. Controleer de app in Windows.
+Het resultaat kon niet worden gecontroleerd. Klik op Vernieuwen.
+De gekozen cache is naar de Prullenbak verplaatst.
+De gekozen apps zijn verwijderd.
+Sommige apps staan nog in de lijst. Sluit ze en probeer het opnieuw.
+De schijf is niet meer beschikbaar. Alle schijven worden getoond.
+1 app
+{n} apps
+Lijst opgeslagen in Downloads.
+De lijst kon niet in Downloads worden opgeslagen.
+
+# Partes de mensajes
+1 bestand verwijderd
+1 bestand apart gezet
+1 bestand hersteld
+Ontdek wat je schijven vult
+1 bestand van alle pagina's
+{}, {}
+{} van {n} app
+{} van {n} apps
+{n} app op de achtergrond
+{n} apps op de achtergrond
+{} en nog {n}
+Lokale schijf ({})
+Ontdek wat schijf {} vult
+Schijf {} analyseren…
+{} bestanden verwijderd
+{} bestanden apart gezet
+{} bestanden hersteld
+{n} bestanden van alle pagina's

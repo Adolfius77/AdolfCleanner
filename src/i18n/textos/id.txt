@@ -1,0 +1,1306 @@
+# Marco, menú y Ajustes
+Mode gelap
+Game
+PC ini
+Diagnostik
+Tidak ada yang dihapus tanpa konfirmasi
+Segarkan
+Langsung
+{n} dari {n}
+{n} – {n} dari {n}
+Ringkasan
+Optimalkan PC
+Turbo
+Latensi
+Pustaka
+Profil FPS
+Grafis
+Pengukur FPS
+Aplikasi
+Pembersihan
+Hapus instalasi
+Aktivitas
+Pengaturan
+Profil game
+Pengaturan Windows · {n}
+Pengaturan Turbo · {n}
+Mulai otomatis · {n} aplikasi
+GPU untuk game · {n}
+Prioritas aplikasi dan Profil FPS · {n}
+{} tidak terbuka. Tekan Main lagi kapan saja.
+Profil FPS diterapkan · {}
+Profil FPS otomatis · {}
+Profil FPS otomatis · {} · {n} aplikasi seperti sebelumnya
+Permainan
+Profil FPS selesai
+Pengaturan dipulihkan
+Masih ada pengaturan yang harus dipulihkan di Profil FPS.
+{n} tanpa perubahan
+Analisis selesai
+Operasi terhenti. Periksa nilai di Windows.
+Tugas tidak dapat diselesaikan. Ulangi analisis.
+Akhiri Profil FPS sebelum membuka game lain.
+Membuka {} · Profil FPS diterapkan saat permainan dimulai
+{} tidak dapat dibuka. Buka dari launcher-nya.
+Riwayat dihapus.
+Riwayat tidak dapat dihapus.
+Diagnostik disalin. Tempel di tempat kamu meminta bantuan; tidak berisi nama atau lokasi file kamu.
+Diagnostik tidak dapat disalin. Coba lagi.
+Akhiri Profil FPS sebelum menyimpan perubahan lain di Windows.
+Windows tidak dapat membuka bagian ini.
+Tunggu sampai pencarian game selesai.
+Tidak ada perubahan AdolfCleanner untuk dipulihkan.
+Akhiri Profil FPS untuk mengatur aplikasi lain.
+Prioritas dipulihkan
+Windows tidak mengizinkan pemulihan prioritas.
+Windows tidak menyimpan mulai otomatis.
+Preferensi tidak dapat disimpan.
+Folder tidak dapat dibuka.
+Windows tidak dapat membuka Pengaturan.
+Windows tidak dapat membuka lokasi ini.
+Windows tidak dapat membuka Sensor Penyimpanan.
+Profil FPS aktif
+Grafis dipulihkan.
+Profil disimpan. Buka game untuk mencobanya.
+Prioritas dan Profil FPS dipulihkan
+Masih ada prioritas yang harus dipulihkan.
+Profil game dipulihkan.
+Masih ada profil game yang harus dipulihkan.
+GPU dipulihkan di {n} game
+GPU khusus
+{} · {}
+Beri lebih banyak ruang untuk yang kamu lakukan
+Utamakan game yang terbuka atau pindahkan aplikasi yang tidak dipakai ke latar belakang.
+Game kamu diutamakan sampai mode ini dimatikan atau AdolfCleanner ditutup.
+Matikan
+APLIKASI
+CPU
+MEMORI
+PRIORITAS
+Buka aplikasi lalu segarkan daftar.
+Pulihkan
+Tanpa pengaturan
+Utamakan
+Latar belakang
+Pemakaian dihitung dari jendela utama tiap aplikasi.
+Analisis lagi
+Analisis sekarang
+Menerapkan pilihanmu…
+Kami beri tahu saat selesai. Kamu tetap bisa memakai AdolfCleanner.
+Menganalisis file…
+Kamu bisa pindah bagian. Analisis hanya membaca informasi file.
+Temukan ruang untuk game kamu
+Mencari file sementara dan laporan kesalahan lebih dari seminggu serta unduhan besar yang tidak berubah selama sebulan.
+Tidak ada yang dipindahkan atau dihapus tanpa konfirmasimu.
+Analisis sebagian
+Beberapa file dilewati
+file
+file
+Batalkan semua pilihan
+Pilih semua
+FILE
+JENIS
+UMUR
+UKURAN
+Tidak ada file di simpanan.
+Tidak ada file yang memenuhi kriteria.
+{n} hari
+Pilih hanya yang sementara
+Pemulihan mengembalikan tiap file ke lokasi asalnya. Tidak ada file yang ditimpa.
+Pilih semua mencakup seluruh halaman. Tekan ikon informasi untuk melihat tiap file.
+Termasuk {n} dari folder Unduhan kamu
+Hapus semua
+Hapus
+Yang dilakukan aplikasi, juga di hari lain. Hanya ada di PC kamu.
+Salin diagnostik
+Belum ada aktivitas.
+Pembacaan real time
+Seberapa sering CPU, memori, GPU, dan disk dibaca.
+Jeda saat diminimalkan
+Menghentikan pembacaan agar AdolfCleanner lebih hemat.
+Bahasa
+Pilih bahasa atau tambahkan bahasamu.
+Mulai bersama Windows
+Terbuka di area notifikasi saat masuk, tanpa menampilkan jendela.
+Profil FPS otomatis
+Mengutamakan game saat dibuka dan memulihkan saat ditutup. Tetap di dekat jam.
+Maskot
+Adi menemanimu di Ringkasan dan memberi tahu jika ada yang perlu diperhatikan.
+{n} dtk
+Aktif
+Nonaktif
+Analisis dilakukan di PC ini. AdolfCleanner tidak mengirim file atau pembacaanmu ke internet.
+Prioritas aplikasi dipulihkan saat AdolfCleanner ditutup dengan normal.
+Simpanan memindahkan file di disk yang sama. Hanya penghapusan yang mengosongkan ruang.
+Privasi dan keamanan
+Pulihkan semua
+Ekspor daftar
+File HTML berisi semua halaman filter saat ini akan disimpan di Unduhan, dengan nama, penerbit, versi, disk, ukuran, dan tanggal.
+Simpan HTML
+Optimalkan grafis game kamu
+· {}
+Tutup dulu game-nya. Konfigurasi tiap game disimpan dan bisa dipulihkan dari Grafis atau Pulihkan semua.
+Optimalkan
+Apakah layar terlihat baik?
+Dipulihkan dalam {n} detik.
+Layar sekarang kembali ke resolusi sebelumnya. Saat menekan Main, layar berubah ke 1080p dan kembali setelah game ditutup.
+Resolusi asli kembali saat profil berakhir. Jika lebih suka ketajaman sebelumnya, tekan Kembali.
+Ya, aktifkan
+Pertahankan
+Buka lagi saat masuk?
+Pengaturan sebelumnya untuk aplikasi ini akan dipulihkan. Terasa saat masuk berikutnya.
+Cegah terbuka saat masuk?
+Aplikasi tetap terpasang dan bisa kamu buka kapan saja. Jika sedang terbuka, tetap berjalan. Kamu bisa membatalkannya di Mulai otomatis.
+Tutup game. Pengaturan yang punya salinan akan dipulihkan dan perubahan setelahnya dilewati. File dan program yang sudah dihapus tidak kembali.
+Pulihkan pengaturan
+AdolfCleanner mengembalikan nilai sebelumnya yang disimpan di PC ini. Pengaturan yang berubah setelah kamu periksa akan dilewati.
+Konfirmasi perubahan
+Perubahan akan disimpan di Windows. Beberapa terasa setelah masuk lagi atau membuka ulang game. Kamu bisa membatalkannya di Optimalkan PC.
+Terapkan perubahan
+Pakai GPU khusus di game ini?
+Windows akan membukanya dengan GPU performa tinggi mulai lain kali. Kamu bisa memulihkannya di Optimalkan PC > PC kamu.
+Pakai GPU khusus
+Pulihkan GPU game kamu?
+Game dengan GPU yang dipilih AdolfCleanner
+Windows akan memilih lagi GPU untuk game ini. Jika kamu mengubahnya setelah itu, pilihanmu dipertahankan.
+Prosesor mengutamakan game ini selama AdolfCleanner terbuka. Kamu bisa mematikannya kapan saja.
+Aplikasi ini tetap terbuka dengan prioritas lebih rendah. Bisa lebih lambat merespons saat kamu memakai aplikasi lain.
+Terapkan
+{n} hari sejak perubahan terakhir.
+Mungkin berisi data sesi sebelumnya. Tutup aplikasi yang membuatnya sebelum menghapus.
+Berguna untuk mendiagnosis kesalahan. Simpan jika kamu sedang menyelidiki masalah.
+Ini unduhan pribadi yang besar. Pastikan kamu tidak membutuhkannya lagi.
+Detail file
+Batal pilih
+Pilih
+Pindahkan ke simpanan
+File dipindahkan ke folder simpanan lokal. Kamu bisa mengembalikannya dari Simpanan. Memindahkan tidak mengosongkan ruang.
+Sisihkan
+Pulihkan file
+File kembali ke folder asalnya. Jika sudah ada file dengan nama sama, file itu dilewati.
+Hapus permanen
+File yang dipilih dihapus tanpa melalui Keranjang Sampah. Tindakan ini tidak bisa dibatalkan. Jika ragu, batalkan dan periksa pilihanmu.
+Ya, hapus
+dan {n} lagi
+{n} dari Unduhan
+1 file
+{n} file
+dari semua halaman
+Kamu juga akan menghapus {n} dari unduhan pribadimu. File tidak masuk ke Keranjang Sampah. Tindakan ini permanen.
+Kembali
+Batal
+Perubahan langsung berlaku.
+Selesai
+Bahasamu tidak ada?
+Simpan templat, terjemahkan dengan program atau asisten, lalu buka di sini. Yang belum ada tampil dalam bahasa Inggris.
+Simpan templat
+Buka terjemahan
+Templat disimpan di Unduhan.
+Templat tidak dapat disimpan di Unduhan.
+Bahasa tidak dapat disimpan. Hanya berlaku di sesi ini.
+{} · {n}% diterjemahkan
+File ini tidak berisi terjemahan AdolfCleanner.
+Bahasa saya
+File tidak dapat dibaca.
+File terlalu besar.
+Simpan file dengan pengodean UTF-8 lalu buka lagi.
+Terjemahan tidak dapat disimpan.
+(lokasi disembunyikan)
+ya
+tidak
+GPU: {}
+Driver grafis: {}
+Suhu kartu grafis: {}
+Memori RAM: {}
+Modul RAM: {n} · {n} dari {n} MT/s
+Koneksi kartu grafis: PCIe x{n} dari x{n}
+Layar
+Layar: {}
+Laptop memakai baterai: {}
+Bahasa: {}
+Mode gelap: {}
+Profil FPS otomatis: {}
+Mulai bersama Windows: {}
+Tetap di dekat jam untuk mengaktifkan Profil FPS saat kamu membuka game.
+Buka AdolfCleanner
+Keluar
+Tunggu sampai operasi yang berjalan selesai.
+Windows tidak dapat memulihkan semua pengaturan. Tetap tutup AdolfCleanner?
+AdolfCleanner tidak dapat dimulai.
+
+# Resumen
+Lihat sesi
+Naikkan FPS
+Optimalkan semua
+Pengaturan dipulihkan setelah selesai.
+{n} FPS sekarang
+Profil FPS aktif
+Prioritas untuk {}
+Mode Game aktif
+Mencari peningkatan untuk PC ini…
+Rencanamu lengkap. Ukur FPS untuk memastikannya.
+Rencanamu punya 1 peningkatan yang menunggu untuk PC ini.
+Rencanamu punya {n} peningkatan yang menunggu untuk PC ini.
+Naikkan FPS PC kamu
+Disk {}
+kosong dari {}
+Puncak {n}%
+Mengumpulkan pembacaan…
+Lihat semua
+Tidak ada aplikasi yang cocok terbuka.
+NAMA
+RAM
+Kosongkan ruang
+Kamu bisa terus memakai AdolfCleanner sampai analisis selesai.
+{} untuk diperiksa
+Periksa hasilnya dan pilih yang ingin kamu simpan.
+Ruang sedikit di {}
+Cari file sementara lama dan unduhan besar sebelum menghapus.
+Pembersihan manual
+Temukan file sementara dan unduhan besar. Kamu yang menentukan apa yang dihapus.
+Lihat hasil
+Lihat analisis
+Analisis file
+Kesehatan PC
+Periksa
+Nilai hanya menghitung hal yang bisa ditingkatkan AdolfCleanner tanpa izin administrator.
+Ruang di disk sistem
+Tidak ada data disk
+{} kosong · {}
+Pengaturan yang disarankan
+Semua diterapkan
+{n} belum diterapkan
+Mulai otomatis
+Tidak ada aplikasi yang terbuka saat masuk
+1 aplikasi terbuka saat masuk
+{n} aplikasi terbuka saat masuk
+Saran untuk PC kamu
+Tidak ada saran yang menunggu
+1 saran untuk diperiksa
+{n} saran untuk diperiksa
+Sangat baik
+Baik
+Bisa ditingkatkan
+Perlu diperhatikan
+Halo! Aku Adi dan aku merawat PC ini bersamamu.
+Dengan Ctrl + K kamu menemukan apa saja.
+Buka game dari menu Game, aku siapkan profilnya.
+Ada yang kamu ubah? Bisa dibatalkan di Pengaturan.
+PC kamu dalam kondisi prima!
+Semua beres. Main satu ronde?
+Biar aku yang urus. Hampir selesai!
+Ayo main! Aku menjaga performanya.
+Wah! Kartu grafis sangat panas.
+Ruang tinggal sedikit. Kita lihat Pembersihan?
+Cari…
+Ctrl K
+Cari di AdolfCleanner
+Esc
+Tidak ada hasil. Coba kata lain.
+↑ ↓  Pindah     Enter  Buka     Esc  Tutup
+Monitor performa
+Sekarang
+Rata-rata
+Puncak
+Pembacaan terbaru · Yang terbaru di kanan
+Prosesor
+Memori RAM
+Kartu grafis
+
+# Buscador
+Uji koneksimu
+Hapus aplikasi Windows
+Disk
+File sementara
+Performa
+PC kamu
+Windows ringan
+Tampilan
+Navigasi
+Pratinjau
+Monitor
+main pustaka buka jalankan steam epic riot ubisoft
+main gaming permainan fps resolusi layar prioritas
+hapus buang program aplikasi uninstaller geek sisa
+fps kualitas detail bayangan tekstur resolusi unreal fortnite gta
+fps rencana tweaks lanjutan aman berisiko risiko nvidia vbs uac hags perbaiki
+input lag jeda latensi respons mouse hertz hz polling reflex vsync keyboard
+ukur pengukur frame benchmark bandingkan sebelum sesudah uji
+ping internet wifi jaringan router kabel lag online jitter hilang
+bloatware debloat bawaan tidak perlu beberapa program
+cepat percepat tingkatkan boost satu klik
+drive bersihkan ruang folder besar penyimpanan ssd
+bersihkan sampah hapus cache ruang keranjang temp
+pemakaian performa prosesor cpu
+pemakaian performa memori ram
+pemakaian performa kartu grafis gpu video
+diagnosis hardware ram xmp driver baterai saran
+daya tangkapan rekaman mode game rencana
+startup masuk buka sendiri lambat
+widget tugas latar belakang privasi iklan
+mouse keyboard animasi visual
+batalkan pulihkan kembali asli
+latar belakang proses program prioritas tutup
+riwayat catatan perubahan
+preferensi konfigurasi maskot adi bahasa tema gelap terang language
+awal utama
+
+# Optimizar todo
+Pilih yang akan diubah. Setiap nilai lama disimpan agar bisa dibatalkan.
+Jika Windows meminta izin administrator, setujui.
+Menerapkan perubahan…
+Sisanya sudah disimpan. Kamu bisa mengulang kapan saja.
+Selesai dengan peringatan
+1 perubahan
+1 perubahan dilakukan. Ukur satu game untuk melihat hasilnya.
+{n} perubahan
+{n} perubahan dilakukan. Ukur satu game untuk melihat hasilnya.
+PC kamu sudah optimal
+Windows hanya meminta izin administrator satu kali.
+Tutup game sebelum melanjutkan.
+Sebagian terasa setelah PC dimulai ulang.
+Mulai ulang PC untuk menyelesaikan.
+Kamu bisa membatalkannya di Pengaturan > Pulihkan semua.
+1 game
+{n} game
+1 pengaturan
+{n} pengaturan
+Pilih sesuatu
+Terapkan 1 perubahan
+Terapkan {n} perubahan
+Ukur FPS saya
+Tutup
+Windows untuk bermain
+Kartu grafis dan prosesor
+Latensi lebih rendah
+Grafis game kamu
+Mode Game, daya, menu tanpa menunggu, dan tanpa iklan.
+Tanpa penurunan kecepatan atau antrean frame. Tidak mematikan perlindungan.
+Mouse tanpa akselerasi dan jendela tanpa animasi. Terasa di desktop.
+Mengutamakan game saat dibuka. Dibatalkan saat ditutup.
+FPS lebih tinggi dengan detail lebih sedikit. Mengubah gambar game.
+Perubahan disimpan
+Akhiri Profil FPS sebelum mengoptimalkan.
+Membaca PC…
+PC kamu sudah punya semua pengaturan yang disarankan.
+Windows
+
+# Optimizar PC
+Menyimpan dan memeriksa perubahan…
+Kurangi tugas latar belakang dan pilih cara memakai sumber daya PC.
+Matikan mulai otomatis aplikasi yang lebih baik dibuka hanya saat perlu.
+Desktop, keyboard, dan mouse merespons seketika. FPS tidak berubah.
+Yang terbaik dari panduan dan alat populer: hanya pengaturan akunmu yang aman dan bisa dibatalkan.
+Memeriksa PC dan memberi tahu apa yang perlu diubah agar FPS naik. Hanya membaca: kamu menentukan tiap langkah.
+Mode Game
+Grafis per aplikasi
+Tangkapan
+Buka di Windows
+Tidak ada perubahan dipilih
+1 pengaturan dipilih
+{n} pengaturan dipilih
+Pulihkan bagian
+Periksa perubahan
+Menerapkan…
+Tidak ada yang mulai otomatis
+1 aplikasi mulai otomatis
+{n} aplikasi mulai otomatis
+Lihat semua di Windows
+Tidak ada aplikasi yang cocok di daftar ini. Yang lain bisa diperiksa di Windows.
+Saat Windows dimulai
+Dimatikan oleh AdolfCleanner
+Mulai otomatis dimatikan
+Hanya aplikasi yang cocok di akunmu. Tidak ditutup atau dihapus.
+Blokir
+Hanya sementara
+Lindungi
+Aktifkan
+Tanpa perubahan
+Sudah diatur
+Tidak tersedia
+Disarankan
+{n} pemeriksaan tanpa yang perlu diubah.
+Pakai Performa terbaik
+Diterapkan
+Sudah dikonfigurasi
+Tidak tersedia di PC ini
+Hentikan perekaman otomatis
+Jangan buka lagi aplikasi saya
+Aktifkan Mode Game
+Pakai Performa tinggi
+Hilangkan animasi jendela
+Hilangkan animasi menu
+Buka submenu seketika
+Matikan akselerasi dan pintasan
+Optimalkan game berjendela
+Blokir aplikasi latar belakang
+Hilangkan transparansi
+Hilangkan saran
+Cari hanya di PC
+Tampilkan Akhiri tugas
+Hapus file sementara otomatis
+Ulangi tombol lebih awal
+Hilangkan efek pudar
+Taskbar tanpa animasi
+Lindungi data saya
+Mode Game Windows
+Perekaman game
+Pembukaan ulang otomatis
+Paket daya
+Animasi jendela
+Animasi menu
+Jeda submenu
+Keyboard dan mouse untuk game
+Game berjendela yang dioptimalkan
+Aplikasi latar belakang
+Efek transparansi
+Saran dan iklan Windows
+Pencarian web di Mulai
+Akhiri tugas di taskbar
+Sensor Penyimpanan
+Pengulangan keyboard
+Efek pudar dan daftar
+Animasi taskbar
+Privasi Windows
+Windows mengutamakan game yang dikenalinya.
+Performa tinggi bisa lebih boros baterai dan lebih panas.
+Mencegah Windows dan Xbox Game Bar merekam saat kamu bermain. Klip tidak bisa disimpan.
+Mencegah Windows membuka lagi aplikasi yang cocok dari sesi sebelumnya.
+Menghilangkan transisi saat meminimalkan dan memulihkan jendela desktop.
+Membuka menu klasik tanpa menunggu animasi selesai.
+Membuka submenu seketika, tanpa menunggu hampir setengah detik.
+Tanpa akselerasi mouse atau peringatan Tombol Sticky saat menekan Shift.
+Jeda lebih kecil di game DirectX berjendela atau tanpa bingkai.
+Aplikasi Store yang ditutup berhenti bekerja dan memberi tahu.
+Taskbar dan menu tidak tembus pandang. GPU bekerja lebih ringan.
+Tanpa tips, aplikasi promosi, dan pemasangan diam-diam.
+Hanya mencari di PC, tanpa sorotan atau hasil Bing.
+Tutup game yang macet dengan klik kanan di taskbar.
+Menghapus file sementara jika ruang kurang. File milikmu tetap aman.
+Saat tombol ditahan, pengulangan mulai lebih awal dan lebih cepat.
+Daftar, pilihan, dan pemberitahuan muncul tanpa animasi.
+Tanpa ID iklan, penawaran sesuai pemakaian, dan survei.
+Tombol di taskbar berubah tanpa transisi. Terasa setelah masuk lagi.
+Windows tidak memberikan nilai saat ini
+Nilainya berubah. Periksa lagi
+Salinan tidak dapat diperiksa
+Windows menolak pengaturan
+Perubahan tidak dapat diperiksa
+Paket tidak tersedia
+Ada operasi lain yang berjalan
+Perubahan sebagian. Periksa status dan gunakan Pulihkan
+Perlu versi Windows 11 yang lebih baru
+Mode daya
+Performa maksimal saat PC terhubung ke listrik. Lebih boros dan lebih panas.
+Tercepat
+{n} ms
+Hz
+{n} Hz
+{n} Mbps
+{n} Gbps
+ms
+Seketika
+Bawaan
+Sesuai Windows
+Aktif
+Nonaktif
+Aktif
+Nonaktif
+Aktif
+Nonaktif
+Diblokir
+Diizinkan
+Kamu membagikan data
+Terlindungi
+Akhiri Profil FPS sebelum mengubah opsi ini.
+Nilai dipulihkan
+{n} dari {n} pengaturan diperiksa
+Performa tinggi
+Seimbang
+Hemat daya
+Performa terbaik
+Performa lebih baik
+Efisiensi daya terbaik
+Paket kustom
+Akan terbuka lagi saat masuk
+Hanya terbuka saat kamu mau
+Jendela lain sedang menerapkan perubahan. Coba lagi.
+Sudah ada Profil FPS yang berjalan di jendela lain.
+
+# Tu equipo
+GPU kamu
+Laptop memakai baterai
+Saat memakai baterai, Windows menurunkan daya CPU dan GPU. Sambungkan pengisi daya untuk bermain.
+Laptop tersambung listrik
+Dengan pengisi daya tersambung, kamu punya tenaga penuh.
+Frekuensi layar
+Layarmu mendukung {n} Hz tetapi berjalan di {n} Hz. Makin banyak Hz, makin mulus gamenya.
+Buka
+{n} Hz, maksimum layarmu.
+Grafis terintegrasi
+{} berbagi memori dengan PC. Pakai kualitas rendah dan FSR atau XeSS di game.
+Buka Profil FPS
+Resolusi dan GPU
+{} di {n} × {n}. Dengan 1080p atau FSR/NIS di game, FPS naik.
+{} di {n} × {n}.
+RAM {n} GB. Tutup browser sebelum bermain atau pakai Profil FPS untuk menahan aplikasi.
+RAM {n} GB, cukup untuk bermain.
+Versi tanggal {}.
+Driver grafis
+Versi tanggal {}. Windows kamu menurunkan FPS di beberapa game dan driver baru memperbaikinya.
+Versi tanggal {}. Driver baru meningkatkan game terbaru.
+Unduh
+Penjadwalan GPU dengan akselerasi hardware
+Aktif di Windows.
+Bisa mengurangi latensi atau menyebabkan patah-patah, tergantung game. Coba saja.
+Bantuan fokus
+Jangan ganggu saat bermain
+Windows bisa membisukan notifikasi saat kamu bermain.
+Tidak menerima pembaruan keamanan sejak Oktober 2025. Windows 11 membawa peningkatan untuk game.
+Windows belum diperbarui
+Pembaruan terakhir: {}. Kamu kehilangan perbaikan keamanan dan performa.
+Akselerasi Discord
+Memakai GPU saat kamu bermain. Matikan di Discord: Pengaturan > Lanjutan.
+Nonaktif: Discord menyerahkan GPU untuk game.
+Semua beres
+GPU untuk game kamu
+Hanya ada satu GPU: {} dipakai di semua game.
+{} akan memakai {} saat dibuka berikutnya.
+AdolfCleanner memilih GPU khusus di {n} game.
+Buka game lalu kembali ke sini agar memakai {}.
+GPU game tidak dapat disimpan
+Game ini sudah punya GPU pilihan di Windows
+Kabelnya terpasang di motherboard, bukan di kartu grafis. Pindahkan: FPS akan naik banyak.
+Kabel layar
+Koneksi kartu grafis
+Memakai {n} dari {n} jalur PCI Express. Pasang di slot yang paling dekat dengan prosesor.
+{n} jalur PCI Express.
+Kecepatan RAM
+Mendukung {n} MT/s tetapi berjalan di {n}. Aktifkan XMP atau EXPO di BIOS: yang paling naik adalah FPS minimum.
+{n} MT/s, sesuai modulmu.
+Modul berbagi satu kanal sehingga hanya setengah kemampuan. Pindahkan ke slot sesuai buku manual motherboard.
+Kanal RAM
+Dua modul yang sama bekerja bersama. Dalam pengujian, banyak game naik sekitar 10% FPS.
+Hanya satu modul RAM
+Dimatikan: jika game memenuhi RAM, game tertutup tanpa peringatan. Biarkan Windows mengaturnya.
+Memori virtual
+Nonaktif, padahal kartu Intel Arc membutuhkannya agar bekerja baik. Aktifkan di BIOS.
+Nonaktif. Diaktifkan di BIOS: beberapa game naik hingga 17%, yang lain tidak berubah.
+Resizable BAR
+
+# Perfil FPS y Biblioteca
+Menunggu {} dimulai…
+Profil FPS diterapkan sendiri. Sementara itu kamu bisa meminimalkan AdolfCleanner.
+Berhenti
+Main dengan profil siap
+Main membuka game lewat launcher-nya dan menerapkan Profil FPS saat permainan dimulai. Setelah ditutup, kamu melihat ringkasannya.
+GAME
+TOKO
+Mencari game…
+Tidak ada game Steam, Epic Games, atau Riot Games
+Pasang game dari launcher-nya lalu tekan Segarkan. Game lain tetap bekerja dengan Profil FPS.
+Menunggu…
+Main
+Profil dipakai
+Siapkan permainanmu
+Pengaturan Windows sementara
+Tanpa perubahan resolusi
+Pemakaian CPU
+Memori kosong
+RAM yang dipulihkan
+Waktu
+FPS sekarang
+Kembali ke resolusi asli
+Profil dipulihkan saat kamu menutup game.
+Profil dipulihkan saat kamu menutup AdolfCleanner.
+Coba lagi
+Akhiri dan pulihkan
+Belum ada game dipilih
+Buka game lalu tekan Otomatis, atau pilih sendiri aplikasinya.
+aplikasi
+aplikasi
+Game dan aplikasi
+Otomatis
+Pilih aplikasi
+Mengutamakan game yang dikenali Windows.
+Bisa menaikkan pemakaian daya dan suhu.
+Jeda perekaman dan Game Bar
+Tanpa klip dan tangkapan Xbox Game Bar selama bermain.
+Game berjendela
+DirectX 10 dan 11. Aktifkan sebelum membuka game.
+Mouse presisi tanpa peringatan
+Tanpa akselerasi mouse atau jendela Tombol Sticky.
+Coba 1080p di {n} Hz
+{n}% lebih sedikit piksel jika game memakai resolusi desktop.
+Resolusi layar
+Mode monitor saat ini dipertahankan.
+Tunggu sampai pengaturan Windows selesai.
+AdolfCleanner memulihkan perubahan saat sesi berakhir.
+Periksa profil
+Termasuk
+Dilewati
+Pilih game yang terbuka dan aplikasi yang boleh berjalan lebih lambat.
+Pilih game yang terbuka
+Tekan lagi sebuah opsi untuk membuangnya. Tidak ada aplikasi yang ditutup.
+Buka game lalu tekan Segarkan.
+Game
+Game saya
+Diturunkan
+Sudah punya prioritas sendiri
+Sudah ada game yang diutamakan di Mode Game.
+Profil berakhir saat game yang dipilih ditutup.
+Aktifkan Profil FPS
+Seluruh layar berubah ke 1080p. Gambar bisa kurang tajam. Kamu punya 15 detik untuk mengonfirmasi atau resolusi sebelumnya kembali.
+Tekan Ubah untuk memilih game atau mencoba resolusi lain yang cocok. Opsi yang sudah diatur dipertahankan.
+Game akan diutamakan. Aplikasi latar belakang melepas RAM dan mungkin perlu sesaat untuk merespons saat kamu kembali. Tidak ada yang ditutup.
+Game akan didahulukan dari aplikasi lain. Hasilnya tergantung PC dan game.
+Dipulihkan saat kamu menutup game atau AdolfCleanner.
+Dipulihkan saat profil berakhir atau AdolfCleanner ditutup.
+Ubah
+Terapkan profil
+Ringkasan permainan
+Suhu
+Maks. {}
+Rata-rata selama bermain
+RAM {} dikosongkan di awal.
+FPS rata-rata
+1% paling lambat
+Prioritas untuk {}
+{} lagi
+{} dan {}
+Latar belakang dan pelepasan RAM
+Jalur khusus game
+Jalur khusus game · {n} dari {n} inti disediakan
+Kartu grafis · Game didahulukan dari aplikasi latar belakang
+Pilih minimal satu perubahan untuk mulai.
+Prioritas tinggi dan performa tinggi
+Prioritas tinggi
+Latar belakang dan hemat sumber daya
+RAM {} dikosongkan
+Memori dipulihkan
+Resolusi tidak dapat diubah. Resolusi asli dipertahankan.
+Profil tidak dapat diterapkan. Segarkan opsinya lalu periksa.
+Profil sudah aktif.
+Seperti sebelumnya, tanpa aplikasi latar belakang.
+Aplikasimu dari sebelumnya · {n}
+Tidak ada aplikasi berat yang terbuka.
+1 aplikasi pindah ke latar belakang.
+{n} aplikasi pindah ke latar belakang.
+Game terdeteksi: {}
+{} sudah punya prioritas sendiri di Windows dan itu dipertahankan · {}
+Tidak ada game yang terbuka. Buka game lalu tekan Otomatis. {}
+Ada aplikasi yang berubah atau ditutup. Periksa pilihan aplikasi.
+Pilih game, aplikasi, atau pengaturan yang tersedia.
+Windows belum memulihkan semuanya. Coba lagi.
+Periksa resolusi di Windows lalu pulihkan lagi.
+{} → {}
+{} jam {n} mnt
+{n} mnt
+Kartu grafis sangat panas. Bersihkan debunya dan beri ruang untuk aliran udara.
+Kartu grafis menjadi batasnya. Di Grafis kamu bisa menurunkan kualitas agar FPS naik.
+Prosesor menjadi batasnya. Tutup aplikasi latar belakang sebelum bermain.
+RAM hampir habis. Tutup browser atau aplikasi berat lain sebelum bermain.
+PC kamu masih punya banyak sisa tenaga selama bermain.
+Dimainkan hari ini
+Dimainkan kemarin
+Dimainkan {n} hari lalu
+Dimainkan {n} bulan lalu
+Dimainkan {n} tahun lalu
+Mode Game
+Tinggi
+Normal
+Kustom
+Aplikasi berubah atau Windows tidak mengizinkan pengaturan. Segarkan daftar.
+Hemat daya tidak dapat diperiksa. Pengaturan dibatalkan.
+
+# Turbo
+Perubahan kecil di Windows dan driver. Tidak mematikan perlindungan apa pun dan dibatalkan dengan satu klik.
+Membantu sebagian PC dan menghambat yang lain. Aktifkan satu per satu lalu bandingkan dengan Pengukur FPS.
+Mematikan perlindungan Windows demi FPS. Hanya untuk PC khusus game. Bisa dibatalkan.
+Nilai Windows yang diubah program lain dan tidak berguna untuk game. Dikembalikan ke nilai asli.
+Rencanamu
+Dari hasil terbesar ke terkecil
+{n} dari {n} siap
+Membaca konfigurasi…
+Yang tidak ada di sini
+Mematikan Defender, Windows Update, atau kontrol akun tidak menambah FPS yang terukur dan membuat PC rentan.
+Buktikan sendiri
+Ukur satu game, aktifkan satu pengaturan, lalu ukur lagi. Jika tidak naik, tekan Batalkan.
+Buka Pengukur FPS
+Menerapkan perubahan… Jika Windows meminta izin, setujui.
+Perbaiki semua {n}
+Aktifkan semua {n}
+Mulai ulang untuk menyelesaikan
+Perlu mulai ulang
+Batalkan
+Perbaiki
+Tunggu…
+Tidak tersedia di sini
+Benar
+Sudah begitu
+Batalkan {n} pengaturan
+Perbaiki {n} pengaturan
+Aktifkan {n} pengaturan
+Matikan perlindungan
+Saya mengerti perlindungan mana yang hilang dan ingin melanjutkan
+Yang berubah
+Nilai sebelum diaktifkan akan kembali. Jika setelah itu kamu mengubahnya sendiri, nilai itu dipertahankan.
+Fungsinya
+Yang kamu dapat
+Yang hilang
+Nilai saat ini disimpan agar bisa dibatalkan.
+Terasa setelah PC dimulai ulang.
+Windows akan meminta izin administrator.
+Tenaga penuh
+FPS jauh lebih tinggi
+Lebih mulus
+Main di 1080p
+Layarmu memakai {n} × {n}. Saat menekan Main, berubah ke 1080p dan kembali setelah game ditutup.
+Hingga +{n}% FPS
+Memperbaiki kesalahan Windows
+Tergantung game
+FPS naik dan lebih sedikit patah-patah
+FPS minimum lebih baik
+FPS lebih tinggi
+1 game dengan profil. Bisa dipulihkan kapan saja.
+{n} game dengan profil. Bisa dipulihkan kapan saja.
+1 game masih bisa ditingkatkan. Konfigurasinya disimpan sebelum diubah.
+{n} game masih bisa ditingkatkan. Konfigurasinya disimpan sebelum diubah.
+FPS naik dengan detail lebih sedikit
+Lihat game
+Turbo aman
+1 pengaturan aktif di Windows atau driver.
+{n} pengaturan aktif di Windows dan driver.
+1 pengaturan siap. Nilai lama disimpan agar bisa dibatalkan.
+{n} pengaturan siap. Nilai lama disimpan agar bisa dibatalkan.
+Lebih sedikit patah-patah dan jeda
+Lihat pengaturan
+Windows, kartu grafis, dan keyboard sudah merespons secepat mungkin.
+Dengan 1 pengaturan lagi, seluruh PC merespons lebih cepat.
+Dengan {n} pengaturan, seluruh PC merespons lebih cepat, bukan hanya game.
+Respons lebih cepat
+Mengutamakan game saat dibuka dan menyediakan inti untuknya. Dibatalkan saat ditutup.
+Stabil dengan aplikasi terbuka
+Tanpa tertutup tiba-tiba
+Keamanan dan peningkatan
+Perbaiki yang diubah paket FPS
+1 pengaturan Windows tidak terlindungi atau tidak berguna.
+{n} pengaturan Windows tidak terlindungi atau tidak berguna.
+Keamanan
+Lihat saran
+Selesaikan permainan sebelum mengubah resolusi.
+Siap · Main akan mengubah layar ke 1080p
+Windows tidak memberi izin administrator. Tidak ada yang berubah.
+Kamu membatalkan izin administrator. Tidak ada yang berubah.
+Konfigurasi Windows tidak dapat dibaca.
+Windows tidak mengizinkan penyimpanan perubahan.
+Perubahan tidak tersimpan. Mungkin diblokir oleh kebijakan.
+Driver NVIDIA tidak menerima perubahan.
+Jendela lain sedang menerapkan perubahan. Tunggu sebentar.
+Turbo dibatalkan
+Diperbaiki
+Turbo aktif
+Aman
+Lanjutan
+Berisiko
+Terukur
+Tercatat
+Belum diukur
+Kartu grafis maksimal
++8 sampai 12 FPS jika CPU jadi batas
+Kartu NVIDIA menjaga kecepatannya tetap tinggi di game, bukan menurunkannya untuk berhemat.
+Sedikit lebih boros listrik dan lebih panas saat game terbuka.
+Tekstur performa tinggi
+FPS naik di kartu sederhana
+Memakai filter tekstur tercepat NVIDIA dan dua pengoptimalannya.
+Beberapa tekstur jauh bisa sedikit kurang tajam.
+Latensi minimum NVIDIA
+Jeda lebih kecil saat membidik
+Mengatur latensi rendah ke Ultra: tiap frame disiapkan tepat sebelum kartu menggambarnya, tanpa antrean.
+Bisa mengurangi beberapa FPS jika prosesor sudah di batas. Di DirectX 12 dan Vulkan, game yang menentukan.
+Lebih banyak prosesor untuk game
+Lebih sedikit patah-patah saat CPU penuh
+Windows menyimpan 20% prosesor untuk tugas lain saat game meminta prioritas. Diubah ke 10%, nilai terendah yang diizinkannya.
+Tugas latar belakang bisa sedikit lebih lama saat kamu bermain.
+Lebih banyak ruang untuk shader
+Lebih mulus jika kamu punya banyak game
+NVIDIA menyimpan shader yang sudah siap dan menghapus yang terlama saat penuh. Batas dinaikkan ke 100 GB agar tidak diulang.
+Cache bisa memakan lebih banyak disk. Pembersihan di aplikasi mengosongkannya kapan saja.
+Tergantung game: dari turun hingga naik sedikit
+Kartu grafis mengatur tugasnya sendiri, bukan prosesor. Bandingkan dengan Pengukur FPS sebelum membiarkannya.
+Memakai sedikit memori video. Di beberapa game menyebabkan patah-patah.
+Prioritas di game yang dilindungi
+Lebih sedikit patah-patah dengan aplikasi terbuka
+Valorant, LoL, Fortnite, Apex, dan Siege tidak mengizinkan aplikasi lain memberinya prioritas. Dengan ini Windows memberikannya saat dibuka.
+Aplikasi lain selalu di belakang game, bukan hanya dengan Profil FPS.
+Tanpa sinkronisasi vertikal
+Menghilangkan batas FPS layar
+Mematikan sinkronisasi di semua game dari driver NVIDIA.
+Gambar bisa tampak terpotong saat memutar kamera.
+Timer global Windows 11
+Mungkin FPS lebih stabil di game lama
+Jika satu program meminta presisi lebih, semua mendapatkannya, seperti sebelum 2020. Sering disarankan di media sosial, tetapi belum ada yang menerbitkan hasil ukurnya.
+Sedikit lebih boros baterai. Jika Pengukur FPS tidak melihat perbedaan, batalkan.
+Matikan integritas memori
+Hingga +5% FPS dan +15% di minimum
+Windows berhenti memeriksa tiap driver di area terisolasi. Microsoft mengakui pemeriksaan itu bisa menurunkan FPS.
+Program jahat dengan driver yang rentan bisa menguasai PC. Valorant dan game lain mungkin mewajibkannya.
+Matikan isolasi virtualisasi
+Hingga +5% FPS tergantung PC
+Mematikan keamanan berbasis virtualisasi, lapisan yang dipakai Windows untuk mengisolasi kata sandi dan driver.
+Kredensial Windows dan kernel kehilangan perlindungan itu. Valorant dan game lain mungkin mewajibkannya.
+Kontrol akun dimatikan
+Keamanan: tidak mengubah FPS
+Sekarang setiap program yang kamu buka punya izin administrator tanpa bertanya. Kontrol diaktifkan lagi.
+Windows akan meminta konfirmasi lagi saat memasang program.
+Perlindungan prosesor dimatikan
+Keamanan: bisa mengurangi beberapa FPS
+Sebuah program mematikan perlindungan terhadap Spectre dan Meltdown. Situs jahat bisa membaca data aplikasi lain. Perlindungan dipulihkan.
+Di prosesor lama, performa bisa sedikit turun.
+Timer boot diubah
+Kembali ke penghitung waktu Windows
+Paket FPS mengubah cara Windows menghitung waktu. Tidak ada pengukuran yang mendukungnya dan Microsoft menyediakannya untuk debugging.
+Tidak ada: ini konfigurasi bawaan Windows.
+Mode efisiensi diblokir
+Profil FPS menahan aplikasi lebih baik
+Sebuah program melarang Windows menghemat CPU di latar belakang. Profil FPS memakai fungsi itu untuk memberi ruang bagi game.
+
+# Medidor
+Ukur FPS kamu yang sebenarnya
+Buka game lalu tekan Ukur di daftar.
+Kembali ke game dan main 30 detik seperti biasa.
+Ubah satu pengaturan lalu ulangi. Kamu melihat hasilnya.
+Menghitung frame dari Windows. Tidak menyentuh game.
+Menyiapkan pengukur…
+Jika Windows meminta izin, setujui: diperlukan untuk menghitung frame.
+Kembali ke game
+Pengukuran mulai sendiri saat game ada di depan.
+Mengukur permainan
+Ringkasan muncul saat Profil FPS berakhir.
+Mengukur…
+Terus bermain. Tersisa {n} detik.
+Hentikan
+Dengan Profil FPS
+Tanpa Profil FPS
+Rata-rata
+Patah-patah
+{}% dibanding sebelumnya
+Ulangi pengukuran tanpa mengubah apa pun agar rata-rata lebih tepat.
+Aplikasi yang terbuka
+Buka game dan akan muncul di sini.
+Ukur
+Sebelum dan sekarang
+Ukur satu game, ubah satu pengaturan, lalu ukur lagi. Di sini terlihat apa yang berubah dan hasilnya.
+Sebelum
+Ubah satu pengaturan lalu ukur lagi
+Tidak ada perbedaan jelas
+Driver {}
+Windows diperbarui
+Rata-rata {n} FPS
+Windows tidak memberi izin untuk mengukur.
+Kamu membatalkan izin. Tanpa itu Windows tidak membiarkan frame dihitung.
+Windows tidak dapat memulai pengukuran. Coba lagi.
+Game ditutup sebelum pengukuran selesai.
+Kamu tidak kembali ke game tepat waktu. Tekan Ukur kapan saja.
+Game ini tidak membiarkan frame-nya dihitung.
+{} memakai {n}% prosesor. Tutup sebelum bermain.
+Kartu grafis sudah maksimal. Turunkan detail atau resolusi.
+Prosesor menentukan kecepatannya. Tutup aplikasi dan turunkan bayangan.
+Memori video penuh. Turunkan tekstur.
+Mencapai batas {n} FPS. Naikkan di game jika ingin lebih.
+Profil grafis game
+
+# Gráficos por juego
+Kualitas per game
+Resolusi internal hingga 70% dan efek minimum. Gambar bisa kurang tajam.
+Resolusi internal hingga 85% dan efek sedang. Nilai yang lebih rendah dipertahankan.
+Optimalkan {n} game
+Tidak ada konfigurasi yang cocok
+Mendukung Fortnite, Minecraft, League of Legends, Counter-Strike 2, GTA V, FiveM, Roblox, Apex, Rocket League, Dota 2, Deadlock, dan game Unreal.
+Periksa salinan game
+Hanya baca
+Ada perubahan setelahnya
+Profil diterapkan
+Tersedia
+Konfigurasi dilindungi
+Salinan tersedia
+Kualitas sama atau lebih rendah
+1 perubahan diusulkan
+{n} perubahan diusulkan
+Tutup game sebelum menerapkan atau memulihkan.
+Ada perubahan setelahnya. Jika kamu mengonfirmasi, nilai di daftar diganti dengan nilai dari salinan.
+Hanya nilai ini yang dipulihkan. Sisa konfigurasimu dipertahankan.
+Pulihkan grafis
+File ini dilindungi. Dibuka sebentar, hanya nilai ini yang berubah, lalu dilindungi lagi. Tutup game sebelum melanjutkan.
+Perubahan ini mengurangi detail grafis. Salinan disimpan untuk memulihkannya di sini atau di Pengaturan. Tutup game sebelum melanjutkan.
+Pengaturan
+Sekarang
+Asli
+Usulan
+Tutup game yang terbuka lalu coba lagi.
+Konfigurasi berubah. Periksa lagi.
+File game tidak dapat ditulis. Salinannya masih tersimpan.
+Ada game yang berubah setelahnya. Periksa di halamannya untuk memulihkan.
+Profil tidak dapat dibaca. Tekan Segarkan.
+{n} dari {n} game dengan profil tersimpan
+{n} game dengan profil tersimpan
+Tidak
+Ya
+Resolusi internal
+Bayangan
+Pascapemrosesan
+Efek
+Vegetasi
+Iluminasi global
+Pantulan
+Shading
+Mode render
+Tinggi
+Maksimum
+Versi DirectX
+Geometri Nanite
+Motion blur
+Rumput
+Jarak pandang
+Bayangan lembut
+Bayangan resolusi tinggi
+Bayangan panjang
+Penghalusan pantulan
+Anti-aliasing
+Oklusi ambien
+Teselasi
+Partikel
+Air
+Jarak diperluas
+Orang dan lalu lintas
+Sinkronisasi vertikal
+Setengah
+Lingkungan
+Karakter
+Penyesuaian otomatis
+Cepat
+Detail
+Minimum
+Dikurangi
+Semua
+Kustom
+Cepat
+Detail
+Luar biasa
+Jarak simulasi
+Jarak entitas
+Awan
+Bayangan entitas
+Campuran bioma
+Radius hujan
+Daun transparan
+Pencahayaan halus
+Transparansi lebih baik
+Preset game
+Detail dunia
+Kedalaman bidang
+Berkas cahaya
+Pantulan lensa
+Pendar cahaya
+Shading kualitas tinggi
+Batas FPS
+Kualitas grafis
+Cahaya volumetrik
+Tubuh di tanah
+Pengaturan lanjutan
+Oklusi jarak jauh
+Kabut
+Cahaya area
+Pendar efek
+Aktif + Boost
+
+# Latencia
+Uji mouse kamu
+Gerakkan melingkar dengan cepat dan lihat berapa kali per detik mouse merespons.
+Gerakkan mouse melingkar
+Cepat dan tanpa berhenti, sampai bilah penuh.
+Gerakannya kurang
+Ulangi tes dengan lingkaran cepat. Touchpad tidak dihitung.
+Tes berhenti
+Jendela tidak lagi di depan. Ulangi tanpa berganti jendela.
+Mouse tidak dapat dibaca
+Mulai ulang AdolfCleanner lalu coba lagi.
+Mouse kamu lambat
+Perlu sampai {} untuk merespons. Naikkan ke 1000 Hz dari programnya.
+Mouse kamu baik
+Perlu sampai {} untuk merespons. Jika programnya punya 1000 Hz, pakai itu.
+Mouse kamu merespons cepat
+Perlu {} atau kurang untuk merespons. Tidak perlu lebih.
+Mouse kamu termasuk yang tercepat
+Perlu {} untuk merespons. Jika game patah-patah, turunkan ke 1000 Hz.
+Latensi di titik terendah
+Latensi lebih rendah di seluruh PC
+siap
+{n} pengaturan di PC ini sudah siap. V-Sync tidak pernah diaktifkan.
+Pilih di daftar apa yang diubah. V-Sync tidak pernah diaktifkan.
+1 pengaturan membuat seluruh PC merespons lebih cepat. V-Sync tidak pernah diaktifkan.
+{n} pengaturan membuat seluruh PC merespons lebih cepat. V-Sync tidak pernah diaktifkan.
+Kurangi latensi
+Batalkan semua
+Diaktifkan manual
+Mulai
+Ulangi
+Waktu respons tiap mouse
+Layar kamu
+Gambar baru setiap {}
+Mode Game di layar
+Menghilangkan filter gambar yang menambah jeda. Diaktifkan di menu monitor atau TV.
+Mouse langsung ke PC
+Tanpa hub atau perpanjangan. Jika nirkabel, pakai receiver-nya, bukan Bluetooth.
+FPS tinggi dan stabil
+FPS lebih tinggi juga berarti latensi lebih rendah. Mulai dari Turbo dan grafis tiap game.
+Tidak ada game yang cocok di PC ini.
+Game yang cocok sudah merespons secepat mungkin.
+1 game bisa merespons lebih cepat. Salinan disimpan sebelum diubah.
+{n} game bisa merespons lebih cepat. Salinan disimpan sebelum diubah.
+Reflex dan V-Sync di game kamu
+Reflex: game menggambar tepat waktu
+V-Sync: membuat gambar menunggu
+Mendukung Fortnite, Counter-Strike 2, Deadlock, Rainbow Six Siege, League of Legends, Minecraft, GTA V, FiveM, Rocket League, dan Apex Legends.
+Ada game yang kurang?
+Di opsi videonya, aktifkan NVIDIA Reflex jika ada dan matikan sinkronisasi vertikal.
+Di opsi videonya, matikan sinkronisasi vertikal.
+File dilindungi
+Taskbar berubah setelah masuk lagi.
+Di Windows
+Di kartu NVIDIA
+Yang akan terasa
+Batalkan 1 pengaturan
+Hanya nilai ini yang berubah dan salinan disimpan agar bisa dibatalkan. Tutup game sebelum melanjutkan.
+Batalkan di game ini
+Latensi lebih rendah di game ini
+Tiap frame disiapkan tepat waktu, tanpa antrean.
+Gambar keluar begitu siap, tanpa menunggu layar.
+Kartu grafis tidak melambat di antara frame.
+Windows dan kartu grafis
+Mouse dan layar
+Koneksi
+Aktifkan di AMD Software, di grafis global. Fungsinya sama untuk kartumu.
+Mode latensi rendah Intel
+Aktifkan di Intel Graphics Software, di Grafis. Berlaku untuk DirectX 9 dan 11.
+Jendela dan menu berubah tanpa animasi.
+Penunjuk tidak punya akselerasi. Awalnya bisa terasa berbeda.
+PC sedikit lebih boros listrik dan lebih panas.
+Tanpa V-Sync, gambar bisa tampak terpotong saat memutar kamera.
+Latensi dikurangi
+
+# Conexión
+Lag online berasal dari rumahmu atau dari penyedia? Cukup 12 detik.
+Mengukur koneksimu
+Biarkan PC sampai bilah penuh.
+Koneksi tidak dapat diukur
+Koneksimu merespons dengan baik
+Jika masih terasa lag, pilih server yang lebih dekat di game.
+Lag berasal dari Wi-Fi kamu
+Pakai kabel jaringan, dekati router, atau pindah ke jaringan 5 GHz.
+Lag berasal dari rumahmu
+Ganti kabel jaringan atau pakai port router lain, lalu ulangi tes.
+Ada aplikasi lain memakai koneksimu
+Jeda unduhan, pencadangan cloud, dan video sebelum bermain.
+Lag berasal dari penyedia
+Di rumahmu semuanya baik. Ulangi di waktu lain dan tunjukkan data ini ke penyedia.
+Internet tidak merespons
+Periksa kabel atau Wi-Fi. Jika memakai VPN, putuskan dulu.
+Kabel
+Wi-Fi
+Jaringan lain
+Router kamu
+Internet
+Yang dilakukan tes ini
+Bertanya 100 kali ke router dan server publik. Tidak mengirim datamu dan tidak mengubah apa pun.
+Router kamu tidak merespons tes
+Beberapa router tidak menjawab permintaan ini dan itu bukan kerusakan. Lihat hasil internetnya.
+Cara membacanya
+Jika variasinya tinggi, lawan tampak melompat. Yang hilang adalah aksimu yang tidak sampai ke server.
+Variasi
+Hilang
+
+# Limpieza
+Sementara
+Laporan kesalahan
+Unduhan besar
+Simpanan
+
+# Discos
+Aman
+Periksa
+Jangan hapus
+Hari ini
+Kemarin
+{n} hari lalu
+{n} bulan lalu
+{n} tahun lalu
+Periksa file
+Analisis {}:
+Semua disk
+Tandai file yang tidak kamu butuhkan lagi. File masuk ke Keranjang Sampah.
+dianalisis
+{} kosong dari {}
+disk kamu
+disk {}
+disk {}
+AdolfCleanner memeriksa semua folder dan menunjukkan berapa ruang yang dipakai game, video, foto, dokumen, dan program. Lalu memberi tahu apa yang aman dihapus dan apa yang sebaiknya disimpan.
+Hanya nama dan ukuran yang dibaca. Tidak ada yang dihapus tanpa konfirmasimu.
+Menghentikan…
+{} diperiksa
+Sementara itu kamu bisa terus memakai AdolfCleanner.
+{} terpakai
+tidak lengkap
+Dilindungi Windows
+Rekomendasi
+Folder
+File besar
+Periksa pembersihan
+Pindahkan {n} ke Keranjang Sampah
+Mengosongkan ruang…
+Permanen
+Kosongkan
+Bersihkan
+Buka Windows
+Lihat aplikasi
+Tidak ada yang perlu dihapus di disk ini.
+Buka di File Explorer
+Akses ditolak
+Windows tidak mengizinkan melihat isi folder ini.
+Folder ini tidak punya subfolder.
+Tidak ada file besar yang cocok dengan filter ini.
+Keranjang Sampah disk ini akan dikosongkan. Tindakan ini permanen dan Pulihkan semua tidak mengembalikan file.
+Keranjang Sampah disk ini juga dikosongkan. File yang dihapus tidak kembali dengan Pulihkan semua. File yang dipakai dilewati.
+File dari kategori yang ditunjukkan akan dihapus. File yang dipakai dilewati. Penghapusan ini permanen.
+Kosongkan Keranjang Sampah
+Pindahkan ke Keranjang Sampah
+Kamu bisa memulihkannya dari Keranjang Sampah. Ruang kosong setelah dikosongkan. Jika ada yang tidak muat, Windows bertanya sebelum menghapusnya.
+Pindahkan
+Program
+Data aplikasi
+Video
+Gambar
+Musik
+Dokumen
+Arsip
+Lainnya
+Sistem
+Keranjang Sampah
+Cache browser
+Cache grafis game
+Laporan kesalahan
+Cache Discord, Steam, dan Spotify
+Unduhan lama
+File besar yang tidak dipakai
+Sisa pembaruan Windows
+Program terpasang
+Game terpasang
+Memori virtual dan hibernasi
+File yang sudah kamu hapus. Setelah dikosongkan tidak bisa kembali.
+Sisa yang ditinggalkan program. Yang sedang dipakai dilewati.
+Dibuat lagi saat menjelajah. Tutup browser agar lebih bersih. Kata sandi dan riwayat aman.
+NVIDIA, AMD, dan Intel membuatnya lagi. Pembukaan pertama tiap game bisa sedikit lebih lama.
+Dump dan laporan aplikasi yang tertutup tiba-tiba.
+Gambar dan data sementara. Pesan dan musikmu tidak dihapus.
+File di Unduhan yang tidak berubah lebih dari sebulan. Periksa daftarnya sebelum menghapus.
+File 100 MB atau lebih yang tidak berubah lebih dari 6 bulan. Periksa daftarnya.
+Windows.old dan salinan pembaruan. Hapus dengan pembersihan Windows.
+Diperlukan agar PC menyala dan bekerja. Jangan dihapus.
+Hapus instalasi aplikasi yang tidak dipakai lagi dari Pengaturan.
+Hapus game yang tidak dimainkan lagi dari Steam, Epic, atau toko lain.
+File yang diatur Windows sendiri. Jangan hapus manual.
+Semua
+Tidak dipakai 6 bulan
+Analisis {}
+{} di {n} file
+{} di {n} file
+Analisis {}: dibatalkan
+Ruang dikosongkan
+{n} item
+Kosongkan untuk mendapat ruang
+{n} file di Keranjang Sampah
+{n} yang dipakai atau berubah dilewati
+
+# Desinstalar
+Cari menurut nama atau penerbit
+Folder untuk diperiksa
+Perkiraan cache
+Ukuran tercatat
+Ekspor
+Hapus beberapa
+DISK
+FOLDER
+CACHE
+TANGGAL
+Menunggu hasil dari Windows…
+Membaca program terpasang…
+Windows tidak memberikan daftar lengkap.
+Semua entri di tampilan ini punya disk yang diketahui.
+Tidak ada hasil di disk ini. Coba Semua disk.
+Di sini kamu melihat folder yang tersisa setelah menghapus instalasi.
+Tidak ada program di tampilan ini.
+Periksa cache
+Lihat folder
+Kamu bisa terus memakai aplikasi.
+Periksa folder sebelum membersihkan cache.
+Tanda garis berarti data yang tidak diberikan Windows.
+Lanjutkan di Windows
+Program ini memerlukan panduannya sendiri. Cari namanya di Aplikasi terinstal dan konfirmasi di sana. Lalu tekan Segarkan.
+Pindahkan cache ke Keranjang Sampah?
+Hanya file .tmp dan .cache di folder Cache yang dipindahkan. Folder dan file lain tetap ada. Pastikan bukan milik aplikasi lain.
+Hapus instalasi aplikasi ini?
+Windows akan menghapus aplikasi ini dari akunmu. Data lokalnya bisa hilang. Simpan pekerjaanmu sebelum melanjutkan.
+Hapus instalasi program ini?
+Program penghapus akan terbuka. Simpan pekerjaanmu dan periksa opsinya. Setelah selesai, kami mencari sisa tanpa menghapusnya.
+Asal
+Folder
+Lokasi cache
+Penerbit
+Versi
+Metode
+Tandai yang tidak kamu pakai. Aplikasi yang dibutuhkan game tidak ada di sini.
+Dihapus beserta datanya. Hampir semua bisa dipasang lagi dari Microsoft Store.
+Hapus 1 aplikasi
+Hapus {n} aplikasi
+Tanpa lokasi
+Desktop
+Microsoft Store
+Sisa
+Windows Installer
+Panduan program
+Pengaturan Windows
+Folder ditemukan
+Sudah tidak ada di daftar. Periksa tab Sisa.
+Masih ada di daftar. Setelah panduan selesai, tekan Segarkan.
+Entri berubah. Periksa lagi.
+Selesaikan di Windows lalu tekan Segarkan untuk memeriksa hasilnya.
+Operasi tidak dapat diselesaikan. Periksa aplikasinya di Windows.
+Hasil tidak dapat diperiksa. Tekan Segarkan.
+Cache yang dipilih dipindahkan ke Keranjang Sampah.
+Aplikasi yang dipilih sudah dihapus.
+Beberapa aplikasi masih ada di daftar. Tutup lalu coba lagi.
+Disk tidak tersedia lagi. Semua disk ditampilkan.
+1 aplikasi
+{n} aplikasi
+Daftar disimpan di Unduhan.
+Daftar tidak dapat disimpan di Unduhan.
+
+# Partes de mensajes
+1 file dihapus
+1 file disisihkan
+1 file dipulihkan
+Lihat apa yang memenuhi disk kamu
+1 file dari semua halaman
+{}, {}
+{} dari {n} aplikasi
+{} dari {n} aplikasi
+{n} aplikasi di latar belakang
+{n} aplikasi di latar belakang
+{} dan {n} lagi
+Disk lokal ({})
+Lihat apa yang memenuhi disk {}
+Menganalisis disk {}…
+{} file dihapus
+{} file disisihkan
+{} file dipulihkan
+{n} file dari semua halaman

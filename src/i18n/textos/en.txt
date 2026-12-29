@@ -1,0 +1,1306 @@
+# Marco, menú y Ajustes
+Dark mode
+Games
+This PC
+Diagnostics
+Nothing is deleted without asking
+Refresh
+Live
+{n} of {n}
+{n} – {n} of {n}
+Overview
+Optimize PC
+Turbo
+Input lag
+Library
+FPS profile
+Graphics
+FPS meter
+Apps
+Cleanup
+Uninstall
+Activity
+Settings
+Game profiles
+Windows settings · {n}
+Turbo settings · {n}
+Startup · {n} apps
+Game GPU · {n}
+App priority and FPS profile · {n}
+{} did not open. Press Play again whenever you like.
+FPS profile applied · {}
+Automatic FPS profile · {}
+Automatic FPS profile · {} · {n} apps like last time
+Game session
+FPS profile ended
+Settings restored
+Some settings in FPS profile still need restoring.
+{n} unchanged
+Scan complete
+Operation interrupted. Check the Windows settings.
+The task could not be completed. Run the scan again.
+End the FPS profile before opening another game.
+Opening {} · The FPS profile will apply when the game starts
+{} could not be opened. Open it from its launcher.
+History cleared.
+The history could not be cleared.
+Diagnostics copied. Paste them where you ask for help; your name and paths are not included.
+Diagnostics could not be copied. Try again.
+End the FPS profile before saving other changes to Windows.
+Windows could not open this section.
+Wait for the game search to finish.
+There are no AdolfCleanner changes to restore.
+End the FPS profile to adjust other apps.
+Priority restored
+Windows did not allow the priority to be restored.
+Windows did not save the startup setting.
+The preference could not be saved.
+The folder could not be opened.
+Windows could not open Settings.
+Windows could not open this location.
+Windows could not open Storage Sense.
+FPS profile on
+Graphics restored.
+Profile saved. Open the game to try it.
+Priorities and FPS profile restored
+Some priorities still need restoring.
+Game profiles restored.
+Some game profiles still need restoring.
+GPU restored in {n} games
+Dedicated GPU
+{} · {}
+Free up resources for what you are doing
+Prioritize an open game or send the apps you are not using to the background.
+Your game goes first until you turn the mode off or close AdolfCleanner.
+Turn off
+APP
+CPU
+MEMORY
+PRIORITY
+Open an app and refresh the list.
+Restore
+Not adjusted
+Prioritize
+Background
+Usage refers to the main window of each app.
+Scan again
+Scan now
+Applying your selection…
+We will let you know when it is done. You can keep using AdolfCleanner.
+Scanning files…
+You can switch sections. The scan only reads file information.
+Find space for your games
+Finds temporary files and error reports over a week old and large downloads unchanged for a month.
+Nothing is moved or deleted until you confirm.
+Partial scan
+Some files were skipped
+file
+files
+Clear all
+Select all
+FILE
+TYPE
+AGE
+SIZE
+There are no files in the backup.
+No files match the criteria.
+{n} days
+Select temporary only
+Restoring returns each file to its original location. No files are overwritten.
+Select all covers every page. Click the info icon to see each file.
+Includes {n} from your Downloads folder
+Delete all
+Delete
+What the app has done, on other days too. Stored only on your PC.
+Copy diagnostics
+No activity yet.
+Real-time readings
+How often CPU, memory, GPU and disk are read.
+Pause when minimized
+Stops the readings so AdolfCleanner uses less.
+Language
+Choose a language or add your own.
+Start with Windows
+Opens in the tray when you sign in, without showing the window.
+Automatic FPS profile
+Prioritizes a game when it opens and restores when it closes. Stays in the tray.
+Mascot
+Adi keeps you company in Overview and tells you if something needs attention.
+{n} s
+On
+Off
+Scans are local. AdolfCleanner never sends your files or metrics to the internet.
+App priority is restored when AdolfCleanner closes normally.
+The backup moves files within the same drive. Only deleting frees space.
+Privacy and security
+Restore all
+Export list
+An HTML file with every page of the current filter will be saved in Downloads. It includes name, publisher, version, drive, size and date.
+Save HTML
+Optimize your games' graphics
+· {}
+Close your games first. Each game's settings are backed up and you can restore them from Graphics or Restore all.
+Optimize
+Does the screen look right?
+Restoring in {n} seconds.
+The screen now returns to its previous resolution. Pressing Play switches it to 1080p and it is restored when the game closes.
+The original resolution returns when the profile ends. To keep the previous sharpness, press Back.
+Yes, turn on
+Keep
+Open it again at sign-in?
+This app's previous setting will be restored. You will notice it the next time you sign in.
+Stop it from opening at sign-in?
+The app stays installed and you can open it any time. If it is open, it keeps running. You can undo this in Startup.
+Close your games. Settings with a backup will be restored and later changes skipped. Deleted files and uninstalled programs are not recovered.
+Restore settings
+AdolfCleanner will bring back the previous values saved on this PC. Settings that changed since you reviewed them are skipped.
+Confirm changes
+The changes will be saved in Windows. Some show after signing in again or reopening the game. You can undo them in Optimize PC.
+Apply changes
+Use the dedicated GPU for this game?
+From next time on, Windows will open it with the high-performance GPU. You can undo it in Optimize PC > Your PC.
+Use dedicated GPU
+Restore your games' GPU?
+Games with a GPU chosen by AdolfCleanner
+Windows will choose the GPU for those games again. If you changed one later, your choice is kept.
+The processor will favor this game while AdolfCleanner is open. You can turn it off any time.
+This app will stay open with lower priority. It may respond more slowly while you use other apps.
+Apply
+{n} days since last modified.
+It may hold data from a previous session. Close the app that created it before deleting it.
+It can help diagnose errors. Keep it if you are looking into a problem.
+This is a large personal download. Make sure you no longer need it.
+File details
+Deselect
+Select
+Move to backup
+They will be moved to a local backup folder. You can put them back from Backup. Moving them does not free space.
+Back up
+Restore files
+The files will return to their original folders. If another file with the same name exists, it is skipped.
+Delete permanently
+The selected files will be deleted without going to the Recycle Bin. This cannot be undone. If in doubt, cancel and check your selection.
+Yes, delete
+and {n} more
+{n} from Downloads
+1 file
+{n} files
+from all pages
+You are also deleting {n} of your personal downloads. The files will not go to the Recycle Bin. This is permanent.
+Back
+Cancel
+The change is immediate.
+Done
+Is yours missing?
+Save the template, translate it with a program or an assistant and open it here. Anything missing will show in English.
+Save template
+Open translation
+Template saved in Downloads.
+The template could not be saved in Downloads.
+The language could not be saved. It will be used for this session only.
+{} · {n}% translated
+The file has no AdolfCleanner translations.
+My language
+The file could not be read.
+The file is too large.
+Save the file with UTF-8 encoding and open it again.
+The translation could not be saved.
+(path removed)
+yes
+no
+GPU: {}
+Graphics driver: {}
+Graphics card temperature: {}
+RAM: {}
+RAM sticks: {n} · {n} of {n} MT/s
+Graphics card link: PCIe x{n} of x{n}
+Screen
+Screen: {}
+Laptop on battery: {}
+Language: {}
+Dark mode: {}
+Automatic FPS profile: {}
+Start with Windows: {}
+Still in the tray to turn on the FPS profile when you open a game.
+Open AdolfCleanner
+Exit
+Wait for the current operation to finish.
+Windows could not restore every setting. Close AdolfCleanner anyway?
+AdolfCleanner could not start.
+
+# Resumen
+View session
+Boost FPS
+Optimize all
+Settings are restored at the end.
+{n} FPS now
+FPS profile active
+Prioritizing {}
+Game mode active
+Looking for improvements for this PC…
+Your plan is complete. Measure your FPS to check it.
+Your plan has 1 pending improvement for this PC.
+Your plan has {n} pending improvements for this PC.
+Boost your PC's FPS
+Drive {}
+free of {}
+Peak {n}%
+Taking samples…
+View all
+No compatible apps open.
+NAME
+RAM
+Free up space
+You can keep using AdolfCleanner while the scan finishes.
+{} to review
+Check the results and choose what to keep.
+Low space on {}
+Look for old temporary files and large downloads before deleting.
+Manual cleanup
+Finds temporary files and large downloads. You decide what to delete.
+View results
+View scan
+Scan files
+PC health
+Review
+The score only counts what AdolfCleanner can improve without administrator rights.
+System drive space
+No drive data
+{} free · {}
+Recommended settings
+All applied
+{n} not applied
+Startup
+No app opens at sign-in
+1 app opens at sign-in
+{n} apps open at sign-in
+Tips for your PC
+No pending tips
+1 tip to review
+{n} tips to review
+Excellent
+Good
+Could be better
+Needs attention
+Hi! I'm Adi and I help you look after your PC.
+Press Ctrl + K to find anything.
+Open your games from Games and I'll set up the profile.
+Changed something? You can undo it in Settings.
+Your PC is in great shape!
+All good. Shall we play?
+I'm on it. Almost done!
+Game on! I'll watch the resources.
+Phew! The graphics card is very hot.
+Space is running low. Shall we check Cleanup?
+Search…
+Ctrl K
+Search AdolfCleanner
+Esc
+No results. Try another word.
+↑ ↓  Move     Enter  Open     Esc  Close
+Performance monitor
+Now
+Average
+Peak
+Recent readings · Newest on the right
+Processor
+RAM
+Graphics card
+
+# Buscador
+Test your connection
+Remove Windows apps
+Drives
+Temporary files
+Performance
+Your PC
+Lighter Windows
+Appearance
+Navigation
+Preview
+Monitor
+play library open start launch steam epic riot ubisoft
+play gaming match fps resolution screen priority
+remove delete programs applications uninstaller geek leftovers
+fps quality detail shadows textures resolution unreal fortnite gta
+fps plan tweaks advanced safe unsafe risk nvidia vbs uac hags repair fix
+input lag delay latency response mouse hertz hz polling reflex vsync keyboard
+measure counter frames benchmark compare before after test
+ping internet wifi network router cable lag online jitter lost packets
+bloatware debloat preinstalled unused several programs
+fast speed up improve boost one click
+drive clean space folders large files storage ssd
+clean junk delete cache space recycle bin trash temp
+usage performance processor cpu
+usage performance memory ram
+usage performance graphics card gpu video
+diagnosis hardware ram xmp driver battery tips advice
+energy power captures recording game mode plan
+boot start sign in open by itself slow
+widgets taskbar background privacy ads advertising
+mouse keyboard animations visual effects
+undo recover revert back original
+background processes programs priority close
+history log changes
+preferences configuration mascot adi language theme dark light
+home main start
+
+# Optimizar todo
+Choose what to change. Old values are saved so you can undo it.
+If Windows asks for administrator rights, accept.
+Applying changes…
+Everything else was saved. You can run it again any time.
+Finished with warnings
+1 change
+1 change made. Measure a game to see what you gain.
+{n} changes
+{n} changes made. Measure a game to see what you gain.
+Your PC is optimized
+Windows will ask for administrator rights only once.
+Close your games before you continue.
+Some of it takes effect after restarting the PC.
+Restart the PC to finish.
+You can undo it in Settings > Restore all.
+1 game
+{n} games
+1 setting
+{n} settings
+Pick something
+Apply 1 change
+Apply {n} changes
+Measure my FPS
+Close
+Windows for gaming
+Graphics card and processor
+Less input lag
+Your games' graphics
+Game mode, power plan, instant menus and no ads.
+No clock drops and no queued frames. Removes no protection.
+Mouse without acceleration and windows without animation. Noticeable on the desktop.
+Gives a game priority when it opens. Undone when it closes.
+More FPS with less detail. Changes how games look.
+Changes saved
+End the FPS profile before optimizing.
+Reading your PC…
+Your PC already has every recommended setting.
+Windows
+
+# Optimizar PC
+Saving and checking the changes…
+Cut background tasks and choose how your PC's resources are used.
+Turn off startup for apps you would rather open only when you need them.
+They make the desktop, keyboard and mouse respond instantly. They do not change FPS.
+The best of popular guides and tools: only safe, reversible settings for your account.
+Checks your PC and tells you what to change for more FPS. It only reads data: you decide every step.
+Game mode
+Graphics per app
+Captures
+Open in Windows
+No changes selected
+1 setting selected
+{n} settings selected
+Restore section
+Review changes
+Applying…
+No startup apps found
+1 app at startup
+{n} apps at startup
+View all in Windows
+No compatible apps in this list. You can check the rest in Windows.
+At Windows startup
+Turned off by AdolfCleanner
+Startup off
+Only compatible apps from your account. They are not closed or uninstalled.
+Block
+Temporary only
+Protect
+Turn on
+No changes
+Already set
+Not available
+Recommended
+{n} checks with nothing to change.
+Use Best performance
+Applied
+Already set up
+Not available on this PC
+Stop automatic recording
+Do not reopen my apps
+Turn on game mode
+Use High performance
+Remove window animations
+Remove menu animations
+Open submenus instantly
+Turn off acceleration and shortcuts
+Optimize windowed games
+Block background apps
+Remove transparency
+Remove suggestions
+Search only on this PC
+Show End task
+Delete temporary files automatically
+Repeat keys sooner
+Remove fades
+Taskbar without animation
+Protect my data
+Windows game mode
+Game recording
+Automatic reopening
+Power plan
+Window animations
+Menu animations
+Submenu delay
+Keyboard and mouse for gaming
+Optimized windowed games
+Background apps
+Transparency effects
+Windows suggestions and ads
+Web search in Start
+End task on the taskbar
+Storage Sense
+Key repeat
+Fades and lists
+Taskbar animations
+Windows privacy
+Windows favors your games when it recognizes them.
+High performance can use more battery and produce more heat.
+Stops Windows and Xbox Game Bar from recording while you play. You will not be able to save clips.
+Stops Windows from reopening compatible apps from your last session.
+Removes the transition when minimizing and restoring desktop windows.
+Opens classic menus without waiting for the animation to finish.
+Opens submenus instantly, without the wait of almost half a second.
+No mouse acceleration and no Sticky Keys prompts when pressing Shift.
+Less delay in windowed or borderless DirectX games.
+Closed Store apps stop running and sending notifications.
+Opaque taskbar and menus. Less work for the GPU.
+No tips, promoted apps or silent installs.
+Searches only your PC, without highlights or Bing results.
+Closes a frozen game with a right-click on the taskbar.
+Deletes temporary files when space is low, never your own files.
+When you hold a key, it repeats sooner and faster.
+Lists, selections and prompts appear without animation.
+No advertising ID, usage-based offers or surveys.
+Taskbar buttons change without a transition. Takes effect after signing in again.
+Windows did not report the current value
+The value changed. Review it again
+The backup could not be verified
+Windows rejected the setting
+The change could not be verified
+Plan not available
+Another operation is in progress
+Partial change. Check the status and use Restore
+Requires a newer version of Windows 11
+Power mode
+Best performance while plugged in. Uses more power and produces more heat.
+The fastest
+{n} ms
+Hz
+{n} Hz
+{n} Mbps
+{n} Gbps
+ms
+Instant
+Default
+Decided by Windows
+On
+Off
+On
+Off
+On
+Off
+Blocked
+Allowed
+You share data
+Protected
+End the FPS profile before changing these options.
+Values restored
+{n} of {n} settings verified
+High performance
+Balanced
+Power saver
+Best performance
+Better performance
+Best power efficiency
+Custom plan
+It will open again at sign-in
+It will open only when you choose
+Another window is applying changes. Try again.
+An FPS profile is already running in another window.
+
+# Tu equipo
+your GPU
+Laptop on battery
+On battery, Windows lowers CPU and GPU power. Plug in the charger to play.
+Laptop plugged in
+With the charger connected you have full power.
+Refresh rate
+Your screen supports {n} Hz and runs at {n} Hz. More Hz makes games look smoother.
+Open
+{n} Hz, your screen's maximum.
+Integrated graphics
+{} shares memory with the PC. Use low quality and FSR or XeSS in the game.
+Go to FPS profile
+Resolution and GPU
+{} at {n} × {n}. At 1080p or with in-game FSR/NIS you will gain FPS.
+{} at {n} × {n}.
+{n} GB of RAM. Close the browser before playing or use the FPS profile to slow down apps.
+{n} GB of RAM, enough for gaming.
+Version from {}.
+Graphics driver
+Version from {}. Your Windows lowers FPS in some games and the new driver fixes it.
+Version from {}. New drivers improve recent games.
+Download
+Hardware-accelerated GPU scheduling
+Turned on in Windows.
+It can lower latency or cause stutter depending on the game. Try it.
+Focus assist
+Do not disturb while gaming
+Windows can silence notifications while you play.
+It stopped getting security updates in October 2025. Windows 11 brings gaming improvements.
+Windows out of date
+Last update: {}. You are missing security and performance fixes.
+Discord acceleration
+It uses your GPU while you play. Turn it off in Discord: Settings > Advanced.
+Off: Discord leaves the GPU to your games.
+All good
+GPU for your games
+There is only one GPU: {} is used in every game.
+{} will use {} the next time you open it.
+AdolfCleanner chose the dedicated GPU in {n} games.
+Open your game and come back here to make it use {}.
+The game's GPU could not be saved
+This game already has a GPU chosen in Windows
+The cable is in the motherboard, not in the graphics card. Move it: you will gain a lot of FPS.
+Screen cable
+Graphics card link
+It uses {n} of its {n} PCI Express lanes. Put it in the slot closest to the processor.
+{n} PCI Express lanes.
+RAM speed
+It supports {n} MT/s and runs at {n}. Turn on XMP or EXPO in the BIOS: it mostly raises minimum FPS.
+{n} MT/s, what your sticks are rated for.
+The sticks share one channel and give half the speed. Move them to the slots shown in the motherboard manual.
+RAM channels
+Two matching sticks work together. In tests, several games gain around 10% FPS.
+Only one RAM stick
+It is off: if a game fills the RAM, it closes without warning. Let Windows manage it.
+Virtual memory
+It is off and Intel Arc cards need it to perform well. Turn it on in the BIOS.
+It is off. You turn it on in the BIOS: some games gain up to 17% and others do not change.
+Resizable BAR
+
+# Perfil FPS y Biblioteca
+Waiting for {} to start…
+The FPS profile will apply by itself. You can minimize AdolfCleanner meanwhile.
+Stop waiting
+Play with the profile ready
+Play opens the game with its launcher and applies the FPS profile when it starts. When you close it you will see the summary.
+GAME
+STORE
+Searching for games…
+No games found from Steam, Epic Games or Riot Games
+Install a game from its launcher and press Refresh. Other games still work with FPS profile.
+Waiting…
+Play
+Profile in use
+Get your game ready
+Temporary Windows settings
+No resolution changes
+CPU usage
+Free memory
+RAM recovered
+Time
+FPS now
+Back to original resolution
+The profile will be restored when you close the game.
+The profile will be restored when you close AdolfCleanner.
+Try again
+End and restore
+No game chosen
+Open your game and press Automatic, or choose the apps yourself.
+app
+apps
+Game and apps
+Automatic
+Choose apps
+Favors games recognized by Windows.
+It can raise power use and temperature.
+Pause recording and Game Bar
+No Xbox Game Bar clips or captures during the game.
+Windowed games
+DirectX 10 and 11. Turn it on before opening the game.
+Precise mouse, no prompts
+No mouse acceleration or Sticky Keys windows.
+Try 1080p at {n} Hz
+{n}% fewer pixels if the game uses the desktop resolution.
+Screen resolution
+Your monitor's current mode will be kept.
+Wait for the Windows change to finish.
+AdolfCleanner will restore the changes when the session ends.
+Review profile
+Included
+Skipped
+Choose an open game and the apps that can run slower.
+Choose an open game
+Press an option again to remove it. No app will be closed.
+Open the game and press Refresh.
+Game
+My game
+Reduced
+It already has its own priority
+There is already a prioritized game in Game mode.
+The profile will end when the chosen game closes.
+Turn on FPS profile
+The whole screen will switch to 1080p. The image may look less sharp. You will have 15 seconds to confirm or the previous resolution returns.
+Press Edit to choose a game or try another compatible resolution. Options already set are kept.
+The game goes first. Background apps will free RAM and may take a moment to respond when you return to them. None will be closed.
+The game goes ahead of other apps. The improvement depends on the PC and the game.
+It is restored when you close the game or AdolfCleanner.
+It is restored when the profile ends or AdolfCleanner closes.
+Edit
+Apply profile
+Game summary
+Temperature
+Max. {}
+Average during the game
+{} of RAM was freed at the start.
+Average FPS
+Slowest 1%
+Priority for {}
+{} more
+{} and {}
+Background and free RAM
+A lane for the game
+A lane for the game · {n} of {n} cores reserved
+Graphics card · The game goes before background apps
+Choose at least one change to start.
+Preferred priority and high performance
+Preferred priority
+Background and resource saving
+{} of RAM freed
+Memory recovered
+The resolution could not be changed. The original was kept.
+The profile could not be applied. Refresh the options and check them.
+The profile is already active.
+Like last time, with no background apps.
+Your apps from last time · {n}
+No heavy apps open.
+1 app will go to the background.
+{n} apps will go to the background.
+Game detected: {}
+{} already has its own priority in Windows and it is kept · {}
+We could not find an open game. Open it and press Automatic. {}
+An app changed or closed. Check the app selection.
+Choose a game, an app or an available setting.
+Windows did not restore everything. Try again.
+Check the resolution in Windows and restore again.
+{} → {}
+{} h {n} min
+{n} min
+The graphics card got very hot. Clean the dust and give it room to breathe.
+The graphics card was the limit. In Graphics you can lower quality to gain FPS.
+The processor was the limit. Close background apps before playing.
+RAM was tight. Close the browser or other heavy apps before playing.
+Your PC had plenty of headroom during the game.
+Played today
+Played yesterday
+Played {n} days ago
+Played {n} months ago
+Played {n} years ago
+Game mode
+Preferred
+Normal
+Custom
+The app changed or Windows does not allow the setting. Refresh the list.
+Power saving could not be checked. The setting was canceled.
+
+# Turbo
+Small changes in Windows and the driver. They remove no protection and one click undoes them.
+They help some PCs and get in the way on others. Turn them on one at a time and compare them with the FPS meter.
+They remove Windows protections in exchange for FPS. Only for a PC used just for gaming. They can be undone.
+Windows values that another program changed and that do not help gaming. They go back to the originals.
+Your plan
+From most to least gain
+{n} of {n} ready
+Reading the settings…
+What you will not find here
+Turning off Defender, Windows Update or User Account Control gives no measurable FPS and leaves the PC exposed.
+See for yourself
+Measure a game, turn on a setting and measure again. If you gain nothing, press Undo.
+Open FPS meter
+Applying changes… If Windows asks for permission, accept.
+Repair all {n}
+Turn on all {n}
+Restart to finish
+Needs a restart
+Undo
+Repair
+Please wait…
+Not available here
+Good
+Already set
+Undo {n} settings
+Repair {n} settings
+Turn on {n} settings
+Remove protection
+I understand which protection I lose and want to continue
+What changes
+The value you had before turning it on returns. If you changed it yourself later, it is kept.
+What it does
+What you gain
+What you lose
+The current value is saved so it can be undone.
+Takes effect after restarting the PC.
+Windows will ask for administrator rights.
+Full power
+A lot more FPS
+Smoother
+Play at 1080p
+Your screen uses {n} × {n}. Pressing Play switches to 1080p and it returns when the game closes.
+Up to +{n}% FPS
+Fixes a Windows bug
+Depends on the game
+More FPS and less stutter
+Better minimum FPS
+More FPS
+1 game with a profile. You can restore it any time.
+{n} games with a profile. You can restore them any time.
+1 game has room to improve. Its settings are saved before changing it.
+{n} games have room to improve. Their settings are saved before changing them.
+More FPS with less detail
+View games
+Safe Turbo
+1 setting active in Windows or the driver.
+{n} settings active in Windows and the driver.
+1 setting ready. The previous value is saved so you can undo it.
+{n} settings ready. The previous values are saved so you can undo them.
+Less stutter and delay
+View settings
+Windows, the graphics card and the keyboard already respond as fast as possible.
+With 1 more setting, the whole PC responds sooner.
+With {n} settings, the whole PC responds sooner, not just games.
+Faster response
+Gives a game priority when it opens and reserves cores for it. Undone when it closes.
+Stable with apps open
+No unexpected crashes
+Security and improvements
+Repair what an FPS pack changed
+1 Windows setting is unprotected or useless.
+{n} Windows settings are unprotected or useless.
+Security
+View tip
+Finish the game before changing the resolution.
+Done · Play will switch the screen to 1080p
+Windows did not give administrator rights. Nothing was changed.
+You canceled the administrator request. Nothing was changed.
+The Windows settings could not be read.
+Windows did not allow the change to be saved.
+The change was not saved. A policy may be blocking it.
+The NVIDIA driver did not accept the change.
+Another window is applying changes. Wait a moment.
+Turbo undone
+Repaired
+Turbo on
+Safe
+Advanced
+Unsafe
+Measured
+Documented
+Not measured
+Graphics card at full performance
++8 to 12 FPS if the CPU is the limit
+The NVIDIA card keeps its high speed in games instead of lowering it to save power.
+Uses a bit more electricity and runs hotter while the game is open.
+Textures at high performance
+More FPS on modest graphics cards
+Uses NVIDIA's fastest texture filtering and its two optimizations.
+Some distant textures may look slightly less sharp.
+Lowest NVIDIA latency
+Less delay when aiming
+Sets low latency to Ultra: each frame is prepared just when the card is about to draw it, with no queue.
+It can cost a few FPS if the processor is at its limit. In DirectX 12 and Vulkan the game decides.
+More processor for the game
+Less stutter when the CPU is full
+Windows keeps 20% of the processor for other tasks when a game asks for priority. It drops to 10%, the lowest it allows.
+Background tasks may take a little longer while you play.
+More room for shaders
+Less stutter if you play many games
+NVIDIA stores finished shaders and deletes the oldest when it fills up. Raises the limit to 100 GB so that work is not repeated.
+The cache can take more disk space. The app's cleanup empties it any time.
+Depends on the game: from a loss to a small gain
+The graphics card schedules its own work instead of the processor. Compare it with the FPS meter before keeping it.
+Uses some video memory. In some games it causes stutter.
+Priority in protected games
+Less stutter with apps open
+Valorant, LoL, Fortnite, Apex and Siege do not let another app give them priority. This way Windows does it when they open.
+Other apps always go behind the game, not only with the FPS profile.
+No vertical sync
+Removes the screen's FPS cap
+Turns off sync in every game from the NVIDIA driver.
+The image may tear when you turn the camera.
+Windows 11 global timer
+Maybe steadier FPS in old games
+When a program asks for more precision, every program gets it, as before 2020. Often recommended on social media, but nobody has published measurements.
+Uses a bit more battery. If the FPS meter shows nothing, undo it.
+Remove memory integrity
+Up to +5% FPS and +15% in the minimums
+Windows stops checking each driver in an isolated area. Microsoft admits that this check can lower FPS.
+A malicious program with a vulnerable driver could take control of the PC. Valorant and other games may require it.
+Remove virtualization isolation
+Up to +5% FPS depending on the PC
+Turns off virtualization-based security, the layer Windows uses to isolate passwords and drivers.
+Your Windows credentials and the kernel lose that protection. Valorant and other games may require it.
+User Account Control off
+Security: does not change FPS
+Right now any program you open has administrator rights without asking you. It is turned back on.
+Windows will ask for confirmation again when you install programs.
+Processor protection off
+Security: may cost a few FPS
+A program removed the protections against Spectre and Meltdown. A malicious website could read data from other apps. They are restored.
+On old processors performance may drop slightly.
+Boot timers changed
+Back to the Windows clock
+An FPS pack changed how Windows keeps time. No measurements justify it and Microsoft reserves it for debugging.
+Nothing: it is how Windows comes.
+Efficiency mode blocked
+The FPS profile slows down apps better
+A program stopped Windows from saving CPU in the background. The FPS profile uses that feature to make room for the game.
+
+# Medidor
+Measure your real FPS
+Open the game and press Measure in the list.
+Go back to the game and play normally for 30 seconds.
+Change a setting and repeat. You will see what it gains you.
+It counts frames from Windows. It does not touch the game.
+Preparing the FPS meter…
+If Windows asks for permission, accept: it is needed to count frames.
+Go back to the game
+Measuring starts by itself when the game is in front.
+Measuring the game
+The summary will appear when the FPS profile ends.
+Measuring…
+Keep playing. {n} seconds left.
+Stop
+With the FPS profile
+Without the FPS profile
+Average
+Stutter
+{}% compared to before
+Measure again without changing anything to refine the average.
+Open apps
+Open a game and it will show up here.
+Measure
+Before and now
+Measure a game, change a setting and measure again. Here you will see what changed and how much you gained.
+Before
+Change a setting and measure again
+No clear difference
+Driver {}
+Windows updated
+{n} FPS on average
+Windows did not give permission to measure.
+You canceled the permission. Without it, Windows does not allow counting frames.
+Windows could not start measuring. Try again.
+The game closed before measuring finished.
+You did not return to the game in time. Press Measure whenever you like.
+This game does not allow its frames to be counted.
+{} uses {n}% of the processor. Close it before playing.
+The graphics card is at its limit. Lower the detail or the resolution.
+The processor sets the pace. Close apps and lower shadows.
+Video memory is full. Lower the textures.
+It is at the {n} FPS cap. Raise it in the game if you want more.
+In-game graphics profile
+
+# Gráficos por juego
+Quality per game
+Up to 70% internal resolution and minimum effects. The image may lose sharpness.
+Up to 85% internal resolution and moderate effects. Lower values are kept.
+Optimize all {n} games
+No compatible settings
+Works with Fortnite, Minecraft, League of Legends, Counter-Strike 2, GTA V, FiveM, Roblox, Apex, Rocket League, Dota 2, Deadlock and Unreal games.
+Check the game's backup
+Read-only
+There are later changes
+Profile applied
+Available
+Protected settings
+Backup available
+Equal or lower quality
+1 proposed change
+{n} proposed changes
+Close the game before applying or restoring.
+There are later changes. If you confirm, the listed values will be replaced by the backed-up ones.
+Only these values will be restored. The rest of your settings are kept.
+Restore graphics
+The file is protected. It is unlocked for a moment, only these values change and it is protected again. Close the game before continuing.
+These changes reduce graphics detail. A backup will be saved so you can restore them here or in Settings. Close the game before continuing.
+Setting
+Current
+Original
+Proposed
+Close any open games and try again.
+The settings changed. Review them again.
+The game's file could not be written. Its copy is still saved.
+A game changed later. Review it on its page to restore it.
+The profiles could not be read. Press Refresh.
+{n} of {n} games with their profile saved
+{n} games with their profile saved
+No
+Yes
+Internal resolution
+Shadows
+Post-processing
+Effects
+Foliage
+Global illumination
+Reflections
+Shading
+Rendering mode
+High
+Maximum
+DirectX version
+Nanite geometry
+Motion blur
+Grass
+View distance
+Soft shadows
+High-resolution shadows
+Long shadows
+Reflection smoothing
+Anti-aliasing
+Ambient occlusion
+Tessellation
+Particles
+Water
+Extended distance
+People and traffic
+Vertical sync
+Half
+Environment
+Characters
+Automatic adjustment
+Fast
+Fancy
+Minimal
+Decreased
+All
+Custom
+Fast
+Fancy
+Fabulous
+Simulation distance
+Entity distance
+Clouds
+Entity shadows
+Biome blend
+Rain radius
+See-through leaves
+Smooth lighting
+Improved transparency
+Game preset
+World detail
+Depth of field
+Light rays
+Lens flares
+Bloom
+High-quality shading
+FPS limit
+Graphics quality
+Volumetric light
+Bodies on the ground
+Advanced settings
+Distance occlusion
+Fog
+Area lights
+Effect glow
+On + Boost
+
+# Latencia
+Test your mouse
+Move it in fast circles and see how many times per second it reports.
+Move the mouse in circles
+Fast and without stopping, until the bar fills up.
+It did not move enough
+Repeat the test in fast circles. Touchpads do not count.
+The test stopped
+The window was no longer in front. Repeat it without switching windows.
+The mouse could not be read
+Restart AdolfCleanner and try again.
+Your mouse is slow
+It takes up to {} to report. Raise it to 1000 Hz in its software.
+Your mouse is good
+It takes up to {} to report. If its software offers 1000 Hz, use it.
+Your mouse responds fast
+It takes {} or less to report. You do not need more.
+Your mouse is among the fastest
+It takes {} to report. If a game stutters, lower it to 1000 Hz.
+Input lag at its lowest
+Less input lag on the whole PC
+ready
+All {n} settings for this PC are ready. V-Sync is never turned on.
+Choose in the list what to change. V-Sync is never turned on.
+1 setting will make the whole PC respond sooner. V-Sync is never turned on.
+{n} settings will make the whole PC respond sooner. V-Sync is never turned on.
+Lower input lag
+Undo all
+Turned on by hand
+Start
+Repeat
+How long each mouse takes to report
+Your screen
+A new image every {}
+Screen Game Mode
+Removes image filters that add delay. Turn it on in the monitor or TV menu.
+Mouse straight to the PC
+No hub or extension cable. If it is wireless, use its receiver, not Bluetooth.
+High, steady FPS
+More FPS also means less delay. Start with Turbo and each game's graphics.
+There are no compatible games on this PC.
+Your compatible games already respond as fast as possible.
+1 game can respond sooner. A copy is saved before changing it.
+{n} games can respond sooner. A copy is saved before changing them.
+Reflex and V-Sync in your games
+Reflex: the game draws just in time
+V-Sync: makes the image wait
+Works with Fortnite, Counter-Strike 2, Deadlock, Rainbow Six Siege, League of Legends, Minecraft, GTA V, FiveM, Rocket League and Apex Legends.
+Is a game missing?
+In its video options, turn on NVIDIA Reflex if available and turn off vertical sync.
+In its video options, turn off vertical sync.
+Protected file
+The taskbar changes after you sign in again.
+In Windows
+On the NVIDIA card
+What you will notice
+Undo 1 setting
+Only these values change and a copy is saved to undo it. Close the game before continuing.
+Undo in this game
+Less input lag in this game
+Each frame is prepared just in time, with no queue.
+The image comes out as soon as it is ready, without waiting for the screen.
+The graphics card does not slow down between frames.
+Windows and graphics card
+Mouse and screen
+Connection
+Turn it on in AMD Software, in the global graphics. It does the same for your card.
+Intel low latency mode
+Turn it on in Intel Graphics Software, under Graphics. Works in DirectX 9 and 11.
+Windows and menus change without animation.
+The pointer has no acceleration. It may feel different at first.
+The PC uses a bit more electricity and runs hotter.
+Without V-Sync the image may tear when you turn the camera.
+Input lag lowered
+
+# Conexión
+Does online lag start at home or at your provider? It takes 12 seconds.
+Measuring your connection
+Leave the PC alone until the bar fills up.
+The connection could not be measured
+Your connection responds well
+If you still feel lag, choose a closer server in the game.
+The lag starts in your Wi-Fi
+Use a network cable, move closer to the router or switch to the 5 GHz network.
+The lag starts at home
+Change the network cable or use another router port and repeat the test.
+Another app is using your connection
+Pause downloads, cloud backups and videos before playing.
+The lag starts at your provider
+Home is fine. Repeat it at another time and show this data to your provider.
+The internet does not answer
+Check the cable or Wi-Fi. If you use a VPN, disconnect it.
+Cable
+Wi-Fi
+Other network
+Your router
+Internet
+What the test does
+It asks your router and a public server 100 times. It sends none of your data and changes nothing.
+Your router does not answer the test
+Some do not reply to these requests and that is not a fault. Go by the internet result.
+How to read it
+If the variation is high, opponents jump around. What is lost are your actions that never reach the server.
+Variation
+Lost
+
+# Limpieza
+Temporary
+Error report
+Large download
+Backup
+
+# Discos
+Safe
+Check
+Do not delete
+Today
+Yesterday
+{n} days ago
+{n} months ago
+{n} years ago
+Review files
+Scan {}:
+All drives
+Mark the files you no longer need. They will go to the Recycle Bin.
+scanned
+{} free of {}
+your drives
+drive {}
+drive {}
+AdolfCleanner checks every folder and shows how much your games, videos, photos, documents and programs take up. Then it tells you what you can delete safely and what to keep.
+Only names and sizes are read. Nothing is deleted without your confirmation.
+Stopping…
+{} checked
+You can keep using AdolfCleanner meanwhile.
+{} in use
+incomplete
+Protected by Windows
+Recommendations
+Folders
+Large files
+Review cleanup
+Move {n} to the Recycle Bin
+Freeing up space…
+Permanent
+Empty
+Clean
+Open Windows
+View apps
+We found nothing on this drive that can be deleted.
+Open in File Explorer
+No access
+Windows does not allow viewing this folder's contents.
+This folder has no subfolders.
+No large files match this filter.
+This drive's Recycle Bin will be emptied. This is permanent and Restore all does not recover the files.
+This drive's Recycle Bin will also be emptied. Deleted files cannot be recovered with Restore all. Files in use are skipped.
+The files in the listed categories will be deleted. Files in use are skipped. This deletion is permanent.
+Empty the Recycle Bin
+Move to the Recycle Bin
+You can recover them from the Recycle Bin. Space is freed when you empty it. If one does not fit in the Recycle Bin, Windows will ask before deleting it.
+Move
+Programs
+App data
+Videos
+Pictures
+Music
+Documents
+Archives
+Other
+System
+Recycle Bin
+Browser cache
+Game graphics cache
+Error reports
+Discord, Steam and Spotify cache
+Old downloads
+Unused large files
+Windows update leftovers
+Installed programs
+Installed games
+Virtual memory and hibernation
+Files you already deleted. Once emptied they cannot be recovered.
+Leftovers from programs. Files in use are skipped.
+It is created again as you browse. Close the browser to clean more. Passwords and history are not deleted.
+NVIDIA, AMD and Intel rebuild it. The first start of each game may take a little longer.
+Dumps and reports from app crashes.
+Temporary images and data. Your messages and music are not deleted.
+Files in Downloads unchanged for more than a month. Check the list before deleting.
+Files of 100 MB or more not modified for over 6 months. Check the list.
+Windows.old and update copies. Use the Windows cleanup tool to delete them.
+Needed for your PC to start and run. Do not delete it.
+Uninstall apps you no longer use from Settings.
+Uninstall games you no longer play from Steam, Epic or another store.
+Files that Windows manages itself. Do not delete them by hand.
+All
+Unused for 6 months
+Scan of {}
+{} in {n} files
+{} in {n} file
+Scan of {}: canceled
+Space freed
+{n} items
+Empty it to free up the space
+{n} files in the Recycle Bin
+{n} in use or changed were skipped
+
+# Desinstalar
+Search by name or publisher
+Folders to review
+Estimated cache
+Recorded size
+Export
+Remove several
+DRIVE
+FOLDER
+CACHE
+DATE
+Waiting for the result from Windows…
+Reading installed programs…
+Windows did not return the full list.
+Every entry in this view has a known drive.
+No results on this drive. Try All drives.
+Here you will see folders left behind after uninstalling.
+There are no programs in this view.
+Review cache
+View folder
+You can keep using the app.
+Review the folders before cleaning the cache.
+A dash means Windows does not provide that information.
+Continue in Windows
+This program needs its own wizard. Find its name in Installed apps and confirm there. Then press Refresh.
+Send cache to the Recycle Bin?
+Only .tmp and .cache files in the Cache folder will be moved. The folder and other files stay. Make sure they do not belong to another app.
+Uninstall this app?
+Windows will remove this app from your account. You may lose its local data. Save your work before continuing.
+Uninstall this program?
+The uninstaller will open. Save your work and check its options. Afterwards we will look for leftovers without deleting them.
+Source
+Folder
+Cache path
+Publisher
+Version
+Method
+Mark the ones you do not use. Apps that games need are not listed.
+They are deleted with their data. Almost all can be installed again from Microsoft Store.
+Remove 1 app
+Remove {n} apps
+No location
+Desktop
+Microsoft Store
+Leftovers
+Windows Installer
+Program wizard
+Windows Settings
+Folder found
+It is no longer listed. Check the Leftovers tab.
+Still listed. When the wizard finishes, press Refresh.
+The entry changed. Review it again.
+Finish in Windows and press Refresh to check the result.
+The operation could not be completed. Check the app in Windows.
+The result could not be verified. Press Refresh.
+The selected cache was sent to the Recycle Bin.
+The chosen apps were removed.
+Some apps are still listed. Close them and try again.
+The drive is no longer available. All drives are shown.
+1 app
+{n} apps
+List saved in Downloads.
+The list could not be saved in Downloads.
+
+# Partes de mensajes
+1 file deleted
+1 file backed up
+1 file restored
+Find out what fills your drives
+1 file from all pages
+{}, {}
+{} of {n} app
+{} of {n} apps
+{n} app in the background
+{n} apps in the background
+{} and {n} more
+Local disk ({})
+Find out what fills drive {}
+Scanning drive {}…
+{} files deleted
+{} files backed up
+{} files restored
+{n} files from all pages

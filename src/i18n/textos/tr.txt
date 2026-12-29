@@ -1,0 +1,1306 @@
+# Marco, menú y Ajustes
+Koyu mod
+Oyunlar
+Bu bilgisayar
+Tanılama
+Onay olmadan hiçbir şey silinmez
+Yenile
+Canlı
+{n} / {n}
+{n} – {n} / {n}
+Özet
+PC'yi iyileştir
+Turbo
+Gecikme
+Kitaplık
+FPS Profili
+Grafikler
+FPS Ölçer
+Uygulamalar
+Temizlik
+Kaldır
+Etkinlik
+Ayarlar
+Oyun profilleri
+Windows ayarları · {n}
+Turbo ayarları · {n}
+Otomatik başlangıç · {n} uygulama
+Oyunların GPU'su · {n}
+Uygulama önceliği ve FPS Profili · {n}
+{} açılmadı. İstediğinde yeniden Oyna'ya bas.
+FPS Profili uygulandı · {}
+Otomatik FPS Profili · {}
+Otomatik FPS Profili · {} · geçen seferki gibi {n} uygulama
+Oyun
+FPS Profili bitti
+Ayarlar geri yüklendi
+FPS Profili'nde geri yüklenecek ayarlar kaldı.
+{n} değişmedi
+Analiz tamamlandı
+İşlem yarıda kaldı. Windows'taki değerleri kontrol et.
+Görev tamamlanamadı. Analizi yeniden yap.
+Başka bir oyun açmadan önce FPS Profili'ni bitir.
+{} açılıyor · FPS Profili oyun başlayınca uygulanır
+{} açılamadı. Kendi başlatıcısından aç.
+Geçmiş silindi.
+Geçmiş silinemedi.
+Tanılama kopyalandı. Yardım istediğin yere yapıştır; adını ve klasör yollarını içermez.
+Tanılama kopyalanamadı. Yeniden dene.
+Windows'ta başka değişiklik kaydetmeden önce FPS Profili'ni bitir.
+Windows bu bölümü açamadı.
+Oyun aramasının bitmesini bekle.
+Geri yüklenecek AdolfCleanner değişikliği yok.
+Başka uygulamaları ayarlamak için FPS Profili'ni bitir.
+Öncelik geri yüklendi
+Windows önceliğin geri yüklenmesine izin vermedi.
+Windows otomatik başlangıcı kaydetmedi.
+Tercih kaydedilemedi.
+Klasör açılamadı.
+Windows, Ayarlar'ı açamadı.
+Windows bu konumu açamadı.
+Windows, Akıllı Depolama'yı açamadı.
+FPS Profili etkin
+Grafikler geri yüklendi.
+Profil kaydedildi. Denemek için oyunu aç.
+Öncelikler ve FPS Profili geri yüklendi
+Geri yüklenecek öncelikler kaldı.
+Oyun profilleri geri yüklendi.
+Geri yüklenecek oyun profilleri kaldı.
+{n} oyunda GPU geri yüklendi
+Harici GPU
+{} · {}
+Yaptığın işe daha fazla kaynak bırak
+Açık bir oyuna öncelik ver veya kullanmadığın uygulamaları arka plana al.
+Modu kapatana veya AdolfCleanner'dan çıkana kadar oyunun önceliği olur.
+Kapat
+UYGULAMA
+CPU
+BELLEK
+ÖNCELİK
+Bir uygulama aç ve listeyi yenile.
+Geri yükle
+Ayarsız
+Öncelik ver
+Arka plan
+Kullanım, her uygulamanın ana penceresine aittir.
+Yeniden analiz et
+Şimdi analiz et
+Seçimin uygulanıyor…
+Bitince haber veririz. AdolfCleanner'ı kullanmaya devam edebilirsin.
+Dosyalar analiz ediliyor…
+Başka bölüme geçebilirsin. Analiz yalnızca dosya bilgilerini okur.
+Oyunların için yer bul
+Bir haftadan eski geçici dosyaları ve hata raporlarını, bir aydır değişmeyen büyük indirmeleri arar.
+Onayın olmadan hiçbir şey taşınmaz veya silinmez.
+Kısmi analiz
+Bazı dosyalar atlandı
+dosya
+dosya
+Seçimi kaldır
+Tümünü seç
+DOSYA
+TÜR
+YAŞ
+BOYUT
+Yedekte dosya yok.
+Ölçütlere uyan dosya yok.
+{n} gün
+Yalnızca geçicileri seç
+Geri yükleme her dosyayı eski yerine koyar. Hiçbir dosyanın üzerine yazılmaz.
+Tümünü seç bütün sayfaları kapsar. Her dosyayı görmek için bilgi simgesine bas.
+İndirilenler klasöründen {n} içerir
+Tümünü sil
+Sil
+Uygulamanın yaptıkları, önceki günler dahil. Yalnızca PC'nde kalır.
+Tanılamayı kopyala
+Henüz etkinlik yok.
+Gerçek zamanlı okuma
+CPU, bellek, GPU ve diskin ne sıklıkla okunacağı.
+Simge durumunda duraklat
+Daha az kaynak harcamak için okumaları durdurur.
+Dil
+Bir dil seç veya kendi dilini ekle.
+Windows ile başlat
+Oturum açınca bildirim alanında, penceresiz açılır.
+Otomatik FPS Profili
+Oyun açılınca öncelik verir, kapanınca geri yükler. Saatin yanında kalır.
+Maskot
+Adi, Özet'te sana eşlik eder ve ilgi isteyen bir şey olursa uyarır.
+{n} sn
+Açık
+Kapalı
+Analizler yereldir. AdolfCleanner dosyalarını ve ölçümlerini internete göndermez.
+AdolfCleanner normal kapanınca uygulamaların önceliği geri yüklenir.
+Yedek, dosyaları aynı diskte taşır. Yalnızca silmek yer açar.
+Gizlilik ve güvenlik
+Tümünü geri yükle
+Listeyi dışa aktar
+Geçerli filtrenin tüm sayfalarını içeren bir HTML dosyası İndirilenler'e kaydedilir. Ad, yayıncı, sürüm, disk, boyut ve tarih içerir.
+HTML kaydet
+Oyunlarının grafiklerini iyileştir
+· {}
+Önce oyunları kapat. Her birinin ayarları yedeklenir; Grafikler'den veya Tümünü geri yükle ile geri alabilirsin.
+İyileştir
+Ekran iyi görünüyor mu?
+{n} saniye içinde geri yüklenecek.
+Ekran şimdi önceki çözünürlüğe döner. Oyna'ya basınca 1080p'ye geçer ve oyunu kapatınca geri yüklenir.
+Profil bitince asıl çözünürlük geri gelir. Önceki netliği istersen Geri'ye bas.
+Evet, etkinleştir
+Koru
+Oturum açınca yeniden açılsın mı?
+Bu uygulamanın önceki ayarı geri yüklenir. Bir sonraki oturumda fark edersin.
+Oturum açınca açılması engellensin mi?
+Uygulama yüklü kalır ve istediğinde açabilirsin. Açıksa çalışmaya devam eder. Değişikliği Otomatik başlangıç'tan geri alabilirsin.
+Oyunları kapat. Yedeği olan ayarlar geri yüklenir, sonradan yapılan değişiklikler atlanır. Silinen dosyalar ve kaldırılan programlar geri gelmez.
+Ayarları geri yükle
+AdolfCleanner bu bilgisayarda saklanan önceki değerleri geri getirir. İncelemenden sonra değişen ayarlar atlanır.
+Değişiklikleri onayla
+Değişiklikler Windows'a kaydedilir. Bazıları yeniden oturum açınca veya oyunu açınca fark edilir. PC'yi iyileştir'den geri alabilirsin.
+Değişiklikleri uygula
+Bu oyunda harici GPU kullanılsın mı?
+Windows bir sonraki açılışta onu yüksek performanslı GPU ile açar. PC'yi iyileştir > Bilgisayarın bölümünden geri alabilirsin.
+Harici GPU'yu kullan
+Oyunlarının GPU'su geri yüklensin mi?
+GPU'su AdolfCleanner tarafından seçilen oyunlar
+Bu oyunların GPU'sunu yeniden Windows seçer. Sonradan birini değiştirdiysen senin seçimin kalır.
+AdolfCleanner açık olduğu sürece işlemci bu oyuna öncelik verir. İstediğinde kapatabilirsin.
+Bu uygulama daha düşük öncelikle açık kalır. Başka uygulamaları kullanırken daha yavaş yanıt verebilir.
+Uygula
+Son değişiklikten bu yana {n} gün.
+Önceki oturumdan veri içerebilir. Silmeden önce onu oluşturan uygulamayı kapat.
+Hataları bulmaya yarayabilir. Bir sorunu araştırıyorsan sakla.
+Bu, büyük bir kişisel indirme. Artık gerekmediğinden emin ol.
+Dosya ayrıntıları
+Seçimi kaldır
+Seç
+Yedeğe taşı
+Yerel bir yedek klasörüne taşınırlar. Yedek bölümünden yerlerine geri koyabilirsin. Taşımak yer açmaz.
+Kenara ayır
+Dosyaları geri yükle
+Dosyalar asıl klasörlerine döner. Aynı adda bir dosya varsa atlanır.
+Kalıcı olarak sil
+Seçilen dosyalar Geri Dönüşüm Kutusu'na gitmeden silinir. Bu işlem geri alınamaz. Emin değilsen iptal et ve seçimini kontrol et.
+Evet, sil
+ve {n} tane daha
+İndirilenler'den {n}
+1 dosya
+{n} dosya
+tüm sayfalardan
+Kişisel indirmelerinden {n} de silinecek. Dosyalar Geri Dönüşüm Kutusu'na gitmez. Bu işlem kalıcıdır.
+Geri
+İptal
+Değişiklik hemen uygulanır.
+Tamam
+Seninki yok mu?
+Şablonu kaydet, bir programla veya asistanla çevir ve burada aç. Eksik kalanlar İngilizce görünür.
+Şablonu kaydet
+Çeviri aç
+Şablon İndirilenler'e kaydedildi.
+Şablon İndirilenler'e kaydedilemedi.
+Dil kaydedilemedi. Yalnızca bu oturumda kullanılacak.
+{} · %{n} çevrildi
+Dosyada AdolfCleanner çevirisi yok.
+Benim dilim
+Dosya okunamadı.
+Dosya çok büyük.
+Dosyayı UTF-8 kodlamasıyla kaydet ve yeniden aç.
+Çeviri kaydedilemedi.
+(yol gizlendi)
+evet
+hayır
+GPU: {}
+Grafik sürücüsü: {}
+Ekran kartı sıcaklığı: {}
+RAM: {}
+RAM modülleri: {n} · {n} / {n} MT/s
+Ekran kartı bağlantısı: PCIe x{n} / x{n}
+Ekran
+Ekran: {}
+Dizüstü pille çalışıyor: {}
+Dil: {}
+Koyu mod: {}
+Otomatik FPS Profili: {}
+Windows ile başlat: {}
+Oyun açınca FPS Profili'ni etkinleştirmek için saatin yanında kalır.
+AdolfCleanner'ı aç
+Çık
+Süren işlemin bitmesini bekle.
+Windows tüm ayarları geri yükleyemedi. AdolfCleanner yine de kapatılsın mı?
+AdolfCleanner başlatılamadı.
+
+# Resumen
+Oturumu gör
+FPS artır
+Hepsini iyileştir
+Bitince ayarlar geri yüklenir.
+Şu an {n} FPS
+FPS Profili etkin
+Öncelik: {}
+Oyun modu etkin
+Bu bilgisayar için iyileştirme aranıyor…
+Planın tamam. Doğrulamak için FPS'ini ölç.
+Planında bu bilgisayar için bekleyen 1 iyileştirme var.
+Planında bu bilgisayar için bekleyen {n} iyileştirme var.
+PC'nin FPS'ini artır
+Disk {}
+boş / {}
+En yüksek %{n}
+Veriler toplanıyor…
+Tümünü gör
+Açık uyumlu uygulama yok.
+AD
+RAM
+Yer aç
+Analiz biterken AdolfCleanner'ı kullanmaya devam edebilirsin.
+İncelenecek {}
+Sonuçları incele ve neleri saklayacağını seç.
+{} diskinde az yer var
+Silmeden önce eski geçici dosyaları ve büyük indirmeleri ara.
+Elle temizlik
+Geçici dosyaları ve büyük indirmeleri bul. Neyin silineceğine sen karar ver.
+Sonuçları gör
+Analizi gör
+Dosyaları analiz et
+PC sağlığı
+İncele
+Puan yalnızca AdolfCleanner'ın yönetici izni olmadan iyileştirebildiklerini sayar.
+Sistem diskindeki yer
+Disk verisi yok
+{} boş · {}
+Önerilen ayarlar
+Hepsi uygulandı
+{n} uygulanmadı
+Otomatik başlangıç
+Oturum açınca hiçbir uygulama açılmıyor
+Oturum açınca 1 uygulama açılıyor
+Oturum açınca {n} uygulama açılıyor
+Bilgisayarın için ipuçları
+Bekleyen ipucu yok
+Görülecek 1 ipucu
+Görülecek {n} ipucu
+Mükemmel
+İyi
+Geliştirilebilir
+İlgi istiyor
+Merhaba! Ben Adi, bilgisayarına seninle birlikte bakıyorum.
+Ctrl + K ile her şeyi bulursun.
+Oyunlarını Oyunlar'dan aç, profili ben hazırlarım.
+Bir şey mi değiştirdin? Ayarlar'dan geri alabilirsin.
+Bilgisayarın harika durumda!
+Her şey yolunda. Bir oyun atalım mı?
+Bana bırak. Neredeyse bitti!
+Oyun zamanı! Kaynaklar bende.
+Of! Ekran kartı çok sıcak.
+Az yer kaldı. Temizlik'e bakalım mı?
+Ara…
+Ctrl K
+AdolfCleanner'da ara
+Esc
+Sonuç yok. Başka bir sözcük dene.
+↑ ↓  Gez     Enter  Aç     Esc  Kapat
+Performans izleyici
+Şimdi
+Ortalama
+En yüksek
+Son okumalar · En yenisi sağda
+İşlemci
+RAM bellek
+Ekran kartı
+
+# Buscador
+Bağlantını dene
+Windows uygulamalarını kaldır
+Diskler
+Geçici dosyalar
+Performans
+Bilgisayarın
+Hafif Windows
+Görünüm
+Gezinme
+Önizleme
+İzleyici
+oyna kitaplık aç başlat steam epic riot ubisoft
+oyna gaming maç fps çözünürlük ekran öncelik
+sil kaldır programlar uygulamalar kaldırıcı geek kalıntı
+fps kalite ayrıntı gölgeler dokular çözünürlük unreal fortnite gta
+fps plan tweaks gelişmiş güvenli riskli risk nvidia vbs uac hags onar
+input lag gecikme latency yanıt fare mouse hertz hz polling reflex vsync klavye
+ölç sayaç kareler benchmark karşılaştır önce sonra test
+ping internet wifi ağ router modem kablo lag online jitter kayıp
+bloatware debloat önyüklü gereksiz birkaç program
+hızlı hızlandır iyileştir boost tek tık
+sürücü temizle yer klasörler büyük depolama ssd
+temizle çöp sil önbellek cache yer geri dönüşüm temp
+kullanım performans işlemci cpu
+kullanım performans bellek ram
+kullanım performans ekran kartı gpu video
+tanılama donanım ram xmp sürücü pil ipuçları
+güç yakalama kayıt mod oyun plan
+başlangıç oturum aç kendiliğinden yavaş
+pencere öğeleri görevler arka plan gizlilik reklam
+fare mouse klavye animasyonlar görsel
+geri al kurtar eski haline dön asıl
+arka plan işlemler programlar öncelik kapat
+geçmiş kayıt değişiklikler
+tercihler yapılandırma maskot adi dil tema koyu açık language
+başlangıç ana sayfa
+
+# Optimizar todo
+Neyi değiştireceğini seç. Geri alabilmen için önceki her değer saklanır.
+Windows yönetici izni isterse kabul et.
+Değişiklikler yapılıyor…
+Kalanlar kaydedildi. İstediğinde yeniden deneyebilirsin.
+Uyarılarla bitti
+1 değişiklik
+1 değişiklik yapıldı. Ne kazandığını görmek için bir oyunu ölç.
+{n} değişiklik
+{n} değişiklik yapıldı. Ne kazandığını görmek için bir oyunu ölç.
+Bilgisayarın iyileştirildi
+Windows yalnızca bir kez yönetici izni isteyecek.
+Devam etmeden önce oyunları kapat.
+Bir kısmı bilgisayar yeniden başlayınca fark edilir.
+Bitirmek için bilgisayarı yeniden başlat.
+Ayarlar > Tümünü geri yükle ile geri alabilirsin.
+1 oyun
+{n} oyun
+1 ayar
+{n} ayar
+Bir şey seç
+1 değişikliği uygula
+{n} değişikliği uygula
+FPS'imi ölç
+Kapat
+Oyun için Windows
+Ekran kartı ve işlemci
+Daha az gecikme
+Oyunlarının grafikleri
+Oyun modu, güç, beklemesiz menüler ve reklamsız.
+Hız düşüşü ve bekleyen kare yok. Hiçbir korumayı kaldırmaz.
+Hızlandırmasız fare ve animasyonsuz pencereler. Masaüstünde hissedilir.
+Oyun açılınca öncelik verir. Kapanınca geri alır.
+Daha az ayrıntıyla daha çok FPS. Oyunların görüntüsünü değiştirir.
+Değişiklikler kaydedildi
+İyileştirmeden önce FPS Profili'ni bitir.
+Bilgisayar okunuyor…
+Bilgisayarında önerilen tüm ayarlar zaten var.
+Windows
+
+# Optimizar PC
+Değişiklikler kaydediliyor ve doğrulanıyor…
+Arka plan işlerini azalt ve bilgisayarının kaynaklarını nasıl kullanacağını seç.
+Yalnızca gerektiğinde açmak istediğin uygulamaların başlangıcını kapat.
+Masaüstü, klavye ve fare anında yanıt verir. FPS değişmez.
+Popüler rehber ve araçların en iyileri: yalnızca hesabına ait, güvenli ve geri alınabilir ayarlar.
+Bilgisayarını inceler ve FPS kazanmak için neyi değiştireceğini söyler. Yalnızca okur: her adıma sen karar verirsin.
+Oyun modu
+Uygulama grafikleri
+Kayıtlar
+Windows'ta aç
+Seçili değişiklik yok
+1 ayar seçildi
+{n} ayar seçildi
+Bölümü geri yükle
+Değişiklikleri incele
+Uygulanıyor…
+Otomatik başlangıç bulunamadı
+Otomatik başlayan 1 uygulama
+Otomatik başlayan {n} uygulama
+Tümünü Windows'ta gör
+Bu listede uyumlu uygulama yok. Diğerlerini Windows'ta inceleyebilirsin.
+Windows açılırken
+AdolfCleanner tarafından kapatıldı
+Başlangıç kapalı
+Yalnızca hesabındaki uyumlu uygulamalar. Kapatılmaz ve kaldırılmazlar.
+Engelle
+Yalnızca geçiciler
+Koru
+Aç
+Değişiklik yok
+Zaten ayarlı
+Kullanılamıyor
+Önerilen
+{n} kontrolde değiştirilecek bir şey yok.
+En iyi performansı kullan
+Uygulandı
+Zaten yapılandırılmış
+Bu bilgisayarda kullanılamıyor
+Otomatik kaydı durdur
+Uygulamalarımı yeniden açma
+Oyun modunu aç
+Yüksek performansı kullan
+Pencere animasyonlarını kaldır
+Menü animasyonlarını kaldır
+Alt menüleri hemen aç
+Hızlandırmayı ve kısayolları kapat
+Pencereli oyunları iyileştir
+Arka plan uygulamalarını engelle
+Saydamlığı kaldır
+Önerileri kaldır
+Yalnızca bilgisayarda ara
+Görevi sonlandır'ı göster
+Geçicileri kendiliğinden sil
+Tuşları daha erken yinele
+Solmaları kaldır
+Animasyonsuz görev çubuğu
+Verilerimi koru
+Windows oyun modu
+Oyun kaydı
+Otomatik yeniden açma
+Güç planı
+Pencere animasyonları
+Menü animasyonları
+Alt menü gecikmesi
+Oyun için klavye ve fare
+İyileştirilmiş pencereli oyunlar
+Arka plan uygulamaları
+Saydamlık efektleri
+Windows önerileri ve reklamları
+Başlat'ta web araması
+Çubukta Görevi sonlandır
+Akıllı Depolama
+Klavye yinelemesi
+Solmalar ve listeler
+Görev çubuğu animasyonları
+Windows gizliliği
+Windows, tanıdığı oyunlarına öncelik verir.
+Yüksek performans daha çok pil harcayabilir ve daha çok ısıtabilir.
+Oynarken Windows ve Xbox Game Bar kayıt yapmaz. Klip kaydedemezsin.
+Windows önceki oturumdaki uyumlu uygulamaları yeniden açmaz.
+Masaüstü pencerelerini küçültüp geri getirirken geçişi kaldırır.
+Klasik menüleri animasyonun bitmesini beklemeden açar.
+Alt menüleri neredeyse yarım saniye beklemeden hemen açar.
+Fare hızlandırması ve Shift'e basınca çıkan Yapışkan Tuşlar uyarısı olmaz.
+Pencereli veya kenarlıksız DirectX oyunlarında daha az gecikme.
+Kapalı Store uygulamaları çalışmayı ve bildirimi bırakır.
+Opak görev çubuğu ve menüler. GPU için daha az iş.
+İpucu, tanıtılan uygulama ve sessiz yükleme olmaz.
+Öne çıkanlar ve Bing sonuçları olmadan yalnızca bilgisayarında arar.
+Donan oyunu görev çubuğunda sağ tıkla kapat.
+Yer azalırsa geçicileri siler. Geri Dönüşüm Kutusu ve İndirilenler'e dokunmaz.
+Bir tuşu basılı tutunca daha erken ve daha hızlı yinelenir.
+Listeler, seçimler ve bildirimler animasyonsuz görünür.
+Reklam kimliği, kullanımına göre teklif ve anket olmaz.
+Çubuk düğmeleri geçişsiz değişir. Yeniden oturum açınca fark edilir.
+Windows geçerli değeri vermedi
+Değer değişti. Yeniden kontrol et
+Yedek doğrulanamadı
+Windows ayarı reddetti
+Değişiklik doğrulanamadı
+Plan kullanılamıyor
+Başka bir işlem sürüyor
+Kısmi değişiklik. Durumu incele ve Geri yükle'yi kullan
+Daha yeni bir Windows 11 sürümü gerekir
+Güç modu
+Bilgisayar prizdeyken en yüksek performans. Daha çok harcar ve ısınır.
+En hızlı
+{n} ms
+Hz
+{n} Hz
+{n} Mbps
+{n} Gbps
+ms
+Anında
+Varsayılan
+Windows'a göre
+Açık
+Kapalı
+Açık
+Kapalı
+Açık
+Kapalı
+Engelli
+İzinli
+Veri paylaşıyorsun
+Korumalı
+Bu seçenekleri değiştirmeden önce FPS Profili'ni bitir.
+Değerler geri yüklendi
+{n} / {n} ayar doğrulandı
+Yüksek performans
+Dengeli
+Güç tasarrufu
+En iyi performans
+Daha iyi performans
+En iyi güç verimliliği
+Özel plan
+Oturum açınca yeniden açılacak
+Yalnızca sen isteyince açılacak
+Başka bir pencere değişiklik uyguluyor. Yeniden dene.
+Başka bir pencerede zaten çalışan bir FPS Profili var.
+
+# Tu equipo
+GPU'n
+Dizüstü pille çalışıyor
+Pildeyken Windows, CPU ve GPU gücünü düşürür. Oynamak için şarj aletini tak.
+Dizüstü prize takılı
+Şarj aleti takılıyken tüm güç sende.
+Ekran yenileme hızı
+Ekranın {n} Hz destekliyor ama {n} Hz'de. Daha çok Hz ile oyun daha akıcı görünür.
+Aç
+{n} Hz, ekranının en yükseği.
+Tümleşik grafik
+{} belleği bilgisayarla paylaşır. Oyunda düşük kalite ve FSR ya da XeSS kullan.
+FPS Profili'ne git
+Çözünürlük ve GPU
+{}, {n} × {n} çözünürlükte. 1080p veya oyundaki FSR/NIS ile FPS kazanırsın.
+{}, {n} × {n} çözünürlükte.
+{n} GB RAM. Oynamadan önce tarayıcıyı kapat veya uygulamaları yavaşlatmak için FPS Profili'ni kullan.
+{n} GB RAM, oynamak için yeterli.
+Sürüm tarihi: {}.
+Grafik sürücüsü
+Sürüm tarihi: {}. Windows'un bazı oyunlarda FPS'i düşürüyor, yeni sürücü bunu düzeltir.
+Sürüm tarihi: {}. Yeni sürücüler güncel oyunları iyileştirir.
+İndir
+Donanım hızlandırmalı GPU zamanlama
+Windows'ta açık.
+Oyuna göre gecikmeyi azaltabilir veya takılmaya yol açabilir. Dene.
+Odaklanma yardımı
+Oynarken rahatsız etme
+Windows sen oynarken bildirimleri susturabilir.
+Ekim 2025'ten beri güvenlik güncellemesi almıyor. Windows 11 oyunlar için iyileştirmeler getirir.
+Windows güncel değil
+Son güncelleme: {}. Güvenlik ve performans düzeltmeleri eksik.
+Discord hızlandırması
+Oynarken GPU'nu kullanır. Discord'da kapat: Ayarlar > Gelişmiş.
+Kapalı: Discord GPU'yu oyunlarına bırakıyor.
+Her şey yolunda
+Oyunların için GPU
+Tek GPU var: tüm oyunlarda {} kullanılıyor.
+{}, bir sonraki açılışta {} kullanacak.
+AdolfCleanner {n} oyunda harici GPU'yu seçti.
+Oyununu aç ve {} kullanması için buraya dön.
+Oyunun GPU'su kaydedilemedi
+Bu oyunun Windows'ta seçilmiş bir GPU'su zaten var
+Kablo ekran kartına değil, anakarta takılı. Yerini değiştir: çok FPS kazanırsın.
+Ekran kablosu
+Ekran kartı bağlantısı
+{n} PCI Express hattı kullanıyor, oysa {n} hattı var. İşlemciye en yakın yuvaya tak.
+{n} PCI Express hattı.
+RAM hızı
+{n} MT/s destekliyor ama {n} ile çalışıyor. BIOS'ta XMP veya EXPO'yu aç: en çok en düşük FPS artar.
+{n} MT/s, modüllerinin hızı.
+Modüller aynı kanalı paylaşıyor ve yarı hızda çalışıyor. Anakart kılavuzunun gösterdiği yuvalara tak.
+RAM kanalları
+Aynı iki modül birlikte çalışır. Testlerde birçok oyun yaklaşık %10 FPS kazanıyor.
+Tek RAM modülü
+Kapalı: bir oyun RAM'i doldurursa uyarmadan kapanır. Bırak Windows yönetsin.
+Sanal bellek
+Kapalı ve Intel Arc kartlar iyi çalışmak için ona ihtiyaç duyar. BIOS'tan aç.
+Kapalı. BIOS'tan açılır: bazı oyunlar %17'ye kadar kazanır, bazıları hiç.
+Resizable BAR
+
+# Perfil FPS y Biblioteca
+{} başlaması bekleniyor…
+FPS Profili kendiliğinden uygulanır. Bu sırada AdolfCleanner'ı küçültebilirsin.
+Beklemeyi bırak
+Profil hazırken oyna
+Oyna, oyunu kendi başlatıcısıyla açar ve oyun başlayınca FPS Profili'ni uygular. Kapanınca özeti görürsün.
+OYUN
+MAĞAZA
+Oyunlar aranıyor…
+Steam, Epic Games veya Riot Games oyunu bulunamadı
+Başlatıcısından bir oyun yükle ve Yenile'ye bas. Diğer oyunlar FPS Profili ile yine çalışır.
+Bekleniyor…
+Oyna
+Profil kullanımda
+Oyununu hazırla
+Geçici Windows ayarları
+Çözünürlük değişmez
+CPU kullanımı
+Boş bellek
+Geri kazanılan RAM
+Süre
+Şimdiki FPS
+Asıl çözünürlüğe dön
+Oyunu kapatınca profil geri yüklenir.
+AdolfCleanner'ı kapatınca profil geri yüklenir.
+Yeniden dene
+Bitir ve geri yükle
+Oyun seçilmedi
+Oyununu aç ve Otomatik'e bas veya uygulamaları kendin seç.
+uygulama
+uygulama
+Oyun ve uygulamalar
+Otomatik
+Uygulama seç
+Windows'un tanıdığı oyunlara öncelik verir.
+Güç tüketimini ve sıcaklığı artırabilir.
+Kaydı ve Game Bar'ı duraklat
+Oyun sırasında Xbox Game Bar klibi ve ekran görüntüsü olmaz.
+Pencereli oyunlar
+DirectX 10 ve 11. Oyunu açmadan önce etkinleştir.
+Uyarısız, hassas fare
+Fare hızlandırması ve Yapışkan Tuşlar penceresi olmaz.
+{n} Hz'de 1080p dene
+Oyun masaüstü çözünürlüğünü kullanırsa %{n} daha az piksel.
+Ekran çözünürlüğü
+Monitörünün geçerli modu korunur.
+Windows ayarının bitmesini bekle.
+AdolfCleanner oturum bitince değişiklikleri geri yükler.
+Profili incele
+Dahil
+Atlandı
+Açık bir oyun ve daha yavaş çalışabilecek uygulamaları seç.
+Açık bir oyun seç
+Kaldırmak için seçeneğe yeniden bas. Hiçbir uygulama kapatılmaz.
+Oyunu aç ve Yenile'ye bas.
+Oyun
+Oyunum
+Düşürülmüş
+Zaten kendi önceliği var
+Oyun modu'nda öncelikli bir oyun zaten var.
+Seçilen oyun kapanınca profil biter.
+FPS Profili'ni etkinleştir
+Tüm ekran 1080p'ye geçer. Görüntü daha az net olabilir. Onaylamak için 15 saniyen olur, yoksa önceki çözünürlük döner.
+Bir oyun seçmek veya başka uyumlu bir çözünürlük denemek için Düzenle'ye bas. Ayarlanmış seçenekler korunur.
+Oyunun önceliği olur. Arka plan uygulamaları RAM boşaltır ve geri döndüğünde yanıt vermeleri bir an sürebilir. Hiçbiri kapatılmaz.
+Oyunun diğer uygulamalardan önce gelir. Kazanç bilgisayara ve oyuna bağlıdır.
+Oyunu veya AdolfCleanner'ı kapatınca geri yüklenir.
+Profil bitince veya AdolfCleanner kapanınca geri yüklenir.
+Düzenle
+Profili uygula
+Oyun özeti
+Sıcaklık
+En çok {}
+Oyun boyunca ortalama
+Başlarken {} RAM boşaltıldı.
+Ortalama FPS
+En yavaş %1
+Öncelik: {}
+{} tane daha
+{} ve {}
+Arka plan ve RAM boşaltma
+Oyuna özel şerit
+Oyuna özel şerit · {n} / {n} çekirdek ayrıldı
+Ekran kartı · Oyun, arka plan uygulamalarından önce gelir
+Başlamak için en az bir değişiklik seç.
+Yüksek öncelik ve yüksek performans
+Yüksek öncelik
+Arka plan ve kaynak tasarrufu
+{} RAM boşaltıldı
+Bellek geri kazanıldı
+Çözünürlük değiştirilemedi. Asıl çözünürlük korundu.
+Profil uygulanamadı. Seçenekleri yenile ve incele.
+Profil zaten etkin.
+Geçen seferki gibi, arka plan uygulaması yok.
+Geçen seferki uygulamaların · {n}
+Açık ağır uygulama yok.
+1 uygulama arka plana geçecek.
+{n} uygulama arka plana geçecek.
+Algılanan oyun: {}
+{} uygulamasının Windows'ta kendi önceliği var, buna dokunulmaz · {}
+Açık oyun bulunamadı. Oyunu aç ve Otomatik'e bas. {}
+Bir uygulama değişti veya kapandı. Uygulama seçimini kontrol et.
+Bir oyun, uygulama veya kullanılabilir ayar seç.
+Windows her şeyi geri yüklemedi. Yeniden dene.
+Windows'ta çözünürlüğü kontrol et ve yeniden geri yükle.
+{} → {}
+{} sa {n} dk
+{n} dk
+Ekran kartı çok ısındı. Tozunu al ve hava alması için yer bırak.
+Sınır ekran kartıydı. FPS kazanmak için Grafikler'de kaliteyi düşürebilirsin.
+Sınır işlemciydi. Oynamadan önce arka plan uygulamalarını kapat.
+RAM ucu ucuna yetti. Oynamadan önce tarayıcıyı veya diğer ağır uygulamaları kapat.
+Bilgisayarın oyun boyunca hiç zorlanmadı.
+Bugün oynandı
+Dün oynandı
+{n} gün önce oynandı
+{n} ay önce oynandı
+{n} yıl önce oynandı
+Oyun modu
+Yüksek
+Normal
+Özel
+Uygulama değişti veya Windows ayara izin vermiyor. Listeyi yenile.
+Güç tasarrufu doğrulanamadı. Ayar geri alındı.
+
+# Turbo
+Windows'ta ve sürücüde küçük değişiklikler. Hiçbir korumayı kaldırmaz, tek tıkla geri alınırlar.
+Bazı bilgisayarlara yarar, bazılarını yavaşlatır. Teker teker aç ve FPS Ölçer ile karşılaştır.
+FPS karşılığında Windows korumalarını kaldırırlar. Yalnızca oyuna ayrılmış PC için. Geri alınabilirler.
+Başka bir programın değiştirdiği ve oyuna yaramayan Windows değerleri. Asıl hallerine dönerler.
+Planın
+En çok kazandırandan en aza
+{n} / {n} hazır
+Yapılandırma okunuyor…
+Burada bulamayacakların
+Defender, Windows Update veya hesap denetimini kapatmak ölçülebilir FPS vermez, bilgisayarı savunmasız bırakır.
+Kendin doğrula
+Bir oyunu ölç, bir ayarı aç ve yeniden ölç. Kazanç yoksa Geri al'a bas.
+FPS Ölçer'i aç
+Değişiklikler yapılıyor… Windows izin isterse kabul et.
+{n} ayarı onar
+{n} ayarı aç
+Bitirmek için yeniden başlat
+Yeniden başlatma gerekiyor
+Geri al
+Onar
+Bekle…
+Burada kullanılamıyor
+Doğru
+Zaten böyle
+{n} ayarı geri al
+{n} ayarı onar
+{n} ayarı aç
+Korumayı kaldır
+Hangi korumayı kaybettiğimi anlıyorum ve devam etmek istiyorum
+Ne değişir
+Açmadan önceki değer geri gelir. Sonradan kendin değiştirdiysen ona dokunulmaz.
+Ne yapar
+Ne kazanırsın
+Ne kaybedersin
+Geri alabilmen için şimdiki değer saklanır.
+Bilgisayar yeniden başlayınca fark edilir.
+Windows yönetici izni isteyecek.
+Tüm güç
+Çok daha fazla FPS
+Daha akıcı
+1080p'de oyna
+Ekranın {n} × {n} kullanıyor. Oyna'ya basınca 1080p'ye geçer ve oyunu kapatınca geri döner.
++%{n}'e kadar FPS
+Bir Windows hatasını düzeltir
+Oyuna bağlı
+Daha çok FPS, daha az takılma
+Daha iyi en düşük FPS
+Daha çok FPS
+Profilli 1 oyun. İstediğinde geri yükleyebilirsin.
+Profilli {n} oyun. İstediğinde geri yükleyebilirsin.
+1 oyun daha iyi olabilir. Değiştirmeden önce ayarları yedeklenir.
+{n} oyun daha iyi olabilir. Değiştirmeden önce ayarları yedeklenir.
+Daha az ayrıntı, daha çok FPS
+Oyunları gör
+Güvenli Turbo
+Windows'ta veya sürücüde 1 etkin ayar.
+Windows'ta ve sürücüde {n} etkin ayar.
+1 ayar hazır. Geri alabilmen için önceki değer saklanır.
+{n} ayar hazır. Geri alabilmen için önceki değerler saklanır.
+Daha az takılma ve gecikme
+Ayarları gör
+Windows, ekran kartı ve klavye zaten olabildiğince çabuk yanıt veriyor.
+1 ayarla daha tüm bilgisayar daha çabuk yanıt verir.
+{n} ayarla yalnızca oyunlar değil, tüm bilgisayar daha çabuk yanıt verir.
+Daha hızlı yanıt
+Oyun açılınca öncelik verir ve ona çekirdek ayırır. Kapanınca geri alır.
+Uygulamalar açıkken kararlı
+Ani kapanma olmaz
+Güvenlik ve iyileştirmeler
+Bir FPS paketinin değiştirdiklerini onar
+1 Windows ayarı korumasız veya yararsız.
+{n} Windows ayarı korumasız veya yararsız.
+Güvenlik
+İpucunu gör
+Çözünürlüğü değiştirmeden önce oyunu bitir.
+Hazır · Oyna ekranı 1080p'ye geçirecek
+Windows yönetici izni vermedi. Hiçbir şey değişmedi.
+Yönetici iznini iptal ettin. Hiçbir şey değişmedi.
+Windows yapılandırması okunamadı.
+Windows değişikliği kaydetmeye izin vermedi.
+Değişiklik kalıcı olmadı. Bir ilke engelliyor olabilir.
+NVIDIA sürücüsü değişikliği kabul etmedi.
+Başka bir pencere değişiklik uyguluyor. Biraz bekle.
+Turbo geri alındı
+Onarıldı
+Turbo etkin
+Güvenli
+Gelişmiş
+Riskli
+Ölçüldü
+Belgeli
+Ölçülmedi
+Ekran kartı tam güçte
+CPU sınırlıyorsa +8 ila 12 FPS
+NVIDIA kartı oyunlarda tasarruf için hızını düşürmez, yüksek tutar.
+Oyun açıkken biraz daha çok elektrik harcar ve daha çok ısınır.
+Yüksek performanslı dokular
+Mütevazı kartlarda daha çok FPS
+NVIDIA'nın en hızlı doku filtresini ve iki iyileştirmesini kullanır.
+Bazı uzak dokular biraz daha az net görünebilir.
+En düşük NVIDIA gecikmesi
+Nişan alırken daha az gecikme
+Düşük gecikmeyi Ultra yapar: her kare, kart çizmeden hemen önce kuyruk oluşmadan hazırlanır.
+İşlemci sınırdaysa birkaç FPS götürebilir. DirectX 12 ve Vulkan'da kararı oyun verir.
+Oyuna daha çok işlemci
+CPU doluyken daha az takılma
+Bir oyun öncelik isteyince Windows işlemcinin %20'sini diğer işlere ayırır. Bu, izin verdiği en düşük değer olan %10'a iner.
+Sen oynarken arka plan işleri biraz daha uzun sürebilir.
+Gölgelendiriciler için daha çok yer
+Çok oyun oynuyorsan daha az takılma
+NVIDIA hazır gölgelendiricileri saklar, yer dolunca en eskileri siler. İşi yinelememek için sınırı 100 GB'a çıkarır.
+Önbellek diskte daha çok yer kaplayabilir. Uygulamanın temizliği istediğinde boşaltır.
+Oyuna bağlı: kayıptan küçük kazanca
+İşlemci yerine ekran kartı kendi işini düzenler. Bırakmadan önce FPS Ölçer ile karşılaştır.
+Biraz video belleği kullanır. Bazı oyunlarda takılmaya yol açar.
+Korumalı oyunlarda öncelik
+Uygulamalar açıkken daha az takılma
+Valorant, LoL, Fortnite, Apex ve Siege başka bir uygulamanın öncelik vermesine izin vermez. Böylece açılışta Windows verir.
+Diğer uygulamalar yalnızca FPS Profili'nde değil, her zaman oyunun arkasında kalır.
+Dikey eşitleme yok
+Ekranın FPS sınırını kaldırır
+NVIDIA sürücüsünden tüm oyunlarda eşitlemeyi kapatır.
+Kamerayı çevirirken görüntü yırtılabilir.
+Windows 11 genel zamanlayıcısı
+Eski oyunlarda belki daha düzenli FPS
+Bir program daha çok hassasiyet isteyince 2020 öncesi gibi hepsine verilir. Sosyal ağlarda çok önerilir ama kimse ölçüm yayımlamadı.
+Biraz daha çok pil harcar. FPS Ölçer fark görmezse geri al.
+Bellek bütünlüğünü kaldır
++%5'e kadar FPS, en düşükte +%15
+Windows her sürücüyü yalıtılmış alanda denetlemeyi bırakır. Microsoft bu denetimin FPS düşürebileceğini kabul ediyor.
+Açığı olan bir sürücüyle kötü amaçlı bir program bilgisayarı ele geçirebilir. Valorant ve başka oyunlar bunu şart koşabilir.
+Sanallaştırma yalıtımını kaldır
+Bilgisayara göre +%5'e kadar FPS
+Sanallaştırma tabanlı güvenliği, yani Windows'un parolaları ve sürücüleri yalıttığı katmanı kapatır.
+Windows kimlik bilgilerin ve çekirdek bu korumayı kaybeder. Valorant ve başka oyunlar bunu şart koşabilir.
+Hesap denetimi kapalı
+Güvenlik: FPS'i değiştirmez
+Şu anda açtığın her program sana sormadan yönetici izni alıyor. Denetim yeniden açılır.
+Program yüklerken Windows yeniden onay isteyecek.
+İşlemci koruması kapalı
+Güvenlik: birkaç FPS götürebilir
+Bir program Spectre ve Meltdown korumalarını kaldırmış. Kötü bir site başka uygulamaların verilerini okuyabilir. Geri yüklenirler.
+Eski işlemcilerde performans biraz düşebilir.
+Değiştirilmiş açılış zamanlayıcıları
+Windows'un zaman ölçümüne döner
+Bir FPS paketi Windows'un zamanı saymasını değiştirmiş. Hiçbir ölçüm bunu desteklemiyor, Microsoft da hata ayıklamaya ayırıyor.
+Hiçbir şey: bu, Windows'un fabrika ayarı.
+Verimlilik modu engelli
+FPS Profili uygulamaları daha iyi yavaşlatır
+Bir program Windows'un arka planda CPU tasarrufunu yasaklamış. FPS Profili oyuna yer açmak için bu özelliği kullanır.
+
+# Medidor
+Gerçek FPS'ini ölç
+Oyunu aç ve listede Ölç'e bas.
+Oyuna dön ve 30 saniye normal oyna.
+Bir ayarı değiştir ve yinele. Ne kazandırdığını görürsün.
+Kareleri Windows'tan sayar. Oyuna dokunmaz.
+Ölçer hazırlanıyor…
+Windows izin isterse kabul et: kareleri saymak için gerekir.
+Oyuna dön
+Oyun önde olunca ölçüm kendiliğinden başlar.
+Oyun ölçülüyor
+Özet, FPS Profili bitince görünür.
+Ölçülüyor…
+Oynamaya devam et. {n} saniye kaldı.
+Durdur
+FPS Profili ile
+FPS Profili olmadan
+Ortalama
+Takılma
+Öncekine göre %{}
+Ortalamayı netleştirmek için hiçbir şey değiştirmeden yeniden ölç.
+Açık uygulamalar
+Bir oyun aç, burada görünür.
+Ölç
+Önce ve şimdi
+Bir oyunu ölç, bir ayarı değiştir ve yeniden ölç. Burada neyin değiştiğini ve ne kazandığını görürsün.
+Önce
+Bir ayarı değiştir ve yeniden ölç
+Belirgin fark yok
+Sürücü {}
+Windows güncellendi
+Ortalama {n} FPS
+Windows ölçüm için izin vermedi.
+İzni iptal ettin. O olmadan Windows kareleri saydırmaz.
+Windows ölçümü başlatamadı. Yeniden dene.
+Oyun, ölçüm bitmeden kapandı.
+Oyuna zamanında dönmedin. İstediğinde Ölç'e bas.
+Bu oyun karelerinin sayılmasına izin vermiyor.
+{}, işlemcinin %{n}'ini kullanıyor. Oynamadan önce kapat.
+Ekran kartı sınırda. Ayrıntıyı veya çözünürlüğü düşür.
+Hızı işlemci belirliyor. Uygulamaları kapat ve gölgeleri düşür.
+Video belleği dolu. Dokuları düşür.
+{n} FPS sınırına ulaşıyor. Daha fazlası için oyunda yükselt.
+Oyunun grafik profili
+
+# Gráficos por juego
+Oyuna göre kalite
+İç çözünürlük en çok %70 ve en düşük efektler. Görüntü netliğini yitirebilir.
+İç çözünürlük en çok %85 ve orta efektler. Daha düşük değerler korunur.
+{n} oyunu iyileştir
+Uyumlu yapılandırma yok
+Fortnite, Minecraft, League of Legends, Counter-Strike 2, GTA V, FiveM, Roblox, Apex, Rocket League, Dota 2, Deadlock ve Unreal oyunlarıyla çalışır.
+Oyunun yedeğini kontrol et
+Salt okunur
+Sonradan yapılan değişiklikler var
+Profil uygulandı
+Kullanılabilir
+Korumalı yapılandırma
+Yedek var
+Aynı veya daha düşük kalite
+Önerilen 1 değişiklik
+Önerilen {n} değişiklik
+Uygulamadan veya geri yüklemeden önce oyunu kapat.
+Sonradan yapılan değişiklikler var. Onaylarsan listedeki değerler yedektekilerle değiştirilir.
+Yalnızca bu değerler geri yüklenir. Ayarlarının kalanı korunur.
+Grafikleri geri yükle
+Dosya korumalı. Bir an açılır, yalnızca bu değerler değişir ve yeniden korunur. Devam etmeden önce oyunu kapat.
+Bu değişiklikler grafik ayrıntısını azaltır. Burada veya Ayarlar'da geri yüklemek için yedek alınır. Devam etmeden önce oyunu kapat.
+Ayar
+Şimdiki
+Asıl
+Önerilen
+Açık oyunları kapat ve yeniden dene.
+Yapılandırma değişti. Yeniden kontrol et.
+Oyunun dosyasına yazılamadı. Yedeği hâlâ duruyor.
+Bir oyun sonradan değişti. Geri yüklemek için kendi sayfasından incele.
+Profiller okunamadı. Yenile'ye bas.
+{n} / {n} oyunun profili kayıtlı
+{n} oyunun profili kayıtlı
+Hayır
+Evet
+İç çözünürlük
+Gölgeler
+Son işleme
+Efektler
+Bitki örtüsü
+Genel aydınlatma
+Yansımalar
+Gölgelendirme
+İşleme modu
+Yüksek
+En yüksek
+DirectX sürümü
+Nanite geometrisi
+Hareket bulanıklığı
+Çimen
+Görüş mesafesi
+Yumuşak gölgeler
+Yüksek çözünürlüklü gölgeler
+Uzun gölgeler
+Yansıma yumuşatma
+Kenar yumuşatma
+Ortam örtme
+Mozaikleme
+Parçacıklar
+Su
+Uzatılmış mesafe
+İnsanlar ve trafik
+Dikey eşitleme
+Yarım
+Çevre
+Karakterler
+Otomatik ayar
+Hızlı
+Ayrıntılı
+En az
+Azaltılmış
+Tümü
+Özel
+Hızlı
+Ayrıntılı
+Muhteşem
+Simülasyon mesafesi
+Varlık mesafesi
+Bulutlar
+Varlık gölgeleri
+Biyom karışımı
+Yağmur yarıçapı
+Saydam yapraklar
+Yumuşak ışıklandırma
+İyileştirilmiş saydamlık
+Oyunun hazır ayarı
+Dünya ayrıntısı
+Alan derinliği
+Işık huzmeleri
+Mercek parlaması
+Işık parıltısı
+Yüksek kaliteli gölgelendirme
+FPS sınırı
+Grafik kalitesi
+Hacimsel ışık
+Yerdeki bedenler
+Gelişmiş ayarlar
+Mesafeli örtme
+Sis
+Alan ışıkları
+Efekt parıltısı
+Açık + Boost
+
+# Latencia
+Fareni dene
+Hızlı daireler çiz ve saniyede kaç kez yanıt verdiğini gör.
+Fareyi daire çizerek oynat
+Çubuk dolana kadar hızlıca ve durmadan.
+Yeterince hareket etmedi
+Testi hızlı dairelerle yinele. Dokunmatik yüzeyler sayılmaz.
+Test durdu
+Pencere artık önde değildi. Pencere değiştirmeden yinele.
+Fare okunamadı
+AdolfCleanner'ı yeniden başlat ve bir daha dene.
+Faren yavaş
+Yanıtı {} kadar sürüyor. Kendi programından 1000 Hz'e yükselt.
+Faren iyi durumda
+Yanıtı {} kadar sürüyor. Programında 1000 Hz varsa onu kullan.
+Faren hızlı yanıt veriyor
+Yanıtı {} veya daha az sürüyor. Fazlasına gerek yok.
+Faren en hızlılardan
+Yanıtı {} sürüyor. Bir oyun takılırsa 1000 Hz'e düşür.
+Gecikme en düşük düzeyde
+Tüm PC'de daha az gecikme
+hazır
+Bu bilgisayarın {n} ayarı zaten hazır. V-Sync hiçbir zaman açılmaz.
+Neyi değiştireceğini listeden seç. V-Sync hiçbir zaman açılmaz.
+1 ayar tüm bilgisayarı daha çabuk yanıt verir hale getirir. V-Sync hiçbir zaman açılmaz.
+{n} ayar tüm bilgisayarı daha çabuk yanıt verir hale getirir. V-Sync hiçbir zaman açılmaz.
+Gecikmeyi azalt
+Tümünü geri al
+Elle açılır
+Başla
+Yinele
+Her farenin yanıt süresi
+Ekranın
+Her {} yeni bir görüntü
+Ekranın Oyun modu
+Gecikme ekleyen görüntü filtrelerini kaldırır. Monitör veya TV menüsünden açılır.
+Fare doğrudan bilgisayara
+Hub veya uzatma olmadan. Kablosuzsa Bluetooth yerine kendi alıcısını kullan.
+Yüksek ve kararlı FPS
+Daha çok FPS, daha az gecikme demektir. Turbo ve oyun grafikleriyle başla.
+Bu bilgisayarda uyumlu oyun yok.
+Uyumlu oyunların zaten olabildiğince çabuk yanıt veriyor.
+1 oyun daha çabuk yanıt verebilir. Değiştirmeden önce yedeği alınır.
+{n} oyun daha çabuk yanıt verebilir. Değiştirmeden önce yedekleri alınır.
+Oyunlarında Reflex ve V-Sync
+Reflex: oyun tam zamanında çizer
+V-Sync: görüntüyü bekletir
+Fortnite, Counter-Strike 2, Deadlock, Rainbow Six Siege, League of Legends, Minecraft, GTA V, FiveM, Rocket League ve Apex Legends ile çalışır.
+Eksik oyun mu var?
+Görüntü seçeneklerinde varsa NVIDIA Reflex'i aç ve dikey eşitlemeyi kapat.
+Görüntü seçeneklerinde dikey eşitlemeyi kapat.
+Korumalı dosya
+Görev çubuğu, yeniden oturum açınca değişir.
+Windows'ta
+NVIDIA kartında
+Ne fark edeceksin
+1 ayarı geri al
+Yalnızca bu değerler değişir ve geri alabilmen için yedek alınır. Devam etmeden önce oyunu kapat.
+Bu oyunda geri al
+Bu oyunda daha az gecikme
+Her kare tam zamanında, kuyruk olmadan hazırlanır.
+Görüntü hazır olur olmaz çıkar, ekranı beklemez.
+Ekran kartı kareler arasında hız düşürmez.
+Windows ve ekran kartı
+Fare ve ekran
+Bağlantı
+AMD Software'de genel grafiklerden aç. Kartınla aynı işi yapar.
+Intel düşük gecikme modu
+Intel Graphics Software'de Grafik bölümünden aç. DirectX 9 ve 11'de geçerlidir.
+Pencereler ve menüler animasyonsuz değişir.
+İmlecin hızlandırması olmaz. Başta farklı gelebilir.
+Bilgisayar biraz daha çok elektrik harcar ve daha çok ısınır.
+V-Sync olmadan kamerayı çevirirken görüntü yırtılabilir.
+Gecikme azaltıldı
+
+# Conexión
+Online lag evinden mi, sağlayıcından mı geliyor? 12 saniye yeter.
+Bağlantın ölçülüyor
+Çubuk dolana kadar bilgisayarı kendi haline bırak.
+Bağlantı ölçülemedi
+Bağlantın iyi yanıt veriyor
+Yine de lag varsa oyunda daha yakın bir sunucu seç.
+Lag Wi-Fi'ından geliyor
+Ağ kablosu kullan, router'a yaklaş veya 5 GHz ağına geç.
+Lag evinden geliyor
+Ağ kablosunu değiştir veya router'ın başka bir girişini kullan ve testi yinele.
+Başka bir uygulama bağlantını kullanıyor
+Oynamadan önce indirmeleri, bulut yedeklerini ve videoları duraklat.
+Lag sağlayıcından geliyor
+Evinde her şey iyi. Başka bir saatte yinele ve bu verileri sağlayıcına göster.
+İnternet yanıt vermiyor
+Kabloyu veya Wi-Fi'ı kontrol et. VPN kullanıyorsan bağlantısını kes.
+Kablo
+Wi-Fi
+Başka ağ
+Router'ın
+İnternet
+Test ne yapar
+Router'ına ve herkese açık bir sunucuya 100 kez sorar. Verilerini göndermez, hiçbir şeyi değiştirmez.
+Router'ın teste yanıt vermiyor
+Bazıları bu isteklere yanıt vermez, bu bir arıza değildir. İnternet sonucuna bak.
+Nasıl okunur
+Değişim yüksekse rakipler sıçrar. Kayıp, sunucuya ulaşmayan hareketlerindir.
+Değişim
+Kayıp
+
+# Limpieza
+Geçici
+Hata raporu
+Büyük indirme
+Yedek
+
+# Discos
+Güvenli
+İncele
+Silme
+Bugün
+Dün
+{n} gün önce
+{n} ay önce
+{n} yıl önce
+Dosyaları incele
+{} analiz et:
+Tüm diskler
+Artık gerekmeyen dosyaları işaretle. Geri Dönüşüm Kutusu'na giderler.
+analiz edildi
+{} boş / {}
+disklerin
+{} diski
+{} diski
+AdolfCleanner tüm klasörlere bakar ve oyunlarının, videolarının, fotoğraflarının, belgelerinin ve programlarının ne kadar yer kapladığını gösterir. Sonra neyi güvenle silebileceğini, neyi saklaman gerektiğini söyler.
+Yalnızca adlar ve boyutlar okunur. Onayın olmadan hiçbir şey silinmez.
+Durduruluyor…
+{} incelendi
+Bu sırada AdolfCleanner'ı kullanmaya devam edebilirsin.
+{} kullanılıyor
+eksik
+Windows tarafından korunuyor
+Öneriler
+Klasörler
+Büyük dosyalar
+Temizliği incele
+{n} öğeyi Geri Dönüşüm'e gönder
+Yer açılıyor…
+Kalıcı
+Boşalt
+Temizle
+Windows'u aç
+Uygulamalar
+Bu diskte silinecek bir şey bulamadık.
+Dosya Gezgini'nde aç
+Erişim engellendi
+Windows bu klasörün içeriğini göstermeye izin vermiyor.
+Bu klasörün alt klasörü yok.
+Bu filtreye uyan büyük dosya yok.
+Bu diskin Geri Dönüşüm Kutusu boşaltılır. İşlem kalıcıdır ve Tümünü geri yükle dosyaları kurtarmaz.
+Bu diskin Geri Dönüşüm Kutusu da boşaltılır. Silinen dosyalar Tümünü geri yükle ile geri gelmez. Kullanılan dosyalar atlanır.
+Belirtilen kategorilerdeki dosyalar silinir. Kullanılan dosyalar atlanır. Bu silme kalıcıdır.
+Geri Dönüşüm Kutusu'nu boşalt
+Geri Dönüşüm Kutusu'na gönder
+Geri Dönüşüm Kutusu'ndan kurtarabilirsin. Boşaltınca yer açılır. Biri sığmazsa Windows silmeden önce sorar.
+Gönder
+Programlar
+Uygulama verileri
+Videolar
+Görseller
+Müzik
+Belgeler
+Arşivler
+Diğer
+Sistem
+Geri Dönüşüm Kutusu
+Tarayıcı önbelleği
+Oyunların grafik önbelleği
+Hata raporları
+Discord, Steam ve Spotify önbelleği
+Eski indirmeler
+Kullanılmayan büyük dosyalar
+Windows güncelleme kalıntıları
+Yüklü programlar
+Yüklü oyunlar
+Sanal bellek ve hazırda bekletme
+Zaten sildiğin dosyalar. Boşaltınca kurtarılamazlar.
+Programların bıraktığı kalıntılar. Kullanılanlar atlanır.
+Gezinirken yeniden oluşur. Daha çok temizlemek için tarayıcıyı kapat. Parolaları ve geçmişi silmez.
+NVIDIA, AMD ve Intel yeniden oluşturur. Her oyunun ilk açılışı biraz daha uzun sürebilir.
+Uygulama çökmelerinin dökümleri ve raporları.
+Geçici görseller ve veriler. Mesajlarını ve müziğini silmez.
+İndirilenler'de bir aydan uzun süredir değişmeyen dosyalar. Silmeden önce listeye bak.
+6 aydan uzun süredir değişmeyen, 100 MB ve üzeri dosyalar. Listeye bak.
+Windows.old ve güncelleme kopyaları. Silmek için Windows temizliğini kullan.
+Bilgisayarın açılması ve çalışması için gerekli. Silme.
+Artık kullanmadığın uygulamaları Ayarlar'dan kaldır.
+Artık oynamadığın oyunları Steam, Epic veya başka bir mağazadan kaldır.
+Windows'un kendi yönettiği dosyalar. Elle silme.
+Tümü
+6 aydır kullanılmayan
+{} analizi
+{1} dosyada {0}
+{1} dosyada {0}
+{} analizi: iptal edildi
+Boşaltılan yer
+{n} öğe
+Yer açmak için boşalt
+Geri Dönüşüm Kutusu'nda {n} dosya
+Kullanılan veya değişen {n} dosya atlandı
+
+# Desinstalar
+Ada veya yayıncıya göre ara
+İncelenecek klasörler
+Tahmini önbellek
+Kayıtlı boyut
+Dışa aktar
+Birkaçını kaldır
+DİSK
+KLASÖR
+ÖNBELLEK
+TARİH
+Windows'un sonucu bekleniyor…
+Yüklü programlar okunuyor…
+Windows tam listeyi vermedi.
+Bu görünümdeki tüm kayıtların diski biliniyor.
+Bu diskte sonuç yok. Tüm diskler'i dene.
+Kaldırma sonrası kalan klasörleri burada görürsün.
+Bu görünümde program yok.
+Önbelleği incele
+Klasörü gör
+Uygulamayı kullanmaya devam edebilirsin.
+Önbelleği temizlemeden önce klasörlere bak.
+Çizgi, Windows'un vermediği bir veriyi gösterir.
+Windows'ta devam et
+Bu program kendi sihirbazını gerektiriyor. Yüklü uygulamalar'da adını bul ve orada onayla. Sonra Yenile'ye bas.
+Önbellek Geri Dönüşüm Kutusu'na taşınsın mı?
+Yalnızca Cache klasöründeki .tmp ve .cache dosyaları taşınır. Klasör ve diğer dosyalar kalır. Başka bir uygulamaya ait olmadıklarından emin ol.
+Bu uygulama kaldırılsın mı?
+Windows bu uygulamayı hesabından kaldırır. Yerel verilerini kaybedebilirsin. Devam etmeden önce işini kaydet.
+Bu program kaldırılsın mı?
+Kaldırma programı açılır. İşini kaydet ve seçeneklerine bak. Bitince olası kalıntıları silmeden ararız.
+Kaynak
+Klasör
+Önbellek yolu
+Yayıncı
+Sürüm
+Yöntem
+Kullanmadıklarını işaretle. Oyunların ihtiyaç duyduğu uygulamalar burada yok.
+Verileriyle birlikte silinirler. Neredeyse hepsi Microsoft Store'dan yeniden yüklenir.
+1 uygulamayı kaldır
+{n} uygulamayı kaldır
+Konum yok
+Masaüstü
+Microsoft Store
+Kalıntılar
+Windows Installer
+Program sihirbazı
+Windows Ayarları
+Klasör bulundu
+Artık listede değil. Kalıntılar sekmesine bak.
+Hâlâ listede. Sihirbaz bitince Yenile'ye bas.
+Kayıt değişti. Yeniden incele.
+Windows'ta bitir ve sonucu doğrulamak için Yenile'ye bas.
+İşlem tamamlanamadı. Uygulamayı Windows'ta kontrol et.
+Sonuç doğrulanamadı. Yenile'ye bas.
+Seçilen önbellek Geri Dönüşüm Kutusu'na gönderildi.
+Seçilen uygulamalar kaldırıldı.
+Bazı uygulamalar hâlâ listede. Onları kapat ve yeniden dene.
+Disk artık kullanılamıyor. Tüm diskler gösteriliyor.
+1 uygulama
+{n} uygulama
+Liste İndirilenler'e kaydedildi.
+Liste İndirilenler'e kaydedilemedi.
+
+# Partes de mensajes
+1 dosya silindi
+1 dosya kenara ayrıldı
+1 dosya geri yüklendi
+Disklerini neyin doldurduğunu gör
+tüm sayfalardan 1 dosya
+{}, {}
+{1} uygulamadan {0}
+{1} uygulamadan {0}
+arka planda {n} uygulama
+arka planda {n} uygulama
+{} ve {n} tane daha
+Yerel disk ({})
+{} diskini neyin doldurduğunu gör
+{} diski analiz ediliyor…
+{} dosya silindi
+{} dosya kenara ayrıldı
+{} dosya geri yüklendi
+tüm sayfalardan {n} dosya
