@@ -1,0 +1,28 @@
+# Cada lunes pasa el antivirus de Microsoft al archivo que se descarga la gente. Sus
+# definiciones cambian a diario y pueden empezar a marcar una versión ya publicada.
+# Si falla, GitHub avisa por correo.
+name: Revisión semanal
+
+on:
+  schedule:
+    - cron: "23 15 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  antivirus:
+    name: Antivirus de Microsoft
+    runs-on: windows-2025
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Bajar la versión publicada
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download --pattern AdolfCleanner.exe --dir publicada
+      - name: Analizar
+        run: ./tools/antivirus.ps1 -Archivo publicada/AdolfCleanner.exe

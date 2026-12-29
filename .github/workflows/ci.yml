@@ -1,0 +1,210 @@
+# Prueba cada cambio. Si llega a main con un número de versión nuevo, fabrica el
+# programa, lo pasa por el antivirus de Microsoft, lo publica y pone al día la
+# página de descarga. Las ramas prueba/… hacen el mismo recorrido sin publicar
+# nada. Más detalles en docs/DESARROLLO.md.
+name: Pruebas y publicación
+
+on:
+  push:
+    branches: [main, "prueba/**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  pruebas:
+    name: Pruebas (${{ matrix.compilador }})
+    runs-on: windows-2025
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        compilador: [gnu, msvc]
+    env:
+      # Perfil ligero para responder antes. El de entrega se usa al fabricar.
+      CARGO_PROFILE_RELEASE_LTO: "off"
+      CARGO_PROFILE_RELEASE_CODEGEN_UNITS: 16
+      CARGO_PROFILE_RELEASE_OPT_LEVEL: 1
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/rust
+        with:
+          compilador: ${{ matrix.compilador }}
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+            target
+          key: ${{ matrix.compilador }}-${{ hashFiles('Cargo.lock', '.github/actions/rust/action.yml') }}
+      - name: Formato
+        run: cargo fmt --check
+      - name: Revisión del código
+        run: cargo clippy --release --locked --all-targets -- -D warnings
+      - name: Pruebas
+        run: cargo test --release --locked
+
+  version:
+    name: ¿Hay versión nueva?
+    needs: pruebas
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      numero: ${{ steps.mirar.outputs.numero }}
+      publicar: ${{ steps.mirar.outputs.publicar }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Comparar con lo publicado
+        id: mirar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          numero=$(sed -n 's/^version = "\(.*\)"$/\1/p' Cargo.toml | head -1)
+          if respuesta=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/v$numero" 2>&1); then
+            nueva=false
+          elif grep -q 'HTTP 404' <<< "$respuesta"; then
+            nueva=true
+          else
+            echo "$respuesta"; exit 1
+          fi
+          [ "$GITHUB_REF" = refs/heads/main ] && publicar=$nueva || publicar=false
+          printf 'numero=%s\npublicar=%s\n' "$numero" "$publicar" >> "$GITHUB_OUTPUT"
+          echo "Versión $numero. ¿Nueva? $nueva. ¿Se publica? $publicar." | tee -a "$GITHUB_STEP_SUMMARY"
+
+  fabricar:
+    name: Fabricar el programa
+    needs: version
+    if: needs.version.outputs.publicar == 'true' || startsWith(github.ref, 'refs/heads/prueba/')
+    runs-on: windows-2025
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # Sin caché: lo que se descarga la gente sale siempre de cero.
+      - uses: ./.github/actions/rust
+      - name: Pruebas con el perfil de entrega
+        run: cargo test --release --locked
+      - name: Compilar
+        run: cargo build --release --locked
+      - name: Abrir la app en un Windows limpio
+        run: ./tools/arranque.ps1 -Exe target/release/adolfcleanner.exe -Foto arranque.png
+      - name: Preparar la entrega
+        env:
+          VERSION: ${{ needs.version.outputs.numero }}
+        run: ./tools/entrega.ps1 -Exe target/release/adolfcleanner.exe -Version $env:VERSION -Salida entrega
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: entrega
+          path: entrega
+          if-no-files-found: error
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          path: arranque.png
+          archive: false # Se ve en el navegador, sin descargarla.
+
+  antivirus:
+    name: Antivirus de Microsoft
+    needs: fabricar
+    runs-on: windows-2025
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: entrega
+          path: entrega
+      - name: Analizar
+        run: ./tools/antivirus.ps1 -Archivo entrega/AdolfCleanner.exe
+
+  publicar:
+    name: Publicar
+    needs: [version, antivirus]
+    if: needs.version.outputs.publicar == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: entrega
+          path: entrega
+      # Deja firmado que este archivo salió de este código. Cualquiera puede
+      # comprobarlo con «gh attestation verify».
+      - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: entrega/AdolfCleanner.exe
+      - name: Crear la versión
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.version.outputs.numero }}
+        run: |
+          cd entrega
+          gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "AdolfCleanner $VERSION" --notes-file notas.md \
+            AdolfCleanner.exe LICENSE THIRD-PARTY-NOTICES.txt
+      - name: Bajarla como cualquier persona y compararla
+        run: |
+          url="https://github.com/$GITHUB_REPOSITORY/releases/latest/download/AdolfCleanner.exe"
+          for intento in 1 2 3 4 5 6; do
+            curl -sSfL "$url" -o publicada.exe && cmp publicada.exe entrega/AdolfCleanner.exe && exit 0
+            sleep 10
+          done
+          echo "::error::La descarga pública no coincide con el archivo fabricado"; exit 1
+
+  pagina:
+    name: Página de descarga
+    needs: [version, publicar]
+    # También sin versión nueva, para comprobar los textos. Nunca tras un fallo.
+    if: ${{ !failure() && !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Construir
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.version.outputs.publicar == 'true' && needs.version.outputs.numero || '' }}
+        run: ./web/construir.ps1 -Salida _web -Version $env:VERSION
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _web
+
+  desplegar:
+    name: Publicar la página
+    needs: pagina
+    if: ${{ !failure() && !cancelled() && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.subir.outputs.page_url }}
+    steps:
+      - id: subir
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

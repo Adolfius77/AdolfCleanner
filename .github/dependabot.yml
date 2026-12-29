@@ -1,0 +1,18 @@
+# Una vez al mes propone poner al día las bibliotecas y las piezas de los flujos.
+# Cada propuesta pasa las pruebas y no se aplica hasta que alguien la acepta.
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      bibliotecas:
+        patterns: ["*"]
+  - package-ecosystem: github-actions
+    directories: [/, /.github/actions/rust]
+    schedule:
+      interval: monthly
+    groups:
+      flujos:
+        patterns: ["*"]

@@ -52,3 +52,33 @@ fn main() {
         }
     }
 }
+
+#[cfg(test)]
+mod tests {
+    /// Al publicar, la versión se lee de Cargo.toml. Si otro archivo dijera otra,
+    /// la descarga mostraría un número y su página otro.
+    #[test]
+    fn every_file_has_the_same_version() {
+        const VERSION: &str = env!("CARGO_PKG_VERSION");
+        let commas = VERSION.replace('.', ",");
+        for line in [
+            format!("FILEVERSION {commas},0"),
+            format!("PRODUCTVERSION {commas},0"),
+            format!(r#""FileVersion", "{VERSION}\0""#),
+            format!(r#""ProductVersion", "{VERSION}\0""#),
+        ] {
+            let found = include_str!("../assets/pulso.rc").contains(&line);
+            assert!(found, "Falta en pulso.rc: {line}");
+        }
+        let identity = format!(r#"version="{VERSION}.0""#);
+        assert!(include_str!("../assets/pulso.manifest").contains(&identity));
+
+        let changes = include_str!("../CHANGELOG.md").split("\n## ").nth(1);
+        let latest = changes.expect("CHANGELOG.md está vacío");
+        assert!(
+            latest.starts_with(VERSION),
+            "Falta la {VERSION} en CHANGELOG.md"
+        );
+        assert!(latest.contains("**In English:**"), "Falta en inglés");
+    }
+}

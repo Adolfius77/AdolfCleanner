@@ -4,9 +4,13 @@
 
 - **Ajustes** muestra qué versión tienes, y **Buscar versión nueva** abre en tu navegador la última publicada. La app sigue sin conectarse por su cuenta.
 
+**In English:** **Settings** shows which version you have, and **Check for updates** opens the latest one in your browser. The app still does not connect on its own.
+
 ## 0.9.2
 
 - Los miles y los porcentajes se escriben como en cada idioma: «512,334» y «+36%» en inglés, «512.334» y «+36 %» en alemán.
+
+**In English:** thousands and percentages follow each language's own style, such as "512,334" and "+36%" in English or "512.334" and "+36 %" in German.
 
 ## 0.9.1
 

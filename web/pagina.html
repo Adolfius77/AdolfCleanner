@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="{{idioma}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{titulo}}</title>
+<meta name="description" content="{{descripcion}}">
+<meta name="theme-color" content="#101b57">
+<link rel="canonical" href="{{direccion}}">
+{{alternativas}}
+<link rel="icon" href="{{raiz}}logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{raiz}}estilo.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AdolfCleanner">
+<meta property="og:title" content="{{titulo}}">
+<meta property="og:description" content="{{descripcion}}">
+<meta property="og:url" content="{{direccion}}">
+<meta property="og:image" content="{{sitio}}tarjeta-{{idioma}}.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "AdolfCleanner",
+  "description": "{{descripcion}}",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "softwareVersion": "{{version}}",
+  "url": "{{direccion}}",
+  "downloadUrl": "{{descarga}}",
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+</head>
+<body>
+<a class="saltar" href="#contenido">{{saltar}}</a>
+
+<div class="portada">
+  <header class="ancho">
+    <a class="marca" href="./"><img src="{{raiz}}logo.svg" width="36" height="36" alt="">AdolfCleanner</a>
+    <nav aria-label="{{menu}}">
+      <a href="#funciona">{{menu_funciona}}</a>
+      <a href="#toca">{{menu_toca}}</a>
+      <a href="#preguntas">{{menu_preguntas}}</a>
+      <a href="{{codigo}}">GitHub</a>
+    </nav>
+    <div class="idiomas">{{idiomas}}</div>
+  </header>
+
+  <main id="contenido" class="ancho entrada">
+    <div>
+      <h1>{{lema}}</h1>
+      <p class="lead">{{resumen}}</p>
+      <a class="boton" href="{{descarga}}">{{descargar}}</a>
+      <button class="boton" type="button" hidden>{{enviar}}</button>
+      <p class="datos">{{datos}}</p>
+      <p class="datos">{{gratis}}</p>
+    </div>
+
+    <svg class="velocimetro" viewBox="-112 -108 224 204" role="img" aria-label="{{dibujo}}">
+      <defs>
+        <linearGradient id="arco"><stop stop-color="#3fe0ff"/><stop offset=".5" stop-color="#8fb0ff"/><stop offset="1" stop-color="#ff8be0"/></linearGradient>
+        <linearGradient id="cuerpo" x2=".7" y2="1"><stop stop-color="#55aaff"/><stop offset=".55" stop-color="#1f67ee"/><stop offset="1" stop-color="#3527b4"/></linearGradient>
+      </defs>
+      <g fill="none" stroke-linecap="round" stroke-width="10">
+        <path d="M-79 61.3A100 100 0 1 1 79 61.3" stroke="#fff" stroke-opacity=".13"/>
+        <path class="marcha" d="M-79 61.3A100 100 0 1 1 79 61.3" stroke="url(#arco)" pathLength="100"/>
+      </g>
+      <g fill="none" stroke="#fff" stroke-opacity=".5">
+        <path d="M-66.6 51.6A84.25 84.25 0 1 1 66.6 51.6" pathLength="30" stroke-width="4.5" stroke-dasharray="0 .96 .08 .92 .08 .92 .08 .92 .08 .96"/>
+        <path d="M-64.6 50.1A81.75 81.75 0 1 1 64.6 50.1" pathLength="6" stroke-width="9.5" stroke-dasharray=".026 .974" stroke-dashoffset=".013"/>
+      </g>
+      <!-- Adi, la mascota de la app. Mismas medidas que en src/ui/mascot.rs. -->
+      <g transform="translate(-4 78) scale(1.24)" stroke-linecap="round">
+        <rect x="-34" y="-4" width="68" height="9" rx="4.5" fill="#050b1e" opacity=".26"/>
+        <g class="polvo" fill="#ffd9a0"><circle cx="64" cy="-2" r="2"/><circle cx="70" cy="-7" r="1.4"/><circle cx="75" cy="-1" r="1.7"/></g>
+        <rect x="-25" y="-10" width="20" height="11" rx="5.5" fill="#2450c8"/><rect x="5" y="-10" width="20" height="11" rx="5.5" fill="#2450c8"/>
+        <path d="M0-76V-85" stroke="#2450c8" stroke-width="3.5"/><circle cy="-89" r="5.5" fill="#5fdcff"/>
+        <path d="M-33-32-45-20" stroke="#2450c8" stroke-width="10"/>
+        <rect x="-37" y="-78" width="74" height="73" rx="30" fill="url(#cuerpo)"/>
+        <rect x="-21" y="-74" width="30" height="5" rx="2.5" fill="#fff" opacity=".38"/>
+        <path d="M-9-9A9 9 0 0 1 9-9" fill="none" stroke="#9fe6ff" stroke-width="2.6"/><path d="M0-10 4.5-14.5" stroke="#fff" stroke-width="2"/>
+        <rect x="-29" y="-64" width="58" height="39" rx="17" fill="#101b3f"/>
+        <g class="ojos"><rect x="-17" y="-54.5" width="9" height="13" rx="4.5" fill="#8deaff"/><rect x="8" y="-54.5" width="9" height="13" rx="4.5" fill="#8deaff"/><circle cx="-11.4" cy="-50.9" r="1.6" fill="#fff"/><circle cx="13.6" cy="-50.9" r="1.6" fill="#fff"/></g>
+        <rect x="-24.5" y="-41" width="7" height="4" rx="2" fill="#c2608f"/><rect x="17.5" y="-41" width="7" height="4" rx="2" fill="#c2608f"/>
+        <path d="M-5.5-37.5A5.5 4.5 0 0 0 5.5-37.5" fill="none" stroke="#8deaff" stroke-width="2.5"/>
+        <g transform="translate(46 -30)"><g class="escoba">
+          <path d="M0-34V12" stroke="#b9773f" stroke-width="4"/><path d="M-6 11H6L12 30H-12Z" fill="#ffb547"/><path d="M-6.6 11H6.6L8.2 16H-8.2Z" fill="#ff7a3d"/>
+        </g></g>
+        <path d="M33-32 46-30" stroke="#2450c8" stroke-width="10"/>
+      </g>
+    </svg>
+  </main>
+</div>
+
+<section id="funciona" class="ancho">
+  <h2>{{funciona}}</h2>
+  <article class="paso">
+    <div><h3>{{revisa}}</h3><p>{{revisa_texto}}</p></div>
+    <img src="{{raiz}}img/{{img_revisa}}.webp" width="1485" height="1011" alt="{{revisa_alt}}">
+  </article>
+  <article class="paso">
+    <div><h3>{{arregla}}</h3><p>{{arregla_texto}}</p></div>
+    <img src="{{raiz}}img/{{img_arregla}}.webp" width="1485" height="1011" alt="{{arregla_alt}}" loading="lazy">
+  </article>
+  <article class="paso">
+    <div><h3>{{mide}}</h3><p>{{mide_texto}}</p></div>
+    <img src="{{raiz}}img/{{img_mide}}.webp" width="1485" height="1011" alt="{{mide_alt}}" loading="lazy">
+  </article>
+  <article class="paso">
+    <div><h3>{{limpia}}</h3><p>{{limpia_texto}}</p></div>
+    <img src="{{raiz}}img/{{img_limpia}}.webp" width="1485" height="1011" alt="{{limpia_alt}}" loading="lazy">
+  </article>
+  <p class="nota">{{ejemplo}}</p>
+</section>
+
+<section class="juegos">
+  <div class="ancho">
+    <h2>{{juegos}}</h2>
+    <ul><li>Fortnite</li><li>GTA V</li><li>FiveM</li><li>Counter-Strike 2</li><li>League of Legends</li><li>Minecraft</li><li>Roblox</li><li>Rocket League</li><li>Apex Legends</li><li>Deadlock</li><li>Dota 2</li><li>{{juegos_mas}}</li></ul>
+    <p>{{juegos_texto}}</p>
+  </div>
+</section>
+
+<section id="toca" class="ancho">
+  <h2>{{toca}}</h2>
+  <div class="dos">
+    <div><h3>{{hace}}</h3><ul class="si"><li>{{hace_1}}</li><li>{{hace_2}}</li><li>{{hace_3}}</li></ul></div>
+    <div><h3>{{nohace}}</h3><ul class="no"><li>{{nohace_1}}</li><li>{{nohace_2}}</li><li>{{nohace_3}}</li></ul></div>
+  </div>
+  <p class="ojo">{{ojo}}</p>
+</section>
+
+<section id="descargar" class="bajada">
+  <div class="ancho">
+    <h2>{{abrela}}</h2>
+    <ol>
+      <li><h3>{{abrela_1}}</h3><p>{{abrela_1_texto}}</p></li>
+      <li><h3>{{abrela_2}}</h3><p>{{abrela_2_texto}}</p></li>
+      <li><h3>{{abrela_3}}</h3><p>{{abrela_3_texto}}</p></li>
+    </ol>
+    <a class="boton" href="{{descarga}}">{{descargar}}</a>
+    <p class="datos">{{datos}}</p>
+    <details>
+      <summary>{{huella_titulo}}</summary>
+      <p>{{huella_texto}}</p>
+      <pre><code>Get-FileHash .\AdolfCleanner.exe</code></pre>
+      <p>{{huella_igual}}</p>
+      <pre><code>{{huella}}</code></pre>
+    </details>
+  </div>
+</section>
+
+<section id="preguntas" class="ancho preguntas">
+  <h2>{{preguntas}}</h2>
+  <div>
+    <details><summary>{{p1}}</summary><p>{{r1}}</p></details>
+    <details><summary>{{p2}}</summary><p>{{r2}}</p></details>
+    <details><summary>{{p3}}</summary><p>{{r3}}</p></details>
+    <details><summary>{{p4}}</summary><p>{{r4}}</p></details>
+    <details><summary>{{p5}}</summary><p>{{r5}}</p></details>
+    <details><summary>{{p6}}</summary><p>{{r6}}</p></details>
+    <details><summary>{{p7}}</summary><p>{{r7}}</p></details>
+  </div>
+</section>
+
+<footer class="ancho">
+  <p><strong>{{catorce}}</strong> <span lang="es">Español</span>, <span lang="en">English</span>, <span lang="pt">Português</span>, <span lang="fr">Français</span>, <span lang="de">Deutsch</span>, <span lang="it">Italiano</span>, <span lang="nl">Nederlands</span>, <span lang="pl">Polski</span>, <span lang="tr">Türkçe</span>, <span lang="id">Bahasa Indonesia</span>, <span lang="ru">Русский</span>, <span lang="zh">简体中文</span>, <span lang="ja">日本語</span>, <span lang="ko">한국어</span>.</p>
+  <p class="enlaces">
+    <a href="{{codigo}}/blob/main/docs/GUIA.md">{{pie_guia}}</a>
+    <a href="{{codigo}}/releases">{{pie_novedades}}</a>
+    <a href="{{codigo}}/issues/new">{{pie_fallo}}</a>
+    <a href="{{codigo}}">{{pie_codigo}}</a>
+  </p>
+  <p>{{pie_licencia}}</p>
+  <p>{{pie_marcas}}</p>
+</footer>
+
+<script>
+  // En un teléfono el .exe no sirve: la portada ofrece mandar el enlace al PC.
+  const [bajar, enviar] = document.querySelectorAll(".entrada .boton");
+  if (navigator.share && matchMedia("(pointer: coarse)").matches && !navigator.userAgent.includes("Windows")) {
+    bajar.hidden = true;
+    enviar.hidden = false;
+    enviar.onclick = () => navigator.share({ title: document.title, url: location.href }).catch(() => {});
+  }
+</script>
+</body>
+</html>

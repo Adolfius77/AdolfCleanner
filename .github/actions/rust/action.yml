@@ -1,0 +1,28 @@
+name: Preparar Rust
+description: Instala la versión fijada de Rust y deja listo el entorno para compilar.
+
+inputs:
+  compilador:
+    description: gnu, el de las descargas, o msvc
+    default: gnu
+
+runs:
+  using: composite
+  steps:
+    - name: Rust
+      shell: pwsh
+      env:
+        RUST: 1.100.1
+        COMPILADOR: ${{ inputs.compilador }}
+      run: |
+        $rust = "$env:RUST-x86_64-pc-windows-$env:COMPILADOR"
+        rustup toolchain install $rust --profile minimal --component rustfmt,clippy --no-self-update
+        rustup default $rust
+        # El programa no lleva dentro las rutas del equipo donde se compila.
+        $rutas = "--remap-path-prefix=$env:GITHUB_WORKSPACE=.", "--remap-path-prefix=$HOME\.cargo=cargo"
+        "CARGO_ENCODED_RUSTFLAGS=$($rutas -join [char]0x1f)" >> $env:GITHUB_ENV
+        if ($env:COMPILADOR -eq 'msvc') {
+          # rc.exe viene con el SDK de Windows, pero no está en el PATH.
+          Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin\10.*\x64\rc.exe" |
+            Sort-Object FullName | Select-Object -Last 1 -ExpandProperty DirectoryName >> $env:GITHUB_PATH
+        }
