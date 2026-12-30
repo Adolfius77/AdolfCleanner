@@ -1,6 +1,6 @@
 [package]
 name = "pulso"
-version = "0.9.3"
+version = "0.9.4"
 edition = "2024"
 rust-version = "1.88"
 description = "Más FPS, menos latencia y más espacio libre en Windows"
@@ -30,7 +30,8 @@ features = [
     "Wdk_Graphics_Direct3D", "Wdk_System_SystemInformation", "Win32_System_DataExchange", "Win32_System_Memory",
     "Win32_System_Diagnostics_Etw", "Win32_System_Pipes", "Win32_System_IO",
     "Win32_Devices_DeviceAndDriverInstallation", "Win32_Devices_Properties",
-    "Win32_NetworkManagement_IpHelper", "Win32_NetworkManagement_Ndis", "Win32_Networking_WinSock"
+    "Win32_NetworkManagement_IpHelper", "Win32_NetworkManagement_Ndis", "Win32_Networking_WinHttp",
+    "Win32_Networking_WinSock"
 ]
 
 # Solo para la prueba que presenta fotogramas conocidos al medidor.

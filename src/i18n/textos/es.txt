@@ -129,6 +129,12 @@ Adi te acompaña en Resumen y avisa si algo necesita atención.
 Versión {}
 Compara este número con el de la página de descarga.
 Buscar versión nueva
+Avisar de versiones nuevas
+Una vez al día mira en GitHub cuál es la última. No envía nada de tu equipo.
+Tienes la última versión.
+Hay una versión nueva: {n}
+Tienes la {n}. Baja la nueva, cierra la app y sustituye el archivo.
+Versión nueva
 {n} s
 Activado
 Desactivado
@@ -295,6 +301,7 @@ Estoy en ello. ¡Enseguida termino!
 ¡A jugar! Yo vigilo los recursos.
 ¡Uf! La gráfica está muy caliente.
 Queda poco espacio. ¿Miramos en Limpieza?
+¡Hay una versión nueva! Te espera en Ajustes.
 Buscar…
 Ctrl K
 Buscar en AdolfCleanner

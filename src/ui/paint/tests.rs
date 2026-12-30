@@ -125,7 +125,7 @@ fn looks(sizes: [(u32, u32, u32); 4]) -> impl Iterator<Item = (i18n::Lang, (u32,
     full.chain(others.into_iter().map(move |lang| (lang, sizes[0], false)))
 }
 
-const STAGES: usize = 144;
+const STAGES: usize = 146;
 /// Momentos de la prueba de conexión.
 fn net_test(stage: usize) -> net::Test {
     use net::{Phase, Test, Verdict::*};
@@ -786,6 +786,9 @@ fn every_screen(share: usize) -> Result<()> {
                         81 => {
                             state.handle(Command::Go(Page::Settings));
                             state.notice = None;
+                            // GitHub contesta que esta es la última versión.
+                            state.release.answer(Some(env!("CARGO_PKG_VERSION")));
+                            assert!(state.release.poll() && state.release.up_to_date());
                         }
                         82 => state.handle(Command::ToggleMascot),
                         84 => {
@@ -898,7 +901,7 @@ fn every_screen(share: usize) -> Result<()> {
                         }
                         142 => state.handle(Command::Program(Act::Spare)),
                         // Actividad de varios días.
-                        143.. => {
+                        143 => {
                             state.handle(Command::Cancel);
                             state.journal.clear();
                             state.logged("Optimizar todo · 12 cambios".into());
@@ -913,6 +916,14 @@ fn every_screen(share: usize) -> Result<()> {
                             state.notice = None;
                             state.handle(Command::Go(Page::History));
                         }
+                        // Ha salido una versión nueva de la app.
+                        144 => {
+                            state.release.answer(Some("88.10.20"));
+                            assert!(state.release.poll() && state.news().is_some());
+                            state.mascot = crate::mascot::Mascot::with_news();
+                            state.handle(Command::Go(Page::Home));
+                        }
+                        145 => state.handle(Command::Go(Page::Settings)),
                         75 => {
                             state.handle(Command::Cancel);
                             state.handle(Command::Go(Page::Fps));
@@ -946,9 +957,10 @@ fn every_screen(share: usize) -> Result<()> {
                         assert!(controls.iter().any(|t| t.1 == Command::Find));
                         assert!(controls.iter().any(|t| t.1 == Command::Refresh));
                     }
+                    let release = Command::Open(crate::optimize::Shortcut::Release);
                     if stage == 8 {
-                        let release = Command::Open(crate::optimize::Shortcut::Release);
                         assert!(controls.iter().any(|t| t.1 == release));
+                        assert!(controls.iter().any(|t| t.1 == Command::ToggleUpdates));
                     }
                     if stage == 0 {
                         let cached = c.brand.borrow();
@@ -1187,7 +1199,16 @@ fn every_screen(share: usize) -> Result<()> {
                             state.handle(Command::Cancel);
                             assert!(state.dialog.is_none() && !state.programs.busy());
                         }
-                        143.. => assert!(controls.iter().any(|t| t.1 == Command::ClearHistory)),
+                        143 => assert!(controls.iter().any(|t| t.1 == Command::ClearHistory)),
+                        // El aviso lleva a Ajustes, y allí está la descarga.
+                        144 | 145 => {
+                            let settings = Command::Go(Page::Settings);
+                            assert_eq!(controls.iter().filter(|t| t.1 == settings).count(), 2);
+                            assert_eq!(controls.iter().any(|t| t.1 == release), stage == 145);
+                            if stage == 145 {
+                                state.release = crate::release::Watch::blank();
+                            }
+                        }
                         127..=129 => {
                             assert_eq!(controls.len(), if stage == 127 { 1 } else { 2 });
                             state.handle(Command::Cancel);

@@ -129,6 +129,12 @@ Adi menemanimu di Ringkasan dan memberi tahu jika ada yang perlu diperhatikan.
 Versi {}
 Bandingkan nomor ini dengan yang ada di halaman unduhan.
 Periksa pembaruan
+Beri tahu versi baru
+Sekali sehari melihat versi terbaru di GitHub. Tidak mengirim apa pun dari PC-mu.
+Kamu punya versi terbaru.
+Ada versi baru: {n}
+Kamu punya {n}. Unduh yang baru, tutup aplikasi, lalu ganti file-nya.
+Versi baru
 {n} dtk
 Aktif
 Nonaktif
@@ -295,6 +301,7 @@ Biar aku yang urus. Hampir selesai!
 Ayo main! Aku menjaga performanya.
 Wah! Kartu grafis sangat panas.
 Ruang tinggal sedikit. Kita lihat Pembersihan?
+Ada versi baru! Lihat di Pengaturan.
 Cari…
 Ctrl K
 Cari di AdolfCleanner

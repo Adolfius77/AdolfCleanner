@@ -11,6 +11,7 @@ const PAUSE: PCWSTR = w!("PausarAlMinimizar");
 const SAMPLE: PCWSTR = w!("IntervaloMs");
 const MASCOT: PCWSTR = w!("Mascota");
 const HD: PCWSTR = w!("JugarA1080");
+const UPDATES: PCWSTR = w!("AvisarVersiones");
 const PLACE: PCWSTR = w!("Ventana");
 pub const INTERVALS: [u64; 3] = [500, 1000, 2000];
 
@@ -58,12 +59,14 @@ pub struct Preferences {
     pub mascot: bool,
     /// Jugar baja la pantalla a 1080p antes de abrir el juego.
     pub hd: bool,
+    /// Mirar una vez al día si hay una versión más nueva de la app.
+    pub updates: bool,
 }
 impl Preferences {
     pub fn load() -> Self {
-        Self::from_values([DARK, PAUSE, SAMPLE, MASCOT, HD].map(read))
+        Self::from_values([DARK, PAUSE, SAMPLE, MASCOT, HD, UPDATES].map(read))
     }
-    fn from_values([dark, pause, interval, mascot, hd]: [Option<u32>; 5]) -> Self {
+    fn from_values([dark, pause, interval, mascot, hd, updates]: [Option<u32>; 6]) -> Self {
         Self {
             dark: dark == Some(1),
             pause: pause != Some(0),
@@ -73,6 +76,7 @@ impl Preferences {
                 .unwrap_or(1000),
             mascot: mascot != Some(0),
             hd: hd == Some(1),
+            updates: updates != Some(0),
         }
     }
     pub fn save_changes(self, previous: Self) -> bool {
@@ -91,6 +95,9 @@ impl Preferences {
         }
         if self.hd != previous.hd {
             ok &= write(HD, self.hd.into());
+        }
+        if self.updates != previous.updates {
+            ok &= write(UPDATES, self.updates.into());
         }
         ok
     }
@@ -196,7 +203,7 @@ mod tests {
     }
     #[test]
     fn default_interface_and_saved_values() {
-        let initial = Preferences::from_values([None; 5]);
+        let initial = Preferences::from_values([None; 6]);
         assert_eq!(
             initial,
             Preferences {
@@ -204,22 +211,24 @@ mod tests {
                 pause: true,
                 interval: 1000,
                 mascot: true,
-                hd: false
+                hd: false,
+                updates: true
             }
         );
         assert_eq!(
             initial,
-            Preferences::from_values([2, 8, 17, 9, 5].map(Some))
+            Preferences::from_values([2, 8, 17, 9, 5, 3].map(Some))
         );
         for interval in INTERVALS {
             assert_eq!(
-                Preferences::from_values([1, 0, interval as u32, 0, 1].map(Some)),
+                Preferences::from_values([1, 0, interval as u32, 0, 1, 0].map(Some)),
                 Preferences {
                     dark: true,
                     pause: false,
                     interval,
                     mascot: false,
-                    hd: true
+                    hd: true,
+                    updates: false
                 }
             );
         }

@@ -239,7 +239,8 @@ AdolfCleanner no fuerza la eliminación de programas dañados ni borra claves de
 - **Iniciar con Windows** guarda en el inicio de sesión del usuario (`HKCU\...\Run`) la ruta de este ejecutable con `--tray`: se abre en la bandeja sin mostrar la ventana.
 - **Perfil FPS automático** vigila cada 3 segundos si se abre un juego. Le da prioridad y lo restaura al cerrarlo. Solo pone apps en segundo plano si tú las elegiste antes para ese mismo juego (ver *Perfiles por juego*); no toca otros ajustes. Si terminas el perfil a mano, no vuelve a activarse con ese mismo juego. Con esta opción, cerrar la ventana deja AdolfCleanner en la bandeja; **Salir** en el menú de la bandeja lo cierra.
 - **Restaurar todo** devuelve en un paso los ajustes de Windows, el inicio automático de apps, la GPU elegida por juego, las prioridades, el Perfil FPS, los ajustes de Turbo y los perfiles de juegos con respaldo válido. Se omiten los cambios posteriores. No recupera archivos eliminados ni programas desinstalados.
-- **Buscar versión nueva** abre en tu navegador la última versión publicada. En la misma fila ves la que tienes. Consulta [Actualizar](#actualizar).
+- **Avisar de versiones nuevas** viene activado. Una vez al día la app mira en GitHub cuál es la última. Con un Perfil FPS en marcha espera a que termines. No envía nada de tu equipo ni descarga nada: si hay otra más nueva, te lo dice al pie de la barra lateral. Si lo apagas, deja de mirar.
+- **Buscar versión nueva** abre en tu navegador la última versión publicada. En la misma fila ves la que tienes. Cuando hay otra, el botón dice **Descargar**. Consulta [Actualizar](#actualizar).
 - Solo se abre una copia de la app: si ya está abierta (o en la bandeja), se muestra esa ventana.
 
 ## Colores de la interfaz
@@ -260,17 +261,19 @@ La app comprueba cada texto antes de usarlo, guarda la traducción en `%LOCALAPP
 
 ## Mascota
 
-Adi es un robot limpiador original, dibujado con formas vectoriales. Aparece en Resumen, en Actividad cuando está vacía y en el resumen de la partida. Reacciona con las mediciones que la app ya hace: trabaja durante un análisis, juega con auriculares cuando hay un juego con prioridad, avisa si la gráfica pasa de 83 °C o si queda menos del 5 % del disco del sistema, celebra una salud de 90 o más y se duerme tras dos minutos sin usar la app. Al tocarla salta y muestra un consejo. Se oculta en **Ajustes → Mascota**.
+Adi es un robot limpiador original, dibujado con formas vectoriales. Aparece en Resumen, en Actividad cuando está vacía y en el resumen de la partida. Reacciona con las mediciones que la app ya hace: trabaja durante un análisis, juega con auriculares cuando hay un juego con prioridad, avisa si la gráfica pasa de 83 °C o si queda menos del 5 % del disco del sistema, celebra una salud de 90 o más y se duerme tras dos minutos sin usar la app. Si hay una versión nueva, te lo dice al abrir la app. Al tocarla salta y muestra un consejo. Se oculta en **Ajustes → Mascota**.
 
 ## Actualizar
 
-La app no busca versiones nuevas por su cuenta. Para actualizarla:
+Cuando hay una versión nueva, al pie de la barra lateral aparece **Versión nueva** con su número. La app avisa, pero no se cambia sola:
 
-1. En **Ajustes**, pulsa **Buscar versión nueva**. Si el número de la página es mayor que el tuyo, baja `AdolfCleanner.exe`. La 0.9.2 no tiene ese botón: baja la nueva desde la [página principal](../README.md#descargar).
+1. Pulsa el aviso y luego **Descargar**. Se abre en tu navegador la página de la versión: baja `AdolfCleanner.exe`.
 2. Cierra la app. Si está en la bandeja de Windows, haz clic derecho sobre el icono y elige **Salir**.
 3. Sustituye el archivo anterior por el nuevo.
 
 Tus ajustes y los valores guardados para deshacer se conservan.
+
+Las versiones 0.9.2 y 0.9.3 no avisan: baja la nueva desde la [página principal](../README.md#descargar).
 
 ## Quitar AdolfCleanner
 

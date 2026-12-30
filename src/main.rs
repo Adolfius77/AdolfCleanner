@@ -25,6 +25,7 @@ mod play;
 mod preferences;
 mod process;
 mod programs;
+mod release;
 mod state;
 mod sweep;
 mod turbo;

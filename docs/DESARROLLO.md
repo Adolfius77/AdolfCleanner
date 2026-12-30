@@ -40,7 +40,9 @@ Para publicar:
 3. Si quieres verlo antes, súbelo a una rama `prueba/…`. El programa y una captura de la app abierta quedan entre los archivos de esa ejecución.
 4. Súbelo a `main`.
 
-Una versión publicada no se cambia: para corregir algo, publica otra con un número mayor.
+Una versión publicada no se cambia: para corregir algo, publica otra con un número mayor. Las copias instaladas avisan a sus usuarios en un día como mucho.
+
+No cambies el nombre de la cuenta ni del repositorio, ni los borres. Las copias instaladas miran y descargan ahí, y otra persona podría quedarse con un nombre libre y publicar en él.
 
 ### Si el antivirus marca el archivo
 
@@ -81,6 +83,7 @@ Los textos están en `web/textos`, uno por idioma y con las mismas claves. Para 
 - `src/optimize/hardware.rs` lee las tablas de la BIOS y los datos de Windows para revisar el montaje. No necesita permisos.
 - `src/programs/spare.rs` contiene la lista cerrada de apps de Windows que se pueden quitar a la vez.
 - `src/journal.rs` guarda la actividad sin rutas.
+- `src/release.rs` mira una vez al día cuál es la última versión publicada. Pide a GitHub solo las cabeceras de la página de descarga y lee el número en la dirección a la que lleva. Nunca abre una dirección recibida: la del botón está escrita en el código. Las pruebas no usan la red; para preguntar de verdad, ejecuta `cargo test --release github_answers -- --ignored --nocapture`.
 - `src/games` describe en `catalog.rs` qué valores de cada juego se pueden bajar. `format.rs` cambia solo esos valores y conserva el resto del archivo byte a byte.
 - `src/play` lee los juegos instalados de cada lanzador y los abre con él. `epic.rs` entiende los dos lanzadores de Epic Games.
 - `tools` contiene lo que usan los flujos de GitHub: `arranque.ps1` abre la app y le hace una foto, `antivirus.ps1` la analiza y `entrega.ps1` prepara los archivos de la versión y sus notas.
@@ -102,7 +105,7 @@ Los fondos, textos, interruptores, avisos y gráficos usan la paleta del tema ac
 - Los textos del código están en español y sirven de clave. Cada lista de [src/i18n/textos](../src/i18n/textos) tiene las mismas líneas que `es.txt` y en el mismo orden. Los huecos `{}` aceptan cualquier texto y `{n}`, solo cifras. Los mensajes compuestos, como «Espacio liberado · 3 GB · 12 elementos», se traducen por partes.
 - Crea la lista y añade una línea a `INCLUDED` en [src/i18n/mod.rs](../src/i18n/mod.rs). Las pruebas comprueban que no falte ningún texto y que cada traducción conserve sus huecos.
 - `Canvas::text` traduce al dibujar. Si una traducción no cabe, la letra se reduce un poco antes de cortarse. Los nombres de archivos, carpetas, discos y apps se dibujan con `Canvas::plain` y se muestran tal cual.
-- La prueba de pantallas recorre 144 estados en los 14 idiomas y falla si un texto queda cortado o sin traducir, también cuando se dibuja con `Canvas::plain`. Los nombres propios de los datos de prueba se declaran en `NAMES`: cualquier otro cuenta como falta. El español y el alemán se dibujan además en cuatro combinaciones de tamaño y escala, con los dos temas.
+- La prueba de pantallas recorre 146 estados en los 14 idiomas y falla si un texto queda cortado o sin traducir, también cuando se dibuja con `Canvas::plain`. Los nombres propios de los datos de prueba se declaran en `NAMES`: cualquier otro cuenta como falta. El español y el alemán se dibujan además en cuatro combinaciones de tamaño y escala, con los dos temas.
 - El nombre visible es AdolfCleanner. Las claves de registro, los mutex y la carpeta de resguardo siguen usando `Pulso` para conservar los respaldos y las preferencias ya guardados.
 
 ## Logos de las apps

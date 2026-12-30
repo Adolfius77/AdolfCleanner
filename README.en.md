@@ -49,7 +49,7 @@ It comes in 14 languages, and you can add your own.
 
 You need 64-bit Windows 10 or 11. The graphics card settings are for NVIDIA; everything else works on any PC.
 
-Already using it? Choose **Settings → Check for updates**, close the app and replace the old file. Your settings are kept.
+Already using it? Get the new file, close the app and replace the old one. Your settings are kept. Since 0.9.4, the app tells you when there is a new version.
 
 > [!NOTE]
 > **Do you see "Windows protected your PC"?** Windows warns you when an app is new and unsigned, like this one. Check that you downloaded it from this page and choose **More info → Run anyway**.
@@ -76,7 +76,10 @@ The FPS you gain depend on your PC and on each game. Measure before and after wi
 
 ## Privacy
 
-There is no account, no ads and no telemetry. The app connects to the Internet only when you start the connection test, which asks your router and a public Cloudflare server (`1.1.1.1`).
+There is no account, no ads and no telemetry. The app connects to the Internet for two things only:
+
+- **Telling you about new versions.** Once a day it checks GitHub for the latest one. It sends nothing from your PC and downloads nothing; GitHub sees your IP address, like any page you visit. You can turn it off in **Settings → Tell me about new versions**.
+- **The connection test**, only when you start it. It asks your router and a public Cloudflare server (`1.1.1.1`).
 
 ## More information
 

@@ -759,7 +759,7 @@ impl Shortcut {
             Self::NvidiaDrivers => w!("https://www.nvidia.com/drivers/"),
             Self::AmdDrivers => w!("https://www.amd.com/en/support/download/drivers.html"),
             Self::IntelDrivers => w!("https://www.intel.com/content/www/us/en/support/detect.html"),
-            Self::Release => w!("https://github.com/Adolfius77/AdolfCleanner/releases/latest"),
+            Self::Release => crate::release::PAGE,
         };
         let h = unsafe { ShellExecuteW(None, w!("open"), uri, None, None, SW_SHOWNORMAL) };
         (h.0 as isize) > 32

@@ -129,6 +129,12 @@ Adi houdt je gezelschap in Overzicht en waarschuwt als iets aandacht nodig heeft
 Versie {}
 Vergelijk dit nummer met dat op de downloadpagina.
 Naar updates zoeken
+Nieuwe versies melden
+Kijkt één keer per dag op GitHub wat de nieuwste is. Stuurt niets van je pc.
+Je hebt de nieuwste versie.
+Er is een nieuwe versie: {n}
+Je hebt {n}. Download de nieuwe, sluit de app en vervang het bestand.
+Nieuwe versie
 {n} s
 Aan
 Uit
@@ -295,6 +301,7 @@ Ik ben ermee bezig. Bijna klaar!
 Spelen maar! Ik let op de prestaties.
 Oef! De videokaart is erg heet.
 Er is weinig ruimte over. Kijken we bij Opschonen?
+Er is een nieuwe versie! Die staat klaar in Instellingen.
 Zoeken…
 Ctrl K
 Zoeken in AdolfCleanner

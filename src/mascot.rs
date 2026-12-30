@@ -62,6 +62,9 @@ impl Mood {
     }
 }
 
+/// Saludo cuando se sabe que hay una versión más nueva de la app.
+const NEWS: &str = "¡Hay una versión nueva! Te espera en Ajustes.";
+
 pub struct Mascot {
     /// Veces que la tocaste: cada una es un saltito y una frase nueva.
     pub pokes: u32,
@@ -82,6 +85,12 @@ impl Default for Mascot {
     }
 }
 impl Mascot {
+    pub fn with_news() -> Self {
+        Self {
+            said: Some((NEWS, Instant::now())),
+            ..Self::default()
+        }
+    }
     /// Estado de ánimo: primero lo que requiere atención.
     pub fn mood(&self, s: Signals) -> Mood {
         if s.gpu_temp.is_some_and(|t| t >= HOT) {
@@ -198,5 +207,6 @@ mod tests {
                 assert!(crate::i18n::known(line), "{line}");
             }
         }
+        assert!(crate::i18n::known(NEWS));
     }
 }

@@ -129,6 +129,12 @@ Adi, Özet'te sana eşlik eder ve ilgi isteyen bir şey olursa uyarır.
 Sürüm {}
 Bu numarayı indirme sayfasındakiyle karşılaştır.
 Güncelleme ara
+Yeni sürümleri haber ver
+Günde bir kez GitHub'da en son sürüme bakar. Bilgisayarından hiçbir şey göndermez.
+En son sürümü kullanıyorsun.
+Yeni bir sürüm var: {n}
+Sende {n} var. Yenisini indir, uygulamayı kapat ve dosyayı değiştir.
+Yeni sürüm
 {n} sn
 Açık
 Kapalı
@@ -295,6 +301,7 @@ Bana bırak. Neredeyse bitti!
 Oyun zamanı! Kaynaklar bende.
 Of! Ekran kartı çok sıcak.
 Az yer kaldı. Temizlik'e bakalım mı?
+Yeni bir sürüm var! Seni Ayarlar'da bekliyor.
 Ara…
 Ctrl K
 AdolfCleanner'da ara

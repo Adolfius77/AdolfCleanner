@@ -278,7 +278,7 @@ impl crate::state::State {
     /// Lo que Adi necesita saber, con las mediciones que ya tiene la app.
     pub fn signals(&self) -> Signals {
         Signals {
-            playing: self.fps.active.is_some() || self.game().is_some(),
+            playing: self.playing(),
             busy: self.busy() || self.tuning() || self.disk.busy(),
             gpu_temp: self.monitor.gpu_temp,
             free: self.monitor.disk.map(|d| 100. - d.percent()),

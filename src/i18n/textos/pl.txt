@@ -129,6 +129,12 @@ Adi towarzyszy ci w Przeglądzie i ostrzega, gdy coś wymaga uwagi.
 Wersja {}
 Porównaj ten numer z numerem na stronie pobierania.
 Sprawdź aktualizacje
+Powiadamiaj o nowych wersjach
+Raz dziennie sprawdza na GitHubie najnowszą wersję. Nie wysyła nic z komputera.
+Masz najnowszą wersję.
+Jest nowa wersja: {n}
+Masz {n}. Pobierz nową, zamknij aplikację i podmień plik.
+Nowa wersja
 {n} s
 Włączone
 Wyłączone
@@ -295,6 +301,7 @@ Już się tym zajmuję. Zaraz kończę!
 Gramy! Ja pilnuję zasobów.
 Uff! Karta graficzna jest bardzo gorąca.
 Zostało mało miejsca. Zajrzymy do Czyszczenia?
+Jest nowa wersja! Czeka w Ustawieniach.
 Szukaj…
 Ctrl K
 Szukaj w AdolfCleanner

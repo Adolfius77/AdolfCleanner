@@ -15,6 +15,7 @@ pub mod paint;
 pub(crate) mod palette;
 mod play;
 mod programs;
+mod settings;
 mod spare;
 mod sweep;
 mod tools;
@@ -59,6 +60,7 @@ const MOUSE: &str = "\u{e962}";
 const GLOBE: &str = "\u{e774}";
 const ROUTER: &str = "\u{e968}";
 const OUTSIDE: &str = "\u{e8a7}";
+const DOWNLOAD: &str = "\u{e896}";
 
 #[derive(Clone, Copy, PartialEq, Eq)]
 enum Style {
@@ -605,6 +607,47 @@ impl View<'_> {
             }
         }
     }
+    /// Tarjeta al pie de la barra lateral: lleva al diagnóstico del equipo o, si
+    /// hay una versión nueva, a Ajustes, donde se descarga.
+    fn corner(&mut self) {
+        let c = self.c;
+        let colors = c.colors;
+        let news = self.state.news();
+        let cmd = if news.is_some() {
+            Command::Go(Page::Settings)
+        } else {
+            Command::Route(crate::launcher::Destination::Options(
+                crate::optimize::Section::Advice,
+            ))
+        };
+        let r = rect(14., c.h - 81., NAV - 28., 64.);
+        let hot = self.target(r, cmd);
+        let lift = self.glow(r, hot);
+        let (mark, ink, soft, arrow) = if news.is_some() {
+            c.vivid(r, 13., BRAND, lift);
+            (WHITE, WHITE, art::MIST, WHITE)
+        } else {
+            c.fill(r, 13., mix(colors.card, colors.dim, lift * 0.8));
+            c.rim(r, 13.);
+            let arrow = mix(colors.muted, colors.accent, lift);
+            (colors.accent, colors.text, colors.muted, arrow)
+        };
+        let (icon, title) = if news.is_some() {
+            (DOWNLOAD, "Versión nueva")
+        } else {
+            (PC, "Este equipo")
+        };
+        let middle = r.y + r.h / 2.;
+        c.tint(rect(25., middle - 18., 36., 36.), 11., mark, 0.12);
+        c.icon(43., middle, icon, 18, mark);
+        c.icon(NAV - 32. + lift * 2., middle, RIGHT, 11, arrow);
+        c.text(rect(71., r.y + 11., 95., 23.), title, 14, ink, Bold, Left);
+        let below = rect(71., r.y + 33., 95., 21.);
+        match news {
+            Some(version) => c.plain(below, &version.to_string(), 12, soft, Normal, Left),
+            None => c.text(below, "Diagnóstico", 12, soft, Normal, Left),
+        }
+    }
     fn shell(&mut self) {
         let colors = self.c.colors;
         let c = self.c;
@@ -612,41 +655,7 @@ impl View<'_> {
         self.backdrop();
         self.sidebar();
         self.theme_button();
-        let machine = rect(14., c.h - 81., NAV - 28., 64.);
-        let hot = self.target(
-            machine,
-            Command::Route(crate::launcher::Destination::Options(
-                crate::optimize::Section::Advice,
-            )),
-        );
-        let lift = self.glow(machine, hot);
-        c.fill(machine, 13., mix(colors.card, colors.dim, lift * 0.8));
-        c.rim(machine, 13.);
-        c.tint(rect(25., c.h - 67., 36., 36.), 11., colors.accent, 0.12);
-        c.icon(43., c.h - 49., PC, 18, colors.accent);
-        c.icon(
-            NAV - 32. + lift * 2.,
-            c.h - 49.,
-            RIGHT,
-            11,
-            mix(colors.muted, colors.accent, lift),
-        );
-        c.text(
-            rect(71., c.h - 70., 95., 23.),
-            "Este equipo",
-            14,
-            colors.text,
-            Bold,
-            Left,
-        );
-        c.text(
-            rect(71., c.h - 48., 95., 21.),
-            "Diagnóstico",
-            12,
-            colors.muted,
-            Normal,
-            Left,
-        );
+        self.corner();
         c.text(
             rect(X, 15., 244., 54.),
             if s.page.in_games() {

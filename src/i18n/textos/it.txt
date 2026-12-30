@@ -129,6 +129,12 @@ Adi ti accompagna in Riepilogo e avvisa se qualcosa richiede attenzione.
 Versione {}
 Confronta questo numero con quello della pagina di download.
 Cerca aggiornamenti
+Avvisa delle nuove versioni
+Una volta al giorno guarda su GitHub qual è l'ultima. Non invia nulla del tuo PC.
+Hai l'ultima versione.
+C'è una nuova versione: {n}
+Hai la {n}. Scarica la nuova, chiudi l'app e sostituisci il file.
+Nuova versione
 {n} s
 Attivato
 Disattivato
@@ -295,6 +301,7 @@ Ci penso io. Ho quasi finito!
 Si gioca! Tengo d'occhio le risorse.
 Uff! La scheda video è molto calda.
 Resta poco spazio. Guardiamo in Pulizia?
+C'è una nuova versione! Ti aspetta in Impostazioni.
 Cerca…
 Ctrl K
 Cerca in AdolfCleanner

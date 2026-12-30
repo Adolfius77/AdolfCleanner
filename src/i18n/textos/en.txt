@@ -129,6 +129,12 @@ Adi keeps you company in Overview and tells you if something needs attention.
 Version {}
 Compare this number with the one on the download page.
 Check for updates
+Tell me about new versions
+Checks GitHub once a day for the latest one. Sends nothing from your PC.
+You have the latest version.
+There is a new version: {n}
+You have {n}. Get the new one, close the app and replace the file.
+New version
 {n} s
 On
 Off
@@ -295,6 +301,7 @@ I'm on it. Almost done!
 Game on! I'll watch the resources.
 Phew! The graphics card is very hot.
 Space is running low. Shall we check Cleanup?
+There's a new version! It's waiting in Settings.
 Search…
 Ctrl K
 Search AdolfCleanner

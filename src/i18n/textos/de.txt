@@ -129,6 +129,12 @@ Adi begleitet dich in der Übersicht und meldet, wenn etwas wichtig ist.
 Version {}
 Vergleiche diese Nummer mit der auf der Download-Seite.
 Nach Updates suchen
+Neue Versionen melden
+Schaut einmal am Tag auf GitHub nach der neuesten. Sendet nichts von deinem PC.
+Du hast die neueste Version.
+Es gibt eine neue Version: {n}
+Du hast {n}. Lade die neue, schließe die App und ersetze die Datei.
+Neue Version
 {n} s
 Aktiviert
 Deaktiviert
@@ -295,6 +301,7 @@ Ich bin dran. Gleich fertig!
 Viel Spaß! Ich behalte alles im Blick.
 Puh! Die Grafikkarte ist sehr heiß.
 Wenig Speicherplatz. Schauen wir in die Bereinigung?
+Es gibt eine neue Version! Sie wartet in den Einstellungen.
 Suchen…
 Strg K
 In AdolfCleanner suchen

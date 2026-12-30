@@ -129,6 +129,12 @@ Adi t'accompagne dans Résumé et te prévient si quelque chose demande ton atte
 Version {}
 Compare ce numéro avec celui de la page de téléchargement.
 Voir les mises à jour
+Prévenir des nouvelles versions
+Une fois par jour, cherche la dernière sur GitHub. N'envoie rien de ton PC.
+Tu as la dernière version.
+Nouvelle version disponible : {n}
+Tu as la {n}. Télécharge la nouvelle, ferme l'app et remplace le fichier.
+Mise à jour
 {n} s
 Activé
 Désactivé
@@ -295,6 +301,7 @@ Je m'en occupe. J'ai presque fini !
 C'est parti ! Je surveille les ressources.
 Ouf ! La carte graphique est très chaude.
 Il reste peu d'espace. On regarde dans Nettoyage ?
+Il y a une nouvelle version ! Elle t'attend dans Réglages.
 Rechercher…
 Ctrl K
 Rechercher dans AdolfCleanner

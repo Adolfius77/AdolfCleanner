@@ -51,7 +51,7 @@ Está en 14 idiomas y puedes añadir el tuyo.
 
 Necesitas Windows 10 u 11 de 64 bits. Los ajustes de la gráfica son para NVIDIA; lo demás funciona en cualquier equipo.
 
-¿Ya la usas? Pulsa **Ajustes → Buscar versión nueva**, cierra la app y sustituye el archivo anterior. Tus ajustes se conservan.
+¿Ya la usas? Baja el archivo nuevo, cierra la app y sustituye el anterior. Tus ajustes se conservan. Desde la 0.9.4, la app te avisa cuando sale otra versión.
 
 > [!NOTE]
 > **¿Aparece «Windows protegió su PC»?** Windows avisa cuando una app es nueva y no está firmada, como esta. Comprueba que la has bajado de esta página y pulsa **Más información → Ejecutar de todas formas**.
@@ -78,7 +78,10 @@ Los FPS que ganes dependen de tu equipo y de cada juego. Mide antes y después c
 
 ## Privacidad
 
-No hay cuenta, anuncios ni telemetría. La app solo se conecta a Internet cuando inicias la prueba de conexión, que pregunta a tu router y a un servidor público de Cloudflare (`1.1.1.1`).
+No hay cuenta, anuncios ni telemetría. La app solo se conecta a Internet para dos cosas:
+
+- **Avisarte de versiones nuevas.** Una vez al día mira en GitHub cuál es la última. No envía nada de tu equipo ni descarga nada; GitHub ve tu IP, como cualquier página que visitas. Se apaga en **Ajustes → Avisar de versiones nuevas**.
+- **La prueba de conexión**, solo cuando la inicias. Pregunta a tu router y a un servidor público de Cloudflare (`1.1.1.1`).
 
 ## Más información
 

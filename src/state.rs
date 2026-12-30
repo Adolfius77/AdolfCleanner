@@ -30,6 +30,7 @@ mod boost;
 mod lag;
 mod language;
 mod measure;
+mod release;
 mod sweep;
 pub use language::Note as LanguageNote;
 
@@ -233,6 +234,8 @@ pub enum Command {
     ToggleAutoFps,
     /// Muestra u oculta a Adi, la mascota.
     ToggleMascot,
+    /// Avisa o no cuando sale una versión nueva de la app.
+    ToggleUpdates,
     /// Tocar a Adi: salta y dice algo.
     Poke,
     /// Deshace todo lo que AdolfCleanner cambió en el equipo.
@@ -344,6 +347,7 @@ pub struct State {
     pub journal: Journal,
     pub notice: Option<(String, Instant)>,
     pub prefs: Preferences,
+    pub release: crate::release::Watch,
     pub mascot: crate::mascot::Mascot,
     /// AdolfCleanner se abre en la bandeja al iniciar sesión.
     pub autostart: bool,
@@ -385,7 +389,7 @@ impl State {
     pub fn new() -> Self {
         let mut monitor = Monitor::default();
         monitor.sample();
-        Self {
+        let mut state = Self {
             programs: Programs::default(),
             library: Default::default(),
             fps: Profile::default(),
@@ -408,6 +412,7 @@ impl State {
             journal: Journal::open(),
             notice: None,
             prefs: Preferences::load(),
+            release: crate::release::Watch::load(),
             mascot: Default::default(),
             autostart: crate::background::autostart(),
             auto_fps: crate::background::auto_profile(),
@@ -434,7 +439,9 @@ impl State {
             mutating: false,
             sampled: Instant::now(),
             listed: Instant::now(),
-        }
+        };
+        state.greet();
+        state
     }
     pub fn busy(&self) -> bool {
         self.job.is_some()
@@ -583,6 +590,10 @@ impl State {
                 wake();
             }
         });
+    }
+    /// Hay un juego con prioridad o un Perfil FPS en marcha.
+    pub fn playing(&self) -> bool {
+        self.fps.active.is_some() || self.game().is_some()
     }
     pub fn game(&self) -> Option<&Change> {
         self.changes
@@ -891,6 +902,7 @@ impl State {
             paint |= self.page == Page::Cleanup && self.disks || !self.disk.busy();
         }
         paint |= self.poll_language();
+        paint |= self.poll_release();
         paint |= self.poll_sweep();
         paint |= self.poll_games();
         paint |= self.poll_plan();
@@ -1558,6 +1570,7 @@ impl State {
             Command::ToggleDark => self.prefs.dark = !self.prefs.dark,
             Command::Pause => self.prefs.pause = !self.prefs.pause,
             Command::ToggleMascot => self.prefs.mascot = !self.prefs.mascot,
+            Command::ToggleUpdates => self.prefs.updates = !self.prefs.updates,
             Command::Poke => self.mascot.poke(self.signals()),
             Command::ToggleAutostart => {
                 let on = !self.autostart;
